@@ -1,41 +1,46 @@
 {
  "esquema": 1,
- "generado": "2026-11-28T20:25:02+00:00",
+ "generado": "2026-11-29T07:46:44+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 3490,
- "posts_vigentes": 525,
- "opinion": 3100,
- "repetidos": 260,
- "reacciones": 334,
+ "comentarios_vigentes": 3249,
+ "posts_vigentes": 490,
+ "opinion": 2894,
+ "repetidos": 232,
+ "reacciones": 304,
  "por_zona": {
   "Ensenada": 24,
-  "Mexicali": 75,
+  "Mexicali": 69,
   "Playas de Rosarito": 8,
   "San Diego": 25,
   "San Felipe": 1,
-  "Tecate": 51,
-  "Tijuana": 1210,
-  "estatal": 1675,
-  "internacional": 121,
-  "nacional": 300
+  "Tecate": 49,
+  "Tijuana": 1085,
+  "estatal": 1585,
+  "internacional": 104,
+  "nacional": 299
  },
  "por_cuenta": {
-  "aztecabc_fb": 148,
-  "blanconegro_fb": 1328,
-  "blancorojo_fb": 991,
-  "ndtijuana_fb": 970,
-  "psn_fb": 53
+  "aztecabc_fb": 145,
+  "blanconegro_fb": 1239,
+  "blancorojo_fb": 933,
+  "ndtijuana_fb": 883,
+  "psn_fb": 49
  },
  "por_idioma": {
-  "es": 3490
+  "es": 3249
  },
  "por_tema": [
   {
    "tema": "gobierno",
-   "comentarios": 58,
-   "posts": 48
+   "comentarios": 54,
+   "posts": 46
+  },
+  {
+   "tema": "sera",
+   "comentarios": 22,
+   "posts": 21
   },
   {
    "tema": "mujeres",
@@ -44,36 +49,41 @@
   },
   {
    "tema": "estados unidos",
-   "comentarios": 12,
-   "posts": 12
+   "comentarios": 10,
+   "posts": 10
   },
   {
    "tema": "violencia",
-   "comentarios": 10,
-   "posts": 7
-  },
-  {
-   "tema": "denuncia",
-   "comentarios": 6,
-   "posts": 6
+   "comentarios": 8,
+   "posts": 5
   },
   {
    "tema": "detienen",
-   "comentarios": 6,
-   "posts": 6
+   "comentarios": 5,
+   "posts": 5
   },
   {
-   "tema": "unidad",
-   "comentarios": 4,
-   "posts": 3
+   "tema": "hacia",
+   "comentarios": 5,
+   "posts": 5
   },
   {
-   "tema": "proceso",
+   "tema": "genero",
    "comentarios": 3,
    "posts": 3
   },
   {
+   "tema": "humanos",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
    "tema": "playas",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "proceso",
    "comentarios": 2,
    "posts": 2
   },
@@ -88,15 +98,15 @@
    "posts": 1
   },
   {
-   "tema": "revela",
+   "tema": "ines gomez mont",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 365,
-  "negativo": 1539,
-  "neutral": 1196,
+  "positivo": 345,
+  "negativo": 1425,
+  "neutral": 1124,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",

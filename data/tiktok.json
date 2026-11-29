@@ -1,14 +1,14 @@
 {
  "esquema": 1,
- "generado": "2026-11-28T20:24:56+00:00",
+ "generado": "2026-11-29T07:46:38+00:00",
  "plataforma": "tiktok",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 18298,
- "posts_vigentes": 3199,
- "opinion": 15872,
- "repetidos": 1647,
- "reacciones": 1557,
+ "comentarios_vigentes": 17720,
+ "posts_vigentes": 3081,
+ "opinion": 15411,
+ "repetidos": 1545,
+ "reacciones": 1507,
  "por_zona": {
   "Ensenada": 289,
   "Mexicali": 664,
@@ -16,23 +16,23 @@
   "San Diego": 1105,
   "San Felipe": 26,
   "Tecate": 11,
-  "Tijuana": 2084,
+  "Tijuana": 2065,
   "estatal": 42,
-  "internacional": 6336,
-  "nacional": 7675
+  "internacional": 6078,
+  "nacional": 7374
  },
  "por_cuenta": {
-  "tk_aztecanoticias": 1668,
-  "tk_bbcmundo": 307,
-  "tk_cnnee": 398,
-  "tk_dwespanol": 807,
+  "tk_aztecanoticias": 1551,
+  "tk_bbcmundo": 285,
+  "tk_cnnee": 370,
+  "tk_dwespanol": 791,
   "tk_ensenada_noticias": 505,
-  "tk_heraldo": 1365,
-  "tk_latinus": 2066,
+  "tk_heraldo": 1270,
+  "tk_latinus": 1935,
   "tk_mexicali_noticias": 827,
   "tk_mexico_noticias": 2740,
   "tk_mundo_noticias": 1318,
-  "tk_nmas": 1405,
+  "tk_nmas": 1323,
   "tk_rosarito_noticias": 282,
   "tk_rubro_clima": 100,
   "tk_rubro_deportes": 52,
@@ -41,28 +41,43 @@
   "tk_rubro_turismo": 65,
   "tk_sandiego_news": 599,
   "tk_sandiego_noticias": 637,
-  "tk_telemundo": 1469,
+  "tk_telemundo": 1382,
   "tk_tijuana_noticias": 1545
  },
  "por_idioma": {
   "en": 599,
-  "es": 17699
+  "es": 17121
  },
  "por_tema": [
   {
    "tema": "gobierno",
-   "comentarios": 340,
-   "posts": 243
+   "comentarios": 334,
+   "posts": 238
   },
   {
    "tema": "estados unidos",
-   "comentarios": 85,
-   "posts": 81
+   "comentarios": 81,
+   "posts": 77
+  },
+  {
+   "tema": "sera",
+   "comentarios": 80,
+   "posts": 78
   },
   {
    "tema": "violencia",
-   "comentarios": 35,
-   "posts": 34
+   "comentarios": 34,
+   "posts": 33
+  },
+  {
+   "tema": "humanos",
+   "comentarios": 33,
+   "posts": 32
+  },
+  {
+   "tema": "hacia",
+   "comentarios": 29,
+   "posts": 28
   },
   {
    "tema": "mujeres",
@@ -70,19 +85,9 @@
    "posts": 28
   },
   {
-   "tema": "denuncia",
-   "comentarios": 20,
-   "posts": 20
-  },
-  {
-   "tema": "construccion",
-   "comentarios": 17,
-   "posts": 17
-  },
-  {
-   "tema": "unidad",
-   "comentarios": 12,
-   "posts": 12
+   "tema": "ines gomez mont",
+   "comentarios": 24,
+   "posts": 23
   },
   {
    "tema": "proceso",
@@ -98,6 +103,16 @@
    "tema": "cuatro",
    "comentarios": 8,
    "posts": 8
+  },
+  {
+   "tema": "cinco",
+   "comentarios": 7,
+   "posts": 7
+  },
+  {
+   "tema": "genero",
+   "comentarios": 7,
+   "posts": 6
   },
   {
    "tema": "playas",
@@ -125,35 +140,15 @@
    "posts": 2
   },
   {
-   "tema": "aseguran",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "navideno",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "revela",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "sismo magnitud",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
    "tema": "thanksgiving",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 1771,
-  "negativo": 7100,
-  "neutral": 6445,
+  "positivo": 1722,
+  "negativo": 6872,
+  "neutral": 6261,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 556,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
