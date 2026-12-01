@@ -1,50 +1,50 @@
 {
  "esquema": 1,
- "generado": "2026-11-30T08:33:26+00:00",
+ "generado": "2026-12-01T02:19:11+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2998,
- "posts_vigentes": 446,
- "opinion": 2659,
- "repetidos": 223,
- "reacciones": 292,
+ "comentarios_vigentes": 2736,
+ "posts_vigentes": 406,
+ "opinion": 2449,
+ "repetidos": 177,
+ "reacciones": 245,
  "por_zona": {
   "Ensenada": 15,
   "Mexicali": 45,
   "Playas de Rosarito": 7,
   "San Diego": 25,
-  "Tecate": 43,
-  "Tijuana": 1028,
-  "estatal": 1478,
-  "internacional": 104,
-  "nacional": 253
+  "Tecate": 37,
+  "Tijuana": 924,
+  "estatal": 1371,
+  "internacional": 96,
+  "nacional": 216
  },
  "por_cuenta": {
-  "aztecabc_fb": 138,
-  "blanconegro_fb": 1139,
-  "blancorojo_fb": 857,
-  "ndtijuana_fb": 825,
-  "psn_fb": 39
+  "aztecabc_fb": 129,
+  "blanconegro_fb": 1045,
+  "blancorojo_fb": 796,
+  "ndtijuana_fb": 740,
+  "psn_fb": 26
  },
  "por_idioma": {
-  "es": 2998
+  "es": 2736
  },
  "por_tema": [
   {
-   "tema": "gobierno",
-   "comentarios": 45,
-   "posts": 38
+   "tema": "nino",
+   "comentarios": 36,
+   "posts": 27
   },
   {
    "tema": "mujeres",
-   "comentarios": 12,
-   "posts": 11
+   "comentarios": 11,
+   "posts": 10
   },
   {
-   "tema": "minutos",
-   "comentarios": 9,
-   "posts": 7
+   "tema": "clases",
+   "comentarios": 8,
+   "posts": 5
   },
   {
    "tema": "cuentas",
@@ -52,24 +52,34 @@
    "posts": 4
   },
   {
-   "tema": "detienen",
+   "tema": "lluvias",
+   "comentarios": 6,
+   "posts": 5
+  },
+  {
+   "tema": "espera",
    "comentarios": 5,
    "posts": 5
   },
   {
-   "tema": "denuncia",
+   "tema": "oficial",
+   "comentarios": 5,
+   "posts": 5
+  },
+  {
+   "tema": "alerta",
    "comentarios": 4,
    "posts": 4
   },
   {
-   "tema": "hacia",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "presunta",
+   "tema": "entrega",
    "comentarios": 3,
-   "posts": 2
+   "posts": 3
+  },
+  {
+   "tema": "federal",
+   "comentarios": 3,
+   "posts": 3
   },
   {
    "tema": "carretera",
@@ -77,50 +87,20 @@
    "posts": 2
   },
   {
-   "tema": "evitar",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
-   "tema": "kilos",
+   "tema": "pagos",
    "comentarios": 2,
    "posts": 2
   },
   {
    "tema": "playas",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
-   "tema": "ines gomez mont",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "luis",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "malecon",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "mantiene",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "rocha moya",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 325,
-  "negativo": 1291,
-  "neutral": 1043,
+  "positivo": 297,
+  "negativo": 1182,
+  "neutral": 970,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
