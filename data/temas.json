@@ -1,32 +1,33 @@
 {
  "origen": "prensa",
- "generado": "2026-11-30",
+ "generado": "2026-12-01",
  "ventana_dias": 7,
  "minimo": 3,
- "notas_ventana": 2191,
- "notas_previas": 2468,
+ "notas_ventana": 2048,
+ "notas_previas": 2470,
  "temas": [
   {
    "termino": "oleaje",
-   "n": 41,
-   "n_previo": 4,
-   "momento": 37,
+   "n": 46,
+   "n_previo": 2,
+   "momento": 44,
    "zonas": {
-    "Playas de Rosarito": 19,
-    "Ensenada": 14,
-    "Tijuana": 13,
-    "nacional": 2,
+    "Playas de Rosarito": 21,
+    "Ensenada": 15,
+    "Tijuana": 14,
+    "nacional": 3,
     "estatal": 1
    },
    "fuentes": {
     "imparcial": 8,
+    "uniradio": 6,
     "afn": 5,
-    "uniradio": 5,
     "jornadabc": 4,
+    "rosarito": 4,
+    "soltij": 4,
     "zeta": 4,
-    "soltij": 3,
     "gn-da769adb9964": 2,
-    "rosarito": 2,
+    "bajanews": 1,
     "gn-208187d76ea7": 1,
     "gn-24bb87bf33e2": 1,
     "gn-36bce513f849": 1,
@@ -61,6 +62,7 @@
     "5fa6d81573190a31",
     "654982403f63bdb4",
     "6888c70ec2beed73",
+    "6d992599d25c3bfe",
     "6e5277f6daf1c4c5",
     "7d287adf3e54b7cd",
     "8b01b9826c29854c",
@@ -72,37 +74,141 @@
     "bcf3569eb632c28c",
     "bd33d31bda840e97",
     "c2babf312fd8669d",
+    "c48e3acdc6d525b5",
     "c52dd82883bf6ec2",
+    "d3a0f86722372819",
     "d48c68b869f6072f",
     "e1e8e3e4a099293d",
     "ee95e07c1f4c80d2",
+    "eedcb676588443a0",
+    "f08ab7d295eb8976",
     "f09f77edf9ac4b9a",
     "f31d3c1056d4fe39",
     "ffaa25039f1a0b38"
    ],
    "ejemplos": [
-    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-    "Impacto de mareas altas y alto oleaje en Rosarito",
-    "Oleaje cubre la arena en Playas; aparecen manchas café en el mar"
+    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
+    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón"
+   ]
+  },
+  {
+   "termino": "lluvias",
+   "n": 57,
+   "n_previo": 32,
+   "momento": 25,
+   "zonas": {
+    "Tijuana": 16,
+    "estatal": 11,
+    "nacional": 11,
+    "Ensenada": 5,
+    "Mexicali": 5,
+    "Playas de Rosarito": 5,
+    "San Diego": 3,
+    "San Felipe": 1,
+    "Tecate": 1
+   },
+   "fuentes": {
+    "imparcial": 21,
+    "soltij": 7,
+    "uniradio": 5,
+    "afn": 4,
+    "rosarito": 3,
+    "zeta": 3,
+    "gn-36bce513f849": 2,
+    "gn-b69697f8b5c8": 2,
+    "jornadabc": 2,
+    "lavoz": 2,
+    "bajanews": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-d33696b00d82": 1,
+    "gn-dabf30bb2bce": 1,
+    "kpbs": 1,
+    "radarbc": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "00fd8be3b9bd66dc",
+    "107a68276d90a36f",
+    "144ccae802a3c8dd",
+    "15616be53b6eae8e",
+    "1e374424153b028d",
+    "21d23dabf2675f29",
+    "222113dfccdfcb8c",
+    "24df7d7da3be74a1",
+    "2d5b5ea1a54058ac",
+    "3170328a463c6c30",
+    "3215d16e10fb5820",
+    "3473c0f69927f378",
+    "372a82b0d262e941",
+    "3771e2b47a39532f",
+    "389314ad2a077f39",
+    "3e2e59ac1c4f3b65",
+    "3ecbd8e8fbc455b8",
+    "438ebebab0c47ab2",
+    "4599dbc9b0d2982a",
+    "4c8f0987f04c94fc",
+    "56e41c1a4655dc97",
+    "58b249ac1e4df496",
+    "6146485342fd436b",
+    "6148a546416df61a",
+    "61b26fa0c6dad4da",
+    "6549048af0b013f8",
+    "66573d7f0921f0cc",
+    "6c9ac8686a4b25b4",
+    "6c9bb965e61d5877",
+    "6d992599d25c3bfe",
+    "7568d2b43ead7db2",
+    "777659931b7ed0ba",
+    "7785575428ccd772",
+    "79bc7fc41fe06bd5",
+    "7b80af12f05476bd",
+    "7c4d10cd11be5022",
+    "7d248e9ede30aeb9",
+    "7e2711be028463f1",
+    "821ce162168c07d4",
+    "9d0003b5011785e3",
+    "b7a81b1b5922bbb2",
+    "b947959018558d3a",
+    "bc6ac62f3c97ea3c",
+    "be091e529bf640ce",
+    "c48e3acdc6d525b5",
+    "d1ee12f6fbb8a658",
+    "d2a1d30d7a0c15e1",
+    "d3f11c965deb7902",
+    "d8358690d3ac8ecf",
+    "da3183d464d2ae62",
+    "e1c481d18df32d0e",
+    "eac6e0226587ae89",
+    "ec6d4c1a337f8dac",
+    "eedcb676588443a0",
+    "f08ab7d295eb8976",
+    "f41531c3d0c5d7b5",
+    "fbbf83cd2830db10"
+   ],
+   "ejemplos": [
+    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
+    "Rosarito eleva al máximo nivel de alertamiento por lluvias de El Niño"
    ]
   },
   {
    "termino": "mujeres",
-   "n": 44,
-   "n_previo": 19,
-   "momento": 25,
+   "n": 42,
+   "n_previo": 23,
+   "momento": 19,
    "zonas": {
-    "nacional": 21,
+    "nacional": 20,
     "Tecate": 7,
     "estatal": 6,
     "Tijuana": 4,
-    "Ensenada": 3,
+    "Ensenada": 2,
     "Mexicali": 2,
     "Playas de Rosarito": 1
    },
    "fuentes": {
-    "imparcial": 18,
-    "uniradio": 7,
+    "imparcial": 21,
+    "uniradio": 4,
     "afn": 3,
     "lavoz": 3,
     "elvigia": 2,
@@ -112,9 +218,7 @@
     "gn-36bce513f849": 1,
     "gn-b19603df3d29": 1,
     "gn-dabf30bb2bce": 1,
-    "gn-fc53cfbee813": 1,
     "jornadabc": 1,
-    "radarbc": 1,
     "rosarito": 1
    },
    "un_solo_medio": false,
@@ -123,8 +227,6 @@
     "15aea60e8323bfd0",
     "18b88db6281a4b65",
     "196c46b3b0366d36",
-    "19897d8b962f14c9",
-    "211310950f43c429",
     "2419873109ca35e2",
     "250c1cb187e597a1",
     "2624a556dac8d500",
@@ -148,481 +250,36 @@
     "8ba510dffb43b369",
     "93bc59dfd16f1d9a",
     "95e2f3eabb1a11cd",
+    "97f8ff241fd34534",
     "9844ab66449c2850",
+    "9c99bd1d0bb14f28",
     "a50fefde14e57740",
     "af8c76567856e309",
     "b848c9c9ef854007",
     "c1a1fbcdf388bd11",
-    "d00ae8f7f63b1c12",
     "d12b0f0b381a5260",
     "d3d7ac8432f657d6",
     "db0ea2f8fc93f847",
     "e13f9a34a1ff911c",
-    "f1ab4ef7769aac42",
+    "f1b142623ec18238",
     "f1e119808060201b",
-    "f762fb2bb4d75fa8",
     "fe6653619a98ea5d",
     "fe861b9e87af0120"
    ],
    "ejemplos": [
-    "Llevan justicia a mujeres de comunidades alejadas",
-    "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
-    "Sin mujeres en el panel, un seminario sobre violencia política de género desata cuestionamientos en Morelos porque los tres invitados a hablar sobre el tema son hombres"
-   ]
-  },
-  {
-   "termino": "carretera",
-   "n": 26,
-   "n_previo": 5,
-   "momento": 21,
-   "zonas": {
-    "San Felipe": 15,
-    "Mexicali": 6,
-    "Tijuana": 5,
-    "Playas de Rosarito": 2,
-    "Ensenada": 1,
-    "nacional": 1
-   },
-   "fuentes": {
-    "imparcial": 6,
-    "lavoz": 4,
-    "gn-da769adb9964": 3,
-    "afn": 2,
-    "gn-df1d301d141c": 2,
-    "gn-17ea95b57971": 1,
-    "gn-208187d76ea7": 1,
-    "gn-b69697f8b5c8": 1,
-    "gn-d33696b00d82": 1,
-    "jornadabc": 1,
-    "rosarito": 1,
-    "soltij": 1,
-    "uniradio": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "075bde6e110e2f51",
-    "0bdf8b138fe5c0b9",
-    "208184b45892d9b6",
-    "2c95210a0ad49c41",
-    "53241426485e8cad",
-    "57362b4ce3ade377",
-    "62bafbaa9c955de1",
-    "673cab6bd23927ce",
-    "691cdc1509a68a14",
-    "6e751bfd721fa40a",
-    "7035900ecb4f5a97",
-    "74d06150d3decb5d",
-    "7d76ae254e627cfe",
-    "85af80dd429f23e7",
-    "8b16c506546705a0",
-    "ae03870df13fd59e",
-    "b25d26f87428b11d",
-    "b7210ffe326cd1f6",
-    "c84dca07a38d7bba",
-    "cfaf2815f9a2a6a3",
-    "d66d0caf3bb0d810",
-    "dd4d7f6165841e6f",
-    "e2aecad8f11a8307",
-    "e7843e7ad09ead57",
-    "fa318055a19f9f96",
-    "ff384f3919baa344"
-   ],
-   "ejemplos": [
-    "Hallan osamenta en carretera Ensenada-Valle de la Trinidad",
-    "Tragedia familiar en la carretera Mexicali-Tijuana: muere niña de 7 años en volcadura",
-    "Fallece menor que fue víctima de choque entre dos vehículos en carretera Mexicali-Tijuana"
-   ]
-  },
-  {
-   "termino": "felipe",
-   "n": 44,
-   "n_previo": 26,
-   "momento": 18,
-   "zonas": {
-    "San Felipe": 44
-   },
-   "fuentes": {
-    "gn-13afd86dbb5f": 7,
-    "gn-507c32aa93b3": 5,
-    "afn": 4,
-    "gn-da769adb9964": 4,
-    "gn-c1d6f8717505": 2,
-    "gn-df1d301d141c": 2,
-    "imparcial": 2,
-    "lavoz": 2,
-    "uniradio": 2,
-    "bajanews": 1,
-    "gn-01e4fd06574f": 1,
-    "gn-208187d76ea7": 1,
-    "gn-53fe2da95fac": 1,
-    "gn-6327d1dd772f": 1,
-    "gn-71bdf47d1e88": 1,
-    "gn-8c7449ec9af7": 1,
-    "gn-b69697f8b5c8": 1,
-    "gn-d33696b00d82": 1,
-    "gn-dc5a4d87b215": 1,
-    "gn-eb1d00af1fda": 1,
-    "jornadabc": 1,
-    "soltij": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "03f8bb626c8a8c33",
-    "04535b7648348b14",
-    "075bde6e110e2f51",
-    "07ac990d992653aa",
-    "0bdf8b138fe5c0b9",
-    "0d727f6354a2945c",
-    "161ebeedf68c4431",
-    "1a0d0d4da1d35b21",
-    "2aaec10e316e149b",
-    "36be3096784aff16",
-    "39c322784435b32a",
-    "44517767a1c9ca68",
-    "475cc5feca792499",
-    "4a7efdfc65025457",
-    "53241426485e8cad",
-    "5626e0e02fadd47f",
-    "65fbc71463cf7280",
-    "6e751bfd721fa40a",
-    "7035900ecb4f5a97",
-    "74d06150d3decb5d",
-    "77acdec8689c70d0",
-    "78693c14d8cf61bb",
-    "82205ab5e6bc1d1c",
-    "85af80dd429f23e7",
-    "88f2aac92e9cfcb1",
-    "8b16c506546705a0",
-    "95ef5ed4bd08ea36",
-    "9e864b2fea6b3362",
-    "adcff9aed0552763",
-    "b25d26f87428b11d",
-    "b7210ffe326cd1f6",
-    "c84dca07a38d7bba",
-    "c8f63a356f92b263",
-    "cfaf2815f9a2a6a3",
-    "d66c915eb9752ae5",
-    "d66d0caf3bb0d810",
-    "dbadfee1e85fe08e",
-    "df1cd05ccee95323",
-    "e2aecad8f11a8307",
-    "e57342aaefc9d666",
-    "ec27668381f2d74e",
-    "f5d7445f1e60b1b5",
-    "fd212e359564a0df",
-    "ff384f3919baa344"
-   ],
-   "ejemplos": [
-    "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
-    "Weak mag. 2.8 earthquake - 86 km northwest of San Felipe, Estado de Baja California, Mexico, on Sunday, Nov 29, 2026, at 03:37 am (Mexico_City time)",
-    "Exigen pescadores de San Felipe retiro de bloques de concreto en el Alto Golfo de California"
-   ]
-  },
-  {
-   "termino": "gobierno",
-   "n": 53,
-   "n_previo": 36,
-   "momento": 17,
-   "zonas": {
-    "nacional": 20,
-    "estatal": 13,
-    "Tijuana": 8,
-    "Ensenada": 6,
-    "Mexicali": 3,
-    "San Diego": 1,
-    "San Felipe": 1,
-    "San Quintín": 1
-   },
-   "fuentes": {
-    "imparcial": 18,
-    "uniradio": 15,
-    "jornadabc": 4,
-    "gn-01e4fd06574f": 2,
-    "lavoz": 2,
-    "soltij": 2,
-    "afn": 1,
-    "bajanews": 1,
-    "gn-291a95aaf8ce": 1,
-    "gn-71bdf47d1e88": 1,
-    "gn-86d59fc60ccb": 1,
-    "gn-c1d6f8717505": 1,
-    "gn-d33696b00d82": 1,
-    "gn-fc53cfbee813": 1,
-    "kpbs": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "03afbc665cb18c42",
-    "14f90c237e210919",
-    "1f22cb0907a3e57c",
-    "211310950f43c429",
-    "216bfcf088bdb63e",
-    "23289f596c4c5be9",
-    "25ba8a78b0ef0316",
-    "2ecc6d2a69ef48a5",
-    "2f9fe5312a29cf4a",
-    "3493a43081ff72fc",
-    "3b02ba0eb5d42c73",
-    "3c8030133e8183f4",
-    "3db6255eb444f51b",
-    "3f942fa1a6073581",
-    "458149c1d2161c87",
-    "4677775c88025386",
-    "479c137e4c25c05b",
-    "4a7efdfc65025457",
-    "4c20e5d3ce265501",
-    "4f4f933cbd83e66a",
-    "5fa6d81573190a31",
-    "67ff7662bcc8b4da",
-    "6ed38e352e0769bc",
-    "7021a18ca90d48e5",
-    "7401d2af34c7bc07",
-    "75cf7e6dfa2240ba",
-    "858066d5532da788",
-    "8b731ad31a1755e2",
-    "900cdd26ac242682",
-    "9ab1ad9f0ba3fe9f",
-    "9c043de3e3da9edf",
-    "9c5ea652ad03e9b6",
-    "9d41c84fae3943dd",
-    "9f621628a9246382",
-    "af0b7e397a7199a0",
-    "b1bd5dbdbbc2a30a",
-    "bcec16dcffcbb60a",
-    "bf522fc452d592f1",
-    "c131d3029bd9c81c",
-    "c2bd0341b6e0cda9",
-    "c52dd82883bf6ec2",
-    "ce20b5e970ca67fe",
-    "d20e59c75d4ac2b3",
-    "d8af11e8b5ff756d",
-    "dc9edec1ce38dde6",
-    "e3404f010d86b05e",
-    "ed97b0283f6dc903",
-    "edcfbfde8dfe781d",
-    "f22af17b61fd6d63",
-    "f2cb00468832340e",
-    "f4aeb73ec974e57d",
-    "f94d1a77e64ee960",
-    "f9c49f6702d41e5d"
-   ],
-   "ejemplos": [
-    "¿Quién es Alberto Núñez Feijóo? Líder del Partido Popular que ganó las elecciones de España con 132 escaños, superó al PSOE de Pedro Sánchez y podría llegar al Gobierno con el respaldo de Vox",
-    "Ultraderecha gana las elecciones en España y Alberto Núñez Feijóo podrá formar gobierno con mayoría absoluta junto al PP y Vox",
-    "Mientras el gobierno de Sheinbaum proyecta hasta 10 mil millones de pesos para tecnificar el Distrito de Riego 017, la renuncia del titular regional de Conagua evidenció un rezago crítico en Agua Saludable"
-   ]
-  },
-  {
-   "termino": "playas",
-   "n": 60,
-   "n_previo": 44,
-   "momento": 16,
-   "zonas": {
-    "Tijuana": 30,
-    "Playas de Rosarito": 23,
-    "Ensenada": 6,
-    "nacional": 2,
-    "San Diego": 1,
-    "estatal": 1
-   },
-   "fuentes": {
-    "imparcial": 16,
-    "rosarito": 11,
-    "afn": 8,
-    "soltij": 5,
-    "zeta": 5,
-    "jornadabc": 3,
-    "gn-da769adb9964": 2,
-    "uniradio": 2,
-    "gn-208187d76ea7": 1,
-    "gn-3c0307ff8bbc": 1,
-    "gn-6b7d3783657b": 1,
-    "gn-8c7449ec9af7": 1,
-    "gn-c1d6f8717505": 1,
-    "gn-cf84c1e7e819": 1,
-    "gn-df1d301d141c": 1,
-    "tecate": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "009fdf748d6d2ce3",
-    "0328d21260a5028e",
-    "03afbc665cb18c42",
-    "062e724dc1d8f9af",
-    "06b9de7e6ff20204",
-    "0d5814afd00909dd",
-    "1acf095fc5b1fd16",
-    "20098c102d78cb47",
-    "2933353ce6f48280",
-    "2f5837c2e0101703",
-    "2fff4aa44d03783d",
-    "35c91e66394c5e05",
-    "3b08c365e2f7ec86",
-    "3c5e8c97fc54b84b",
-    "3c8ffaf5a7137fd0",
-    "4311b27147a088eb",
-    "43c5c891994a6038",
-    "45773290bb47597b",
-    "45b9e468e9b15a4c",
-    "4cc17bbd5b8ddf11",
-    "58dc328571939928",
-    "654982403f63bdb4",
-    "6e3a569c7a7fd9d5",
-    "70b3259f35eb5ab8",
-    "7e977692d27a689e",
-    "951985070f1cdcde",
-    "95f2bcdd07ae2736",
-    "9b53108f1b1ebe8a",
-    "9dda6b2dea16e417",
-    "a261e63b854b5596",
-    "a597e403df570f6c",
-    "ac2c767de833b069",
-    "b1133a0f9b54ba7b",
-    "b1bd5dbdbbc2a30a",
-    "b584980f38d6c097",
-    "bd33d31bda840e97",
-    "c0389531bd6574fa",
-    "c2babf312fd8669d",
-    "cc0d0d9fa41b4daa",
-    "cf42c69e9fedbb11",
-    "d466a074d923a2b1",
-    "d48c68b869f6072f",
-    "dadf11be8a5fe7d2",
-    "e1e5d105dd5a9dcb",
-    "e41c9438af82a84f",
-    "ee0d9252eb31bae2",
-    "ee50d853ef2a8cfb",
-    "ee95e07c1f4c80d2",
-    "f0323dd722e1f5cb",
-    "f09f77edf9ac4b9a",
-    "f1a59dbc388becc2",
-    "f2e1a2694d03cdbb",
-    "f31d3c1056d4fe39",
-    "f404938a33d3aa8f",
-    "f48b735033403b27",
-    "f4dc17182450e43e",
-    "f55868443146d6a5",
-    "f89f47a542344d79",
-    "fb24c990307813dd",
-    "ffaa25039f1a0b38"
-   ],
-   "ejemplos": [
-    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-    "‘El Niño’ podría aumentar la contaminación de playas de Tijuana",
-    "Familias “toman” área verde de Playas de Tijuana donde planeaban construir un 7-Eleven frente al mar: buscan revocar permisos de forma definitiva"
-   ]
-  },
-  {
-   "termino": "cuentas",
-   "n": 20,
-   "n_previo": 4,
-   "momento": 16,
-   "zonas": {
-    "nacional": 11,
-    "Tijuana": 6,
-    "estatal": 3,
-    "Ensenada": 1
-   },
-   "fuentes": {
-    "imparcial": 8,
-    "uniradio": 3,
-    "afn": 2,
-    "jornadabc": 2,
-    "zeta": 2,
-    "gn-01e4fd06574f": 1,
-    "gn-291a95aaf8ce": 1,
-    "gn-c1d6f8717505": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "078b57d5668ebcdd",
-    "15823df9ec9fb4ea",
-    "200f0b5a567bad53",
-    "4a715648b9664880",
-    "4e22775d73228c83",
-    "5200b67e87f7e60a",
-    "59b7b3ea17c7a2b2",
-    "5df92f48d5b469ac",
-    "6c1999dc06be7a5a",
-    "824736a0011ec2fa",
-    "a01a20ea4574cb30",
-    "a0dd075ca70a47dc",
-    "a5fa16460c1f5d9f",
-    "afd529204d334c1c",
-    "b0b36e1c63c02b53",
-    "c5c06628ef03cc10",
-    "e32258cac94f2f0b",
-    "ed97b0283f6dc903",
-    "f4309dc5ef3f1c7b",
-    "fce4b51d26b7f601"
-   ],
-   "ejemplos": [
-    "Clientes de Coppel cerraron los accesos de una sucursal tras denunciar retiros no autorizados de hasta casi 98 mil pesos en sus cuentas de BanCoppel, mientras el banco apuntó a la vulneración de celulares y prometió revisar los casos en coordinación con la Condusef",
-    "Aprueba Congreso de Baja California cuentas públicas de organismos estatales y municipales",
-    "Congreso de Baja California aprueba cuentas públicas de organismos estatales y municipales"
-   ]
-  },
-  {
-   "termino": "malecon",
-   "n": 16,
-   "n_previo": 2,
-   "momento": 14,
-   "zonas": {
-    "San Felipe": 10,
-    "Tijuana": 4,
-    "estatal": 2
-   },
-   "fuentes": {
-    "afn": 2,
-    "imparcial": 2,
-    "soltij": 2,
-    "bajanews": 1,
-    "gn-53fe2da95fac": 1,
-    "gn-6327d1dd772f": 1,
-    "gn-71bdf47d1e88": 1,
-    "gn-c1d6f8717505": 1,
-    "gn-d33696b00d82": 1,
-    "gn-da769adb9964": 1,
-    "gn-dc5a4d87b215": 1,
-    "jornadabc": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "04535b7648348b14",
-    "161ebeedf68c4431",
-    "2fff4aa44d03783d",
-    "4a7efdfc65025457",
-    "65fbc71463cf7280",
-    "858066d5532da788",
-    "9e864b2fea6b3362",
-    "adcff9aed0552763",
-    "bdd34ad8ba81d80f",
-    "d66c915eb9752ae5",
-    "df1cd05ccee95323",
-    "ee50d853ef2a8cfb",
-    "f0323dd722e1f5cb",
-    "f31d3c1056d4fe39",
-    "f5d7445f1e60b1b5",
-    "fd212e359564a0df"
-   ],
-   "ejemplos": [
-    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-    "Ha faltado voluntad política para concluir el malecón de Playas de Tijuana",
-    "San Felipe renovará su malecón con inversión de 60 millones de pesos"
+    "Participa Gobierno de Baja California en sesión nacional para prevenir, atender y erradicar la violencia contra las mujeres",
+    "La activista Laleh Osmany desmiente que se ordenara borrar nombres de mujeres afganas en Balj o usar términos de ganado en documentos oficiales, señalando una práctica cultural previa y aclarando la versión viral en internet",
+    "Llevan justicia a mujeres de comunidades alejadas"
    ]
   },
   {
    "termino": "alto oleaje",
-   "n": 15,
+   "n": 16,
    "n_previo": 1,
-   "momento": 14,
+   "momento": 15,
    "zonas": {
+    "Playas de Rosarito": 7,
     "Ensenada": 6,
-    "Playas de Rosarito": 6,
     "Tijuana": 6,
     "nacional": 1
    },
@@ -634,6 +291,7 @@
     "gn-697535cb0694": 1,
     "gn-df1d301d141c": 1,
     "jornadabc": 1,
+    "rosarito": 1,
     "soltij": 1,
     "zeta": 1
    },
@@ -653,374 +311,648 @@
     "9dda6b2dea16e417",
     "e1e8e3e4a099293d",
     "ee95e07c1f4c80d2",
+    "eedcb676588443a0",
     "f31d3c1056d4fe39"
    ],
    "ejemplos": [
+    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
     "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-    "Impacto de mareas altas y alto oleaje en Rosarito",
-    "Advierte Protección Civil por fuertes vientos y alto oleaje durante el fin de semana en Ensenada"
+    "Impacto de mareas altas y alto oleaje en Rosarito"
    ]
   },
   {
-   "termino": "detienen",
-   "n": 58,
-   "n_previo": 45,
-   "momento": 13,
+   "termino": "casetas",
+   "n": 15,
+   "n_previo": 0,
+   "momento": 15,
    "zonas": {
-    "Tijuana": 18,
-    "nacional": 17,
-    "Mexicali": 13,
-    "Playas de Rosarito": 7,
-    "Ensenada": 2,
-    "Tecate": 1
+    "nacional": 6,
+    "Tijuana": 5,
+    "estatal": 4
    },
    "fuentes": {
-    "imparcial": 30,
-    "lavoz": 6,
-    "zeta": 6,
-    "uniradio": 4,
-    "afn": 3,
-    "rosarito": 2,
-    "gn-301061e140e7": 1,
-    "gn-31193328f8e2": 1,
-    "gn-875e5e1681c0": 1,
-    "gn-cf84c1e7e819": 1,
+    "imparcial": 6,
+    "afn": 2,
+    "soltij": 2,
+    "bajanews": 1,
     "gn-df1d301d141c": 1,
     "jornadabc": 1,
-    "radarbc": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "016ffb6924a4c71f",
-    "01f3b1eaf62e320b",
-    "02968b33f930d692",
-    "02d7fe73cb447f4a",
-    "04655535160f6d09",
-    "0752bfdd533d26e9",
-    "0d9a90c77554ed1b",
-    "0e1bf2e1df3cb7bd",
-    "14d439f1707b3067",
-    "1b50f0fb64531ece",
-    "2ac8225cf1a0cbe5",
-    "2d34c7a2c2031b58",
-    "319193cfcd974487",
-    "3b0b388bc60ed5f8",
-    "4afaaaea4c75d32c",
-    "4c3aadb19e2727ff",
-    "4d2acdec0809d25d",
-    "4fb600f4b8b48466",
-    "5405109eb5addf5b",
-    "58e1cd82c8c299c5",
-    "58e6058f82f9972f",
-    "58fc12a9d613a943",
-    "59f3ebe52886f2f4",
-    "5d901909b21db4ef",
-    "5f53ca7746dccd5c",
-    "5f59dc0d8fbab091",
-    "6b808c7635c95a9a",
-    "70a29025e8eeccdd",
-    "7895ed92e65ef326",
-    "7e706c64518e91fc",
-    "7ed824af18ff55d8",
-    "8007c6f6567305d6",
-    "807f8a42b5471935",
-    "850a27b09b581b04",
-    "858ca2d12a705abc",
-    "8792a69af57433e8",
-    "8c68cc6c834770c3",
-    "91383c42b6c4adc4",
-    "93985d9ced83f93c",
-    "99688d5c7f2c354b",
-    "9a46ca101594c728",
-    "9fb60194d427944d",
-    "a31c7fc3b2a6beda",
-    "a61a75dc1417e8f3",
-    "a6869f38ad4c9b05",
-    "a7a5319366e97983",
-    "ad79cc6f1506991c",
-    "b848c9c9ef854007",
-    "b88a808927080870",
-    "c71d4e42a5653315",
-    "d65fe4c2214f990c",
-    "d7c50e4ac063da51",
-    "e4642df9271d6000",
-    "e80eaf9eff6722a1",
-    "ec9434eb3efc387c",
-    "f16d4b271fa2255e",
-    "fa1f2a2893db556b",
-    "fd253e005eba8ed7"
-   ],
-   "ejemplos": [
-    "Entran a casa para exigir que retiren una denuncia; detienen a tres hombres",
-    "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
-    "Tras persecución en Vista del Sol, policías detienen a dos presuntos asaltantes en Tijuana"
-   ]
-  },
-  {
-   "termino": "puente carretera felipe",
-   "n": 13,
-   "n_previo": 0,
-   "momento": 13,
-   "zonas": {
-    "San Felipe": 13
-   },
-   "fuentes": {
-    "gn-df1d301d141c": 2,
-    "afn": 1,
-    "gn-208187d76ea7": 1,
-    "gn-b69697f8b5c8": 1,
-    "gn-d33696b00d82": 1,
-    "gn-da769adb9964": 1,
-    "imparcial": 1,
-    "jornadabc": 1,
-    "lavoz": 1,
-    "soltij": 1,
     "uniradio": 1,
     "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "075bde6e110e2f51",
-    "0bdf8b138fe5c0b9",
-    "53241426485e8cad",
-    "6e751bfd721fa40a",
-    "7035900ecb4f5a97",
-    "74d06150d3decb5d",
-    "8b16c506546705a0",
-    "b25d26f87428b11d",
-    "b7210ffe326cd1f6",
-    "c84dca07a38d7bba",
-    "cfaf2815f9a2a6a3",
-    "e2aecad8f11a8307",
-    "ff384f3919baa344"
+    "14079cbac96654bf",
+    "14ea7b968af2978b",
+    "25dbb7197ba5aa90",
+    "26f0e1ccf10bebd6",
+    "3c8030133e8183f4",
+    "51911ef50827c6d6",
+    "72d3adc1d3f0d6e5",
+    "86b97d7647c937c5",
+    "88e0666f0e436299",
+    "910fccc12ce19f94",
+    "bfb4102a7a772087",
+    "d4b4e8bf4897032b",
+    "d7d7d87d09a52802",
+    "d8cb9d0f03ee048f",
+    "eed62bd938f39857"
    ],
    "ejemplos": [
-    "Colapsa Puente en la Carretera San Felipe-Puertecitos en Baja California",
-    "Reportan colapso del puente en carretera San Felipe Puer...",
-    "Colapsa puente en carretera San Felipe-Puertecitos; SICT habilita ruta alterna"
+    "CAPUFE actualiza tarifas de casetas en Baja California: estos son los nuevos precios",
+    "Incrementan costos en las casetas de peaje en Baja California",
+    "Aumentan Tarifas de Casetas en Baja California; Estos Son los Nuevos Precios"
    ]
   },
   {
-   "termino": "laboral",
-   "n": 26,
-   "n_previo": 14,
-   "momento": 12,
+   "termino": "cuentas",
+   "n": 18,
+   "n_previo": 5,
+   "momento": 13,
    "zonas": {
-    "nacional": 18,
-    "Tijuana": 7,
-    "estatal": 1
+    "nacional": 10,
+    "Tijuana": 5,
+    "estatal": 3,
+    "Ensenada": 1
    },
    "fuentes": {
-    "imparcial": 17,
-    "soltij": 4,
+    "imparcial": 7,
     "uniradio": 3,
+    "jornadabc": 2,
+    "zeta": 2,
     "afn": 1,
-    "jornadabc": 1
+    "gn-01e4fd06574f": 1,
+    "gn-291a95aaf8ce": 1,
+    "gn-c1d6f8717505": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "031dc5936771d6cf",
-    "1b4b105be32c0375",
-    "21f594d91d0b6c0c",
-    "2791f8bc0a9c56be",
-    "280ad6b502c03715",
-    "3089a0bc78d8ff7b",
-    "317827f781cba8c1",
-    "41adab936c22ed3c",
-    "4934e1771234eb5b",
-    "5b1c74e1ac923d50",
-    "6d5e624c07c6473c",
-    "76d45712c053fdff",
-    "7c474f5b4816dbbf",
-    "9146baca15edf979",
-    "9ab1ad9f0ba3fe9f",
-    "a7dcd5a19aee5abe",
-    "a88be8cb8486237c",
-    "b9c3dbf51eceed5b",
-    "c9d152a238b5ec58",
-    "cdc2bf8a830269c8",
-    "d1e66fab36d78d16",
-    "d1feb68fe082b456",
-    "e459da15e25ef97b",
-    "f0ea098250a0522a",
-    "f22af17b61fd6d63",
-    "f762fb2bb4d75fa8"
+    "078b57d5668ebcdd",
+    "15823df9ec9fb4ea",
+    "200f0b5a567bad53",
+    "4a715648b9664880",
+    "4e22775d73228c83",
+    "5200b67e87f7e60a",
+    "59b7b3ea17c7a2b2",
+    "5df92f48d5b469ac",
+    "a01a20ea4574cb30",
+    "a0dd075ca70a47dc",
+    "a5fa16460c1f5d9f",
+    "afd529204d334c1c",
+    "b0b36e1c63c02b53",
+    "c5c06628ef03cc10",
+    "e32258cac94f2f0b",
+    "ed97b0283f6dc903",
+    "f4309dc5ef3f1c7b",
+    "fce4b51d26b7f601"
    ],
    "ejemplos": [
-    "Ya es oficial: Ley Federal del Trabajo confirmó el descanso obligatorio de 30 minutos mínimos de comida y advirtió que si el trabajador no puede salir de la oficina ese tiempo debe pagarse como jornada laboral",
-    "Aunque la jornada laboral de 46 horas empieza oficialmente el 1 de enero de 2027, la mayoría de los trabajadores considera que las empresas no están listas para implementar el cambio y apenas un 7% ve ajustes reales en su centro de trabajo",
-    "Algunas empresas piden a sus empleados registrar salida en el reloj checador mientras los obligan a seguir trabajando, una práctica común que afecta directamente en las nóminas, pero que es completamente ilegal, vulnera la Ley Federal del Trabajo y constituye fraude laboral"
+    "Clientes de Coppel cerraron los accesos de una sucursal tras denunciar retiros no autorizados de hasta casi 98 mil pesos en sus cuentas de BanCoppel, mientras el banco apuntó a la vulneración de celulares y prometió revisar los casos en coordinación con la Condusef",
+    "Aprueba Congreso de Baja California cuentas públicas de organismos estatales y municipales",
+    "Congreso de Baja California aprueba cuentas públicas de organismos estatales y municipales"
    ]
   },
   {
-   "termino": "mantiene",
-   "n": 22,
-   "n_previo": 10,
+   "termino": "espana",
+   "n": 16,
+   "n_previo": 4,
    "momento": 12,
    "zonas": {
     "nacional": 13,
-    "Mexicali": 3,
-    "Tijuana": 3,
-    "Playas de Rosarito": 2,
-    "Ensenada": 1,
-    "estatal": 1
+    "Tijuana": 3
    },
    "fuentes": {
-    "imparcial": 17,
-    "uniradio": 2,
-    "afn": 1,
-    "gn-da769adb9964": 1,
+    "imparcial": 9,
+    "uniradio": 4,
+    "jornadabc": 2,
     "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "06244998cce340d2",
-    "0d333fe9a0a02c70",
-    "1074fc6c42802edf",
-    "11b8e2f67df18b11",
-    "1b76f9bb3a8fb707",
-    "1c48d89a55dee30d",
-    "2f57b98395e86114",
-    "38fc2c0fcb9502ce",
-    "3b92b59e1bb84e15",
-    "49f0577029b2962d",
-    "5ac846ef4b3c8bc8",
-    "5bbf943155fe6667",
-    "7b09909909690d1c",
-    "9dda6b2dea16e417",
-    "a18f352b24b363c9",
-    "a80bde866648738f",
-    "afc239302f005964",
-    "bd33d31bda840e97",
-    "c2babf312fd8669d",
-    "d96c2505cf4f1aa4",
-    "e1e8e3e4a099293d",
-    "e4a45e714d06f938"
+    "23289f596c4c5be9",
+    "4402ed909da7a435",
+    "4677775c88025386",
+    "51d9357568fc3ae8",
+    "5360ac79f03dc1f2",
+    "5635abe2f7abf0ee",
+    "6cc868d35a4c0039",
+    "73214fdcf2636527",
+    "9396dbabad5f0e48",
+    "ab9e580f53c42e27",
+    "d1f59d817a259adb",
+    "d94e182cd5b3f5de",
+    "dc9edec1ce38dde6",
+    "e1110635a396100a",
+    "fad2eb029c5b11cd",
+    "ff4b7b13e6b89982"
    ],
    "ejemplos": [
-    "El dólar se mantiene en 19.30 pesos en casas de cambio locales de Mexicali",
-    "Suprema Corte negó por unanimidad un amparo a Nueva Elektra del Milenio, de Ricardo Salinas Pliego, y confirmó que el cobro diferenciado del Derecho de Trámite Aduanero es constitucional, lo que mantiene la tarifa de 8 pesos por cada mil para mercancías sin tratado comercial",
-    "Mantiene Ramón Vázquez recorridos por colonias de Tijuana"
+    "México respeta resultados electorales en España: Sheinbaum",
+    "Alito Moreno reconoce triunfo de la derecha en España y felicita a Feijóo y Abascal por los resultados electorales del PP y Vox",
+    "Alberto Nuñez Feijóo: «España ha votado cambio y ha hablado claro»"
    ]
   },
   {
-   "termino": "denuncia",
-   "n": 21,
-   "n_previo": 9,
+   "termino": "gasolineras",
+   "n": 15,
+   "n_previo": 3,
    "momento": 12,
    "zonas": {
-    "nacional": 14,
-    "Tijuana": 5,
+    "Tijuana": 7,
+    "nacional": 6,
+    "Mexicali": 1,
+    "estatal": 1
+   },
+   "fuentes": {
+    "imparcial": 5,
+    "soltij": 3,
+    "afn": 2,
+    "uniradio": 2,
+    "jornadabc": 1,
+    "lavoz": 1,
+    "zeta": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "14ea7b968af2978b",
+    "1bc18adc18945aec",
+    "22a520056b8fd631",
+    "25dbb7197ba5aa90",
+    "26f0e1ccf10bebd6",
+    "3c8030133e8183f4",
+    "4996bb454c5ba248",
+    "624b9c06e94efe8b",
+    "638bb97054f63733",
+    "86b97d7647c937c5",
+    "910fccc12ce19f94",
+    "bfb4102a7a772087",
+    "d4b4e8bf4897032b",
+    "d7d7d87d09a52802",
+    "eed62bd938f39857"
+   ],
+   "ejemplos": [
+    "Empresariado y Contadores Públicos de Baja California prevén dificultades para eliminar pagos en efectivo en gasolineras",
+    "Advierte Onexpo BC exclusión de usuarios sin cuenta bancaria si eliminan efectivo en gasolineras",
+    "Luego de que Sheinbaum confirmó que eliminará el efectivo en algunos servicios, como gasolineras y casetas, la Secretaría de Hacienda apostó por el TAG para agilizar el cruce en autopistas y respaldó la transición con CoDi, la CURP Digital y el Expediente Digital Ciudadano"
+   ]
+  },
+  {
+   "termino": "intensas",
+   "n": 13,
+   "n_previo": 1,
+   "momento": 12,
+   "zonas": {
+    "nacional": 5,
+    "estatal": 4,
+    "San Diego": 2,
+    "Tijuana": 2
+   },
+   "fuentes": {
+    "imparcial": 4,
+    "afn": 1,
+    "bajanews": 1,
+    "gn-b69697f8b5c8": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-f8497491006c": 1,
+    "jornadabc": 1,
+    "kpbs": 1,
+    "soltij": 1,
+    "uniradio": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "107a68276d90a36f",
+    "222113dfccdfcb8c",
+    "3215d16e10fb5820",
+    "3771e2b47a39532f",
+    "4599dbc9b0d2982a",
+    "56e41c1a4655dc97",
+    "6549048af0b013f8",
+    "66573d7f0921f0cc",
+    "6c9ac8686a4b25b4",
+    "6d992599d25c3bfe",
+    "6e7482e587da35ad",
+    "7568d2b43ead7db2",
+    "da3183d464d2ae62"
+   ],
+   "ejemplos": [
+    "Emite Protección Civil BC aviso preventivo por lluvias fuertes a intensas",
+    "Prevén lluvias intensas y vientos de hasta 90 km/h en Baja California desde el martes",
+    "Lluvias intensas, oleaje elevado y posible nieve: así estará el clima en BC"
+   ]
+  },
+  {
+   "termino": "clases",
+   "n": 15,
+   "n_previo": 4,
+   "momento": 11,
+   "zonas": {
+    "estatal": 5,
+    "nacional": 5,
+    "Mexicali": 2,
     "Ensenada": 1,
+    "Tecate": 1,
+    "Tijuana": 1
+   },
+   "fuentes": {
+    "imparcial": 6,
+    "gn-36bce513f849": 2,
+    "afn": 1,
+    "gn-8c7449ec9af7": 1,
+    "gn-dabf30bb2bce": 1,
+    "lavoz": 1,
+    "radarbc": 1,
+    "soltij": 1,
+    "uniradio": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "00fd8be3b9bd66dc",
+    "0d6590f53046231a",
+    "196c46b3b0366d36",
+    "3360de1d7e43b63a",
+    "372a82b0d262e941",
+    "61b26fa0c6dad4da",
+    "6c9bb965e61d5877",
+    "7e2711be028463f1",
+    "8813539f612f4e8d",
+    "c664c6b11cf34fc8",
+    "d8358690d3ac8ecf",
+    "eac6e0226587ae89",
+    "f199a291474829fc",
+    "f41531c3d0c5d7b5",
+    "f41a574c4995ae88"
+   ],
+   "ejemplos": [
+    "¿Habrá suspensión de clases en diciembre 2026 por Consejo Técnico? Estas son las fechas oficiales de la SEP antes de vacaciones de invierno",
+    "Suspenden clases presenciales en BC por pronóstico de lluvias",
+    "Anuncia Gobierno de BC suspensión de clases: lunes en zona costa y martes en todo el estado"
+   ]
+  },
+  {
+   "termino": "playas",
+   "n": 56,
+   "n_previo": 46,
+   "momento": 10,
+   "zonas": {
+    "Tijuana": 28,
+    "Playas de Rosarito": 22,
+    "Ensenada": 6,
+    "nacional": 2,
+    "San Diego": 1
+   },
+   "fuentes": {
+    "imparcial": 15,
+    "rosarito": 11,
+    "afn": 7,
+    "zeta": 6,
+    "soltij": 4,
+    "gn-da769adb9964": 2,
+    "jornadabc": 2,
+    "uniradio": 2,
+    "gn-208187d76ea7": 1,
+    "gn-3c0307ff8bbc": 1,
+    "gn-6b7d3783657b": 1,
+    "gn-8c7449ec9af7": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-cf84c1e7e819": 1,
+    "gn-df1d301d141c": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "009fdf748d6d2ce3",
+    "0328d21260a5028e",
+    "03afbc665cb18c42",
+    "062e724dc1d8f9af",
+    "06b9de7e6ff20204",
+    "0d5814afd00909dd",
+    "1acf095fc5b1fd16",
+    "20098c102d78cb47",
+    "2933353ce6f48280",
+    "2f5837c2e0101703",
+    "2fff4aa44d03783d",
+    "35c91e66394c5e05",
+    "3b08c365e2f7ec86",
+    "4311b27147a088eb",
+    "43c5c891994a6038",
+    "45773290bb47597b",
+    "45b9e468e9b15a4c",
+    "4cc17bbd5b8ddf11",
+    "58dc328571939928",
+    "654982403f63bdb4",
+    "6e3a569c7a7fd9d5",
+    "70b3259f35eb5ab8",
+    "7e977692d27a689e",
+    "951985070f1cdcde",
+    "9b53108f1b1ebe8a",
+    "9cf17d21e3e13fa2",
+    "9dda6b2dea16e417",
+    "a261e63b854b5596",
+    "a597e403df570f6c",
+    "ac2c767de833b069",
+    "b1133a0f9b54ba7b",
+    "b1bd5dbdbbc2a30a",
+    "b584980f38d6c097",
+    "bd33d31bda840e97",
+    "c0389531bd6574fa",
+    "c2babf312fd8669d",
+    "cc0d0d9fa41b4daa",
+    "cf42c69e9fedbb11",
+    "d3a0f86722372819",
+    "d48c68b869f6072f",
+    "dadf11be8a5fe7d2",
+    "e1e5d105dd5a9dcb",
+    "e26e19bf15a8552f",
+    "e41c9438af82a84f",
+    "ee0d9252eb31bae2",
+    "ee95e07c1f4c80d2",
+    "f08ab7d295eb8976",
+    "f09f77edf9ac4b9a",
+    "f1a59dbc388becc2",
+    "f2e1a2694d03cdbb",
+    "f31d3c1056d4fe39",
+    "f404938a33d3aa8f",
+    "f4dc17182450e43e",
+    "f55868443146d6a5",
+    "f89f47a542344d79",
+    "ffaa25039f1a0b38"
+   ],
+   "ejemplos": [
+    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
+    "Área verde en Playas de Tijuana, “en el limbo legal”"
+   ]
+  },
+  {
+   "termino": "alerta",
+   "n": 24,
+   "n_previo": 14,
+   "momento": 10,
+   "zonas": {
+    "nacional": 10,
+    "Tijuana": 5,
+    "Ensenada": 2,
+    "Playas de Rosarito": 2,
+    "estatal": 2,
+    "Mexicali": 1,
+    "San Diego": 1,
+    "Tecate": 1
+   },
+   "fuentes": {
+    "imparcial": 9,
+    "uniradio": 7,
+    "afn": 3,
+    "soltij": 2,
+    "gn-208187d76ea7": 1,
+    "jornadabc": 1,
+    "rosarito": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "1373fa9f048b882c",
+    "20ebabec3374627c",
+    "222113dfccdfcb8c",
+    "23c229f9ed0bcf0d",
+    "389314ad2a077f39",
+    "6b8cb3ce9a0bbf91",
+    "7bf5f267209c57f3",
+    "7d248e9ede30aeb9",
+    "82333b88a3b66310",
+    "9e3b27ee1ffb9456",
+    "a0ab257c003647ab",
+    "a6ae704e352813ed",
+    "aa258cb19dedc378",
+    "b3c88304a5eb4c72",
+    "c150e621e2ca8cfb",
+    "cc78bef08ea24cea",
+    "e3404f010d86b05e",
+    "e9944d128317af04",
+    "eb3850c27099d35b",
+    "eedcb676588443a0",
+    "f1a75f899226cf7e",
+    "f25df3d4f8096150",
+    "f9031c2d086ef684",
+    "fe043b2dca0835b1"
+   ],
+   "ejemplos": [
+    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
+    "El deshielo en el Ártico está acercando a especies que antes nunca se cruzaban y ya ha dado origen a animales híbridos como el “pizzly” y el “narluga”, un fenómeno que alerta a los biólogos por sus riesgos genéticos",
+    "Tormenta en San Diego: fuertes lluvias, alerta de inundaciones y carreteras peligrosas"
+   ]
+  },
+  {
+   "termino": "federal",
+   "n": 21,
+   "n_previo": 11,
+   "momento": 10,
+   "zonas": {
+    "nacional": 14,
+    "San Diego": 2,
+    "estatal": 2,
+    "Playas de Rosarito": 1,
+    "San Quintín": 1,
     "Tecate": 1
    },
    "fuentes": {
     "imparcial": 12,
-    "afn": 3,
-    "uniradio": 3,
-    "gn-36bce513f849": 1,
+    "gn-da769adb9964": 2,
+    "uniradio": 2,
+    "gn-c1d6f8717505": 1,
+    "kpbs": 1,
+    "rosarito": 1,
+    "tecate": 1,
+    "timessd": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "1b4b105be32c0375",
+    "1e25a1b6d7d7869a",
+    "21c3e212638e41fd",
+    "27316262586b1b1a",
+    "3085848724576d74",
+    "3089a0bc78d8ff7b",
+    "4795a3b065111a27",
+    "563bb6a5d477c57b",
+    "56ad3bbc4391df5f",
+    "5a73ab2b7963d2dd",
+    "797fd0a8d5df2db1",
+    "843a4f899604817b",
+    "9e3b27ee1ffb9456",
+    "a45b5490ab466a66",
+    "d1e66fab36d78d16",
+    "d1feb68fe082b456",
+    "dc85bbf8c3bd7c87",
+    "e4f15a6824ef0dc8",
+    "ea48f8580cc5e4e1",
+    "fd37741431bd1fae",
+    "fdd7440f678afeb4"
+   ],
+   "ejemplos": [
+    "BC homologará su ley de economía circular con la federal",
+    "CEJUM San Quintín recibe certificación federal de integridad",
+    "Suprema Corte fijó los límites para que las autoridades rastreen celulares en México y aclaró que ubicar un teléfono en tiempo real no permite leer mensajes ni escuchar llamadas, mientras que los registros que guardan las compañías telefónicas solo pueden entregarse con la autorización de un juez federal"
+   ]
+  },
+  {
+   "termino": "pronostico lluvias",
+   "n": 10,
+   "n_previo": 0,
+   "momento": 10,
+   "zonas": {
+    "Ensenada": 3,
+    "estatal": 3,
+    "Mexicali": 2,
+    "Tecate": 1,
+    "Tijuana": 1
+   },
+   "fuentes": {
+    "gn-36bce513f849": 2,
+    "imparcial": 2,
+    "uniradio": 2,
+    "afn": 1,
+    "lavoz": 1,
+    "radarbc": 1,
+    "soltij": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "00fd8be3b9bd66dc",
+    "372a82b0d262e941",
+    "3ecbd8e8fbc455b8",
+    "61b26fa0c6dad4da",
+    "6c9bb965e61d5877",
+    "7e2711be028463f1",
+    "c48e3acdc6d525b5",
+    "d2a1d30d7a0c15e1",
+    "eac6e0226587ae89",
+    "f41531c3d0c5d7b5"
+   ],
+   "ejemplos": [
+    "Suspenden clases presenciales en BC por pronóstico de lluvias",
+    "Suspenden clases presenciales en Baja California ante el pronóstico de lluvias",
+    "Mexicali reprograma operativo “Mueble Viejo” por pronóstico de lluvias; se realizará del 9 al 13 de diciembre"
+   ]
+  },
+  {
+   "termino": "carretera",
+   "n": 21,
+   "n_previo": 12,
+   "momento": 9,
+   "zonas": {
+    "San Felipe": 10,
+    "Mexicali": 7,
+    "Tijuana": 5,
+    "Ensenada": 1,
+    "Playas de Rosarito": 1,
+    "nacional": 1
+   },
+   "fuentes": {
+    "imparcial": 6,
+    "lavoz": 4,
+    "gn-df1d301d141c": 2,
+    "gn-17ea95b57971": 1,
+    "gn-208187d76ea7": 1,
+    "gn-b69697f8b5c8": 1,
+    "gn-d33696b00d82": 1,
+    "gn-da769adb9964": 1,
     "jornadabc": 1,
+    "rosarito": 1,
+    "soltij": 1,
     "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "00455b9667888e17",
-    "13b5068ab46e1ea8",
-    "226f91ba57c757bc",
-    "35ce4519d460933c",
-    "3f37c6b0d9582c6a",
-    "5bcd5d384c240f98",
-    "5bd2bdc7fc0379aa",
-    "76ba80140172e6b4",
-    "7e28b6955a559533",
-    "807accfb4dd95b9f",
-    "87aaf480db233523",
-    "9d5d69d8e132d10d",
-    "a5e1e37739bd2065",
-    "ad3dc71948e63bce",
-    "b05978f114ceac15",
-    "b88a808927080870",
-    "c44511c7ce24fb8e",
-    "c58a3d60b05df46f",
-    "ed6dc38659687101",
-    "f4309dc5ef3f1c7b",
-    "fa17f4eb32fd10ff"
+    "0bdf8b138fe5c0b9",
+    "208184b45892d9b6",
+    "2c95210a0ad49c41",
+    "57362b4ce3ade377",
+    "691cdc1509a68a14",
+    "6e751bfd721fa40a",
+    "74d06150d3decb5d",
+    "7d76ae254e627cfe",
+    "85af80dd429f23e7",
+    "8b16c506546705a0",
+    "ae03870df13fd59e",
+    "b25d26f87428b11d",
+    "b7210ffe326cd1f6",
+    "c84dca07a38d7bba",
+    "cfaf2815f9a2a6a3",
+    "d0cf3719b130de19",
+    "dd4d7f6165841e6f",
+    "e2aecad8f11a8307",
+    "e7843e7ad09ead57",
+    "ec9d8a87048bf2a3",
+    "fa318055a19f9f96"
    ],
    "ejemplos": [
-    "Entran a casa para exigir que retiren una denuncia; detienen a tres hombres",
-    "Influencer denuncia que su esposa finlandesa lleva 50 días detenida por el ICE pese a estar en trámite de residencia y pide la intervención del presidente de Finlandia",
-    "La UIF denuncia a Guadalupe Taddei Zavala, junto a familiares, exfuncionarios del INE y empresarios por presunto lavado de dinero y delitos fiscales mientras la FGR investiga una posible red de corrupción en contratos electorales"
+    "Muere mamá de niña fallecida en volcadura de carretera Mexicali-Tijuana",
+    "Muere mamá de la menor que falleció en choque sobre carretera Tijuana",
+    "Hallan osamenta en carretera Ensenada-Valle de la Trinidad"
    ]
   },
   {
-   "termino": "evitar",
-   "n": 19,
-   "n_previo": 7,
-   "momento": 12,
+   "termino": "entrega",
+   "n": 15,
+   "n_previo": 6,
+   "momento": 9,
    "zonas": {
-    "nacional": 11,
     "Tijuana": 6,
-    "Mexicali": 1,
-    "Playas de Rosarito": 1,
-    "San Diego": 1
+    "nacional": 6,
+    "Mexicali": 2,
+    "Tecate": 1
    },
    "fuentes": {
-    "imparcial": 10,
+    "imparcial": 5,
     "afn": 2,
-    "soltij": 2,
+    "jornadabc": 2,
+    "lavoz": 2,
     "uniradio": 2,
-    "gn-b19603df3d29": 1,
+    "gn-13673d523490": 1,
+    "gn-6327d1dd772f": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "116857197a210eea",
+    "422d985853661c0b",
+    "563bb6a5d477c57b",
+    "5d3ee1d3c99edcec",
+    "7021a18ca90d48e5",
+    "73fe835ec79eef79",
+    "8528568fe8fb39a4",
+    "95812a506e0e1772",
+    "95c67c32bf09260f",
+    "97ad61d80db66ede",
+    "9f5a3d4a6914d4f0",
+    "ad221c066f2073b2",
+    "bd3b695c6f070a80",
+    "f199ad37947584ca",
+    "f2cb00468832340e"
+   ],
+   "ejemplos": [
+    "Caliente entrega obras a Escuela Rancho Tres Piedras con 200 mil pesos recaudados",
+    "UABC entrega certificados laborales a 133 estudiantes",
+    "Mientras Corea del Sur entrega hasta casi 2 millones de pesos a familia de recién nacidos para “impulsar” la natalidad, en México la SCJN incluso tuvo que invalidar una norma que cobraba por registrar bebés"
+   ]
+  },
+  {
+   "termino": "black",
+   "n": 14,
+   "n_previo": 5,
+   "momento": 9,
+   "zonas": {
+    "nacional": 7,
+    "San Diego": 6,
+    "Mexicali": 1
+   },
+   "fuentes": {
+    "imparcial": 6,
+    "kpbs": 3,
+    "uniradio": 3,
     "jornadabc": 1,
     "timessd": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "1cbdd2159c7c7274",
-    "25faf1b1abb6ca17",
-    "34db6b64db0b31ba",
-    "3febfb10f7416cdc",
-    "454b127cc98ff939",
-    "4795a3b065111a27",
-    "4e62ad89978e8a6c",
-    "541de92117126726",
-    "6c831ed8cc1b5657",
-    "6e5277f6daf1c4c5",
-    "72de2e429ccef59a",
-    "824736a0011ec2fa",
-    "96f699382d10e566",
-    "9713765d59050491",
-    "af4238b120f625d9",
-    "bd8fc84509de00cb",
-    "cf2fa443851593e1",
-    "fb62bee467659155",
-    "ffd4c5234b017da4"
-   ],
-   "ejemplos": [
-    "Piden obispos de México al INE evitar sobrerrepresentación en 2027",
-    "Comice pide mantenimiento permanente para evitar reconstruir vialidades",
-    "Cómo evitar subir de peso en diciembre: ejercítate ya, hidrátate y come con conciencia"
-   ]
-  },
-  {
-   "termino": "black",
-   "n": 16,
-   "n_previo": 4,
-   "momento": 12,
-   "zonas": {
-    "nacional": 8,
-    "San Diego": 7,
-    "Mexicali": 1
-   },
-   "fuentes": {
-    "imparcial": 7,
-    "kpbs": 3,
-    "uniradio": 3,
-    "timessd": 2,
-    "jornadabc": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "07af6beb0357ad58",
     "090315d1d15fb473",
     "1015c1ee0aecfc7b",
     "1780af37505edbae",
@@ -1031,7 +963,6 @@
     "9713765d59050491",
     "9d353133be2158ed",
     "b58309fb3460918d",
-    "ce5448a2e28e0118",
     "da0c6fe25d0bf638",
     "e06dda55b1915b95",
     "f05adcab49078ead",
@@ -1044,289 +975,184 @@
    ]
   },
   {
-   "termino": "kilos",
+   "termino": "espera",
    "n": 14,
-   "n_previo": 2,
-   "momento": 12,
+   "n_previo": 5,
+   "momento": 9,
    "zonas": {
     "Tijuana": 6,
-    "nacional": 6,
-    "Mexicali": 2
-   },
-   "fuentes": {
-    "imparcial": 7,
-    "zeta": 2,
-    "afn": 1,
-    "jornadabc": 1,
-    "lavoz": 1,
-    "rosarito": 1,
-    "uniradio": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "02709c5c2ff98e7a",
-    "059481a2bea96163",
-    "1d1cc3bb87264ebe",
-    "289a4ecf366daeed",
-    "2ac8225cf1a0cbe5",
-    "4fb600f4b8b48466",
-    "8c68cc6c834770c3",
-    "9ca46da5768baf5c",
-    "9f4ee8aaf3c51640",
-    "a6869f38ad4c9b05",
-    "b1c6b0ac5828e3a1",
-    "c20e21990f14cce8",
-    "f334a3839824b094",
-    "ff159ea3c70ae14a"
-   ],
-   "ejemplos": [
-    "Aseguran 12 kilos de presunta cocaína en autobús con destino a Estados Unidos en Tijuana",
-    "Aseguran 12 kilos de presunta cocaína en autobús de la Central Camionera; tenía destino a EE.UU",
-    "Desafían a los 30 pisos con 30 kilos en el Reto 30 de Bomberos en Tijuana"
-   ]
-  },
-  {
-   "termino": "ines gomez mont",
-   "n": 13,
-   "n_previo": 1,
-   "momento": 12,
-   "zonas": {
-    "nacional": 10,
-    "Tijuana": 3
+    "Mexicali": 3,
+    "nacional": 3,
+    "estatal": 2,
+    "San Felipe": 1
    },
    "fuentes": {
     "imparcial": 5,
-    "uniradio": 5,
     "afn": 2,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "1b7d97d4c9b6ec64",
-    "297e36c5db64fbd1",
-    "3ab97fba76f8301a",
-    "4402ed909da7a435",
-    "5360ac79f03dc1f2",
-    "7252010ae529d126",
-    "73214fdcf2636527",
-    "81ec25255c8f7783",
-    "a75c1a439efe6d0b",
-    "ab9e580f53c42e27",
-    "d94e182cd5b3f5de",
-    "e3d2f6c6ce8c5ea3",
-    "f3986c118271d2fd"
-   ],
-   "ejemplos": [
-    "Amiga de Inés Gómez Mont amenaza a conductores de Ventaneando con exhibir sus secretos y llama “viejo deprabado” a Pedro Sola",
-    "Luego de que Inés Gómez Mont abandonó Estados Unidos y voló a España tras tres semanas bajo custodia migratoria, Sheinbaum exigió explicaciones a Washington y recordó que México ha entregado a 94 presuntos delincuentes",
-    "Sheinbaum lanza contundente declaración sobre Inés Gómez Mont"
-   ]
-  },
-  {
-   "termino": "miss universo",
-   "n": 13,
-   "n_previo": 1,
-   "momento": 12,
-   "zonas": {
-    "nacional": 13
-   },
-   "fuentes": {
-    "imparcial": 12,
+    "gn-f8497491006c": 2,
+    "gn-b69697f8b5c8": 1,
+    "kpbs": 1,
+    "lavoz": 1,
+    "soltij": 1,
     "uniradio": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "2203a21e55663166",
-    "222fb9543936dab5",
-    "322c9d06c99966ba",
-    "3b92b59e1bb84e15",
-    "4e9de3e55b942389",
-    "688bb00861011f87",
-    "9c0c0e688dabe36c",
-    "a50fefde14e57740",
-    "a54eee8d679dc706",
-    "a8946b0f107e8e43",
-    "c3aef9c364aafd88",
-    "e3062551ed24d194",
-    "e8d2ac28ad404632"
+    "1371fd99509a8f26",
+    "177b1d8eaeb1c3cb",
+    "21d23dabf2675f29",
+    "3170328a463c6c30",
+    "3b7ce6f92b95acf5",
+    "57630d07670c5e1d",
+    "5e1a484775cbd739",
+    "8c747a70b332c6ca",
+    "9b33cb94db23b8ae",
+    "9e3b27ee1ffb9456",
+    "a98e92821c6b8a73",
+    "c0623244d97ad0a0",
+    "d3f11c965deb7902",
+    "dcb32b5f80b4ae4e"
    ],
    "ejemplos": [
-    "Miss Universo anuncia las 30 semifinalistas en su edición 2026, México entra al Top",
-    "¿Quién es el esposo de Jennifer Barreto, la nueva Miss Universo 2026?",
-    "Jennifer Barreto, la primera mujer casada y con una hija en ganar Miss Universo"
+    "Tijuana espera lluvias de hasta 51 milímetros y tormentas eléctricas entre lunes y miércoles",
+    "San Felipe espera lluvias y vientos de 90 km/h este martes",
+    "¡Se acabó la espera! México vence a Haití para regresar al Mundial Femenil tras 12 años de ausencia y a los Juegos Olímpicos después de 24 años"
    ]
   },
   {
-   "termino": "cinco",
-   "n": 28,
-   "n_previo": 17,
-   "momento": 11,
+   "termino": "oficial",
+   "n": 13,
+   "n_previo": 4,
+   "momento": 9,
    "zonas": {
-    "nacional": 17,
-    "Tijuana": 4,
-    "estatal": 3,
-    "Mexicali": 2,
-    "Playas de Rosarito": 2
+    "nacional": 10,
+    "Tecate": 1,
+    "Tijuana": 1,
+    "estatal": 1
    },
    "fuentes": {
-    "imparcial": 15,
-    "uniradio": 6,
-    "zeta": 3,
+    "imparcial": 10,
     "afn": 1,
-    "gn-b69697f8b5c8": 1,
-    "lavoz": 1,
-    "rosarito": 1
+    "gn-bcb3aac555e0": 1,
+    "uniradio": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "01f3b1eaf62e320b",
-    "02709c5c2ff98e7a",
-    "21d23dabf2675f29",
-    "22aa17d3207f3620",
-    "2ac8225cf1a0cbe5",
-    "2d0e7ca27d517760",
-    "3b78d72ac18dedf7",
-    "402f45db3c855aaf",
-    "45cd2d562e5adccc",
-    "487bec13a1e66947",
-    "4d2acdec0809d25d",
-    "5cb2caf93a1b38d3",
-    "5d8ab66f15e99816",
-    "63856659f7300bb3",
-    "7c474f5b4816dbbf",
-    "7d6adad444216134",
-    "9f5a3d4a6914d4f0",
-    "9f621628a9246382",
-    "c16d93c030b49fde",
-    "c3c1c37499805925",
-    "c3cb49a4a3b0a447",
-    "d0bf159df0541d7b",
-    "da0c6fe25d0bf638",
-    "e633649d4e10885f",
-    "ea09496e2d486610",
-    "eca065f03c29c787",
-    "ecc1ccf854d7a858",
-    "ff163c35519f6ef4"
+    "04068f9d84b3c303",
+    "192833adeac3a9b4",
+    "1f57203d6320581e",
+    "515f5f785378a25e",
+    "5f93a934a7188402",
+    "86b97d7647c937c5",
+    "9e3b27ee1ffb9456",
+    "af4238b120f625d9",
+    "b13ff6c2c95b2b80",
+    "c664c6b11cf34fc8",
+    "d12b0f0b381a5260",
+    "d1feb68fe082b456",
+    "e4f15a6824ef0dc8"
    ],
    "ejemplos": [
-    "Rescatan a cinco personas varadas en la Laguna Salada",
-    "Un dron ayudó a localizar a cinco personas varadas en la Laguna Salada",
-    "Concluye FGR cateos en cinco inmuebles ligados a presunta red de corrupción en el INE"
+    "Ya es oficial: SAT podrá cobrar impuestos a empresas y trabajadores independientes por depósitos bancarios no aclarados tras el fallo de la Suprema Corte que eliminó la obligación de detallar movimiento por movimiento",
+    "Ya es oficial: Ley Federal del Trabajo confirmó el descanso obligatorio de 30 minutos mínimos de comida y advirtió que si el trabajador no puede salir de la oficina ese tiempo debe pagarse como jornada laboral",
+    "¿Habrá clases mañana lunes 30 de noviembre por la tormenta invernal? Esto dice el calendario oficial de la SEP y qué medidas aplican por frío"
    ]
   },
   {
-   "termino": "luis",
-   "n": 22,
-   "n_previo": 11,
-   "momento": 11,
+   "termino": "pagos",
+   "n": 13,
+   "n_previo": 4,
+   "momento": 9,
    "zonas": {
-    "nacional": 17,
-    "Tijuana": 3,
-    "Mexicali": 2
+    "nacional": 6,
+    "Tijuana": 5,
+    "San Diego": 1,
+    "estatal": 1
    },
    "fuentes": {
-    "imparcial": 12,
-    "uniradio": 3,
+    "imparcial": 5,
     "afn": 2,
-    "gn-291a95aaf8ce": 1,
-    "gn-906741a25e9c": 1,
-    "gn-a77e2d607939": 1,
+    "soltij": 2,
+    "uniradio": 2,
+    "jornadabc": 1,
+    "timessd": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "25dbb7197ba5aa90",
+    "3c8030133e8183f4",
+    "3d6547f5477d01cc",
+    "51911ef50827c6d6",
+    "638bb97054f63733",
+    "86b97d7647c937c5",
+    "910fccc12ce19f94",
+    "a41b89d43ddaf390",
+    "d4b4e8bf4897032b",
+    "d7d7d87d09a52802",
+    "eed62bd938f39857",
+    "f22434f1e4132683",
+    "f3d967ee8ee40e1c"
+   ],
+   "ejemplos": [
+    "La lavadora semiautomática Mabe de 22 kg doble tina cuesta $6,255 MXN en Mercado Libre, con 32% de descuento sobre $9,199 MXN, envío gratis a todo el país y pagos a meses sin intereses",
+    "Empresariado y Contadores Públicos de Baja California prevén dificultades para eliminar pagos en efectivo en gasolineras",
+    "Un auditor encuentra supervisión insuficiente de los pagos de Medi-Cal"
+   ]
+  },
+  {
+   "termino": "serie",
+   "n": 13,
+   "n_previo": 4,
+   "momento": 9,
+   "zonas": {
+    "nacional": 7,
+    "Mexicali": 3,
+    "Tijuana": 3,
+    "San Diego": 2
+   },
+   "fuentes": {
+    "imparcial": 7,
+    "uniradio": 3,
+    "afn": 1,
     "jornadabc": 1,
     "lavoz": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "014f3871b9ea5393",
-    "059481a2bea96163",
-    "06d82c86a3de1b96",
-    "078a078dbee00f68",
-    "201656cdb3efebf1",
-    "208184b45892d9b6",
-    "2ecc6d2a69ef48a5",
-    "42485685b8c962a0",
-    "462ccb3446b3d4bf",
+    "0d339abb40dfb7c5",
+    "16f3901715b66434",
+    "1beef9257a17db85",
+    "480094840b12fb7f",
+    "487bec13a1e66947",
+    "642e7247ba63cf8f",
     "772af8bc03b2c905",
-    "7d6d93f60e86abef",
-    "7d8d612d2128125d",
-    "86b73a00a077b35d",
-    "8c1f143d35eaadc3",
-    "a21fe73525be4016",
-    "ae03870df13fd59e",
-    "b99f11a55e125a73",
-    "cb6ae96f1fec09f4",
-    "f299e3a887499695",
-    "fd5d8cf2f664956d",
-    "ff159ea3c70ae14a",
-    "ffb8696683c82e4c"
+    "79dbf9bf25a99b05",
+    "a146e03bce4e772e",
+    "abc17e17a1f12d95",
+    "cc03b3f320d2527a",
+    "d8e9373c63bf3daf",
+    "fb90b51866a26c5b"
    ],
    "ejemplos": [
-    "Llevarán servicios gratuitos y descuentos al Parque La Tortuga en San Luis",
-    "Choque y volcadura en carretera Mexicali-San Luis deja un muerto y dos lesionados",
-    "Reportan un hombre sin vida, tras accidente en carretera Mexicali-San Luis Río Colorado"
-   ]
-  },
-  {
-   "termino": "presunta",
-   "n": 21,
-   "n_previo": 10,
-   "momento": 11,
-   "zonas": {
-    "nacional": 12,
-    "Tijuana": 8,
-    "Playas de Rosarito": 1
-   },
-   "fuentes": {
-    "imparcial": 11,
-    "uniradio": 5,
-    "soltij": 2,
-    "afn": 1,
-    "gn-31193328f8e2": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "1b50f0fb64531ece",
-    "289a4ecf366daeed",
-    "308583127afe0170",
-    "47687d8fd6426c55",
-    "541506bcec55ae58",
-    "64b9af73334b57d6",
-    "70a29025e8eeccdd",
-    "802d9ad99fe6878c",
-    "87aaf480db233523",
-    "a160762539a9847f",
-    "b1c6b0ac5828e3a1",
-    "b848c9c9ef854007",
-    "cf4d4790f9253aa2",
-    "d197255b49fa0078",
-    "d7395da16590ac9f",
-    "ec9434eb3efc387c",
-    "ecc1ccf854d7a858",
-    "ed6dc38659687101",
-    "f0976c7b801156b4",
-    "f9d6ed08e4e18d0c",
-    "ff543b6ec44278f8"
-   ],
-   "ejemplos": [
-    "Policía Estatal dispara al suelo durante detención por presunta posesión de narcóticos; SSPC asegura que buscaba proteger a los agentes y ciudadanos",
-    "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
-    "Aseguran 12 kilos de presunta cocaína en autobús con destino a Estados Unidos en Tijuana"
+    "\"Me gustaría que nos sentáramos a hablar\": Luis de Llano pide conversar con Sasha Sokol y critica la serie de Timbiriche",
+    "Naranjeros empareja la serie vs Águilas de Mexicana con gran actuación ofensiva",
+    "Águilas de Mexicali cae ante Naranjeros y empareja la serie en el Fernando Valenzuela"
    ]
   },
   {
    "termino": "rocha moya",
-   "n": 11,
-   "n_previo": 0,
-   "momento": 11,
+   "n": 10,
+   "n_previo": 1,
+   "momento": 9,
    "zonas": {
     "nacional": 6,
-    "Tijuana": 5
+    "Tijuana": 4
    },
    "fuentes": {
     "imparcial": 3,
     "uniradio": 3,
-    "afn": 2,
     "zeta": 2,
+    "afn": 1,
     "jornadabc": 1
    },
    "un_solo_medio": false,
@@ -1335,7 +1161,6 @@
     "200f0b5a567bad53",
     "4e22775d73228c83",
     "520e8f2fcfab3abc",
-    "6c1999dc06be7a5a",
     "a0dd075ca70a47dc",
     "b0b36e1c63c02b53",
     "c5c06628ef03cc10",
@@ -1350,131 +1175,204 @@
    ]
   },
   {
-   "termino": "hacia",
-   "n": 17,
-   "n_previo": 7,
-   "momento": 10,
+   "termino": "malecon felipe",
+   "n": 9,
+   "n_previo": 0,
+   "momento": 9,
    "zonas": {
-    "nacional": 9,
-    "Tijuana": 7,
-    "San Diego": 3,
-    "Mexicali": 1
+    "San Felipe": 9
    },
    "fuentes": {
-    "imparcial": 9,
-    "gn-f8497491006c": 5,
-    "jornadabc": 1,
-    "uniradio": 1,
-    "zeta": 1
+    "afn": 2,
+    "gn-53fe2da95fac": 1,
+    "gn-6327d1dd772f": 1,
+    "gn-71bdf47d1e88": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-da769adb9964": 1,
+    "gn-dc5a4d87b215": 1,
+    "imparcial": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "02968b33f930d692",
-    "1371fd99509a8f26",
-    "23289f596c4c5be9",
-    "3b78d72ac18dedf7",
-    "3c8030133e8183f4",
-    "52dda685a969f363",
-    "5bcd5d384c240f98",
-    "6e7482e587da35ad",
-    "7954eb113bea9bbd",
-    "7e72de3c5281bbf2",
-    "84e2373d8741a8c3",
-    "89c1f56c5856cd24",
-    "993fad8c53fdd12a",
-    "9f5a3d4a6914d4f0",
-    "a31c7fc3b2a6beda",
-    "a8fc3a09f6a938d8",
-    "d4b4e8bf4897032b"
+    "04535b7648348b14",
+    "161ebeedf68c4431",
+    "4a7efdfc65025457",
+    "65fbc71463cf7280",
+    "9e864b2fea6b3362",
+    "adcff9aed0552763",
+    "d66c915eb9752ae5",
+    "df1cd05ccee95323",
+    "f5d7445f1e60b1b5"
    ],
    "ejemplos": [
-    "La participación electoral en España alcanza el 68.1% y supera la de 2023 mientras la derecha se perfila hacia una mayoría que podría poner fin al Gobierno de Pedro Sánchez",
-    "Hacienda aclara que el efectivo no se eliminará totalmente a partir del 18 de diciembre en gasolineras ni casetas, marca un avance gradual a pagos digitales en 2027 y deja abierta la ruta hacia el cobro electrónico",
-    "“Sabemos que podemos hacer historia”, en el Tri Femenil, dice Blanca Félix con la mirada hacia Brasil 2027"
+    "Invertirán 60 millones en renovar el malecón de San Felipe",
+    "Renovarán malecón de San Felipe con inversión de 60 millones de pesos",
+    "Destinarán 60 millones de pesos a renovar el malecón de San Felipe"
    ]
   },
   {
-   "termino": "minutos",
-   "n": 16,
-   "n_previo": 6,
-   "momento": 10,
+   "termino": "nino",
+   "n": 40,
+   "n_previo": 32,
+   "momento": 8,
    "zonas": {
-    "Tijuana": 9,
-    "San Diego": 6,
-    "nacional": 6,
-    "Mexicali": 4
+    "Tijuana": 19,
+    "nacional": 10,
+    "Ensenada": 4,
+    "Playas de Rosarito": 4,
+    "San Diego": 2,
+    "Tecate": 1,
+    "estatal": 1
    },
    "fuentes": {
-    "gn-f8497491006c": 10,
-    "imparcial": 5,
-    "uniradio": 1
+    "imparcial": 14,
+    "afn": 4,
+    "jornadabc": 4,
+    "soltij": 3,
+    "uniradio": 3,
+    "zeta": 3,
+    "gn-dc1580cd9943": 2,
+    "kpbs": 2,
+    "rosarito": 2,
+    "gn-08669c4d9d25": 1,
+    "gn-103211177a97": 1,
+    "inewsource": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "1371fd99509a8f26",
-    "1b4b105be32c0375",
-    "26e9ffa990855eea",
-    "52dda685a969f363",
-    "53276c866ca10bc5",
-    "5e1a484775cbd739",
-    "68b9cf14303c9b55",
-    "6e7482e587da35ad",
-    "84e2373d8741a8c3",
-    "993fad8c53fdd12a",
-    "af616dceaa96ef17",
-    "d1e66fab36d78d16",
-    "d1feb68fe082b456",
-    "d7f5849226a69ea8",
-    "ed0ca057f17deec1",
-    "f75d770640813573"
+    "01bbea3246ff4f4d",
+    "0cefe25ca5a0754f",
+    "10e8b292778dfc71",
+    "1373fa9f048b882c",
+    "177b1d8eaeb1c3cb",
+    "19b032432c77adbe",
+    "1e66549ab5a0ba89",
+    "24df7d7da3be74a1",
+    "32fe77f428d69f36",
+    "3473c0f69927f378",
+    "3b7194c89041e00f",
+    "3e2e59ac1c4f3b65",
+    "438ebebab0c47ab2",
+    "4ae69a612f7275d7",
+    "4c8f0987f04c94fc",
+    "58342ff90dfc92a9",
+    "595577b99a1a354f",
+    "777659931b7ed0ba",
+    "7a23e23248d4fa3e",
+    "802d9ad99fe6878c",
+    "880c1087eedd23f0",
+    "890d93abd2ae20cd",
+    "96ecf32a73e33c42",
+    "9c0085aae31c2d23",
+    "a0ab257c003647ab",
+    "b07efa22b5445821",
+    "b15db7fa61e4dc4b",
+    "b808ee0674a937b4",
+    "be091e529bf640ce",
+    "c150e621e2ca8cfb",
+    "cf42c69e9fedbb11",
+    "cfb9ba2079c4ac61",
+    "d1ee12f6fbb8a658",
+    "d7fe353779bb4df5",
+    "e3404f010d86b05e",
+    "e6ac044e4103a63c",
+    "ec6d4c1a337f8dac",
+    "ed0d04312bcfcdbf",
+    "f08ab7d295eb8976",
+    "fbbf83cd2830db10"
    ],
    "ejemplos": [
-    "Aunque muchas empresas compraron mobiliario para acatar la Ley Silla, especialistas advirtieron que poner asientos no es suficiente para cumplir y podrían recibir multas de hasta 565 mil 700 pesos si no hacen recorridos con la comisión de higiene, documentan puesto por puesto dónde van las sillas ante la STPS y garantizan pausas de descanso aparte de los 30 minutos para comer",
-    "Ya es oficial: Ley Federal del Trabajo confirmó el descanso obligatorio de 30 minutos mínimos de comida y advirtió que si el trabajador no puede salir de la oficina ese tiempo debe pagarse como jornada laboral",
-    "Cortinas blancas limpias en 10 a 15 minutos: los pasos para retirar el polvo acumulado sin quitarlas de la ventana ni tener que lavarlas"
+    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+    "Rosarito eleva al máximo nivel de alertamiento por lluvias de El Niño",
+    "En Tijuana faltan 18 desarenadores; podría colapsar la red hidráulica ante lluvias del Niño"
+   ]
+  },
+  {
+   "termino": "cinco",
+   "n": 26,
+   "n_previo": 18,
+   "momento": 8,
+   "zonas": {
+    "nacional": 16,
+    "Tijuana": 4,
+    "estatal": 3,
+    "Playas de Rosarito": 2,
+    "Mexicali": 1
+   },
+   "fuentes": {
+    "imparcial": 15,
+    "uniradio": 5,
+    "zeta": 3,
+    "afn": 1,
+    "gn-b69697f8b5c8": 1,
+    "rosarito": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "01f3b1eaf62e320b",
+    "02709c5c2ff98e7a",
+    "21d23dabf2675f29",
+    "22aa17d3207f3620",
+    "2ac8225cf1a0cbe5",
+    "2d0e7ca27d517760",
+    "3b78d72ac18dedf7",
+    "45cd2d562e5adccc",
+    "487bec13a1e66947",
+    "4e64fd1643e84b3b",
+    "5cb2caf93a1b38d3",
+    "5d8ab66f15e99816",
+    "63856659f7300bb3",
+    "7c474f5b4816dbbf",
+    "7d6adad444216134",
+    "9f5a3d4a6914d4f0",
+    "aa72a778ea324d6a",
+    "c16d93c030b49fde",
+    "c3c1c37499805925",
+    "c3cb49a4a3b0a447",
+    "d0bf159df0541d7b",
+    "da0c6fe25d0bf638",
+    "e633649d4e10885f",
+    "ea09496e2d486610",
+    "eca065f03c29c787",
+    "ecc1ccf854d7a858"
+   ],
+   "ejemplos": [
+    "Nicolas Sarkozy recibe cinco años de cárcel por financiar su campaña presidencial de 2007 con dinero del régimen de Gadafi",
+    "Nicolas Sarkozy recibe cinco años de prisión en apelación por el caso de financiamiento libio; no irá a la cárcel por ahora",
+    "Rescatan a cinco personas varadas en la Laguna Salada"
    ]
   }
  ],
  "descartados": [
   {
    "termino": "estados",
-   "n": 58,
+   "n": 49,
    "porque": "duplica «estados unidos»"
   },
   {
    "termino": "unidos",
-   "n": 51,
+   "n": 43,
    "porque": "duplica «estados unidos»"
   },
   {
-   "termino": "chapo",
-   "n": 22,
-   "porque": "duplica «chapo isidro»"
-  },
-  {
    "termino": "alto",
-   "n": 19,
+   "n": 21,
    "porque": "duplica «alto oleaje»"
   },
   {
-   "termino": "isidro",
-   "n": 19,
-   "porque": "duplica «chapo isidro»"
-  },
-  {
-   "termino": "puente",
-   "n": 19,
-   "porque": "duplica «puente carretera felipe»"
-  },
-  {
-   "termino": "torneo",
-   "n": 19,
+   "termino": "navideno",
+   "n": 21,
    "porque": "duplica «torneo navideno basquetbol»"
   },
   {
-   "termino": "vinculan",
+   "termino": "chapo",
+   "n": 20,
+   "porque": "duplica «chapo isidro»"
+  },
+  {
+   "termino": "torneo",
    "n": 18,
-   "porque": "duplica «vinculan proceso»"
+   "porque": "duplica «torneo navideno basquetbol»"
   },
   {
    "termino": "civil",
@@ -1482,14 +1380,14 @@
    "porque": "duplica «proteccion civil»"
   },
   {
-   "termino": "claudia",
-   "n": 16,
-   "porque": "duplica «claudia sheinbaum»"
+   "termino": "isidro",
+   "n": 17,
+   "porque": "duplica «chapo isidro»"
   },
   {
-   "termino": "gomez",
+   "termino": "proteccion",
    "n": 16,
-   "porque": "duplica «ines gomez mont»"
+   "porque": "duplica «proteccion civil»"
   },
   {
    "termino": "torneo navideno",
@@ -1502,118 +1400,71 @@
    "porque": "duplica «torneo navideno basquetbol»"
   },
   {
-   "termino": "carretera felipe",
+   "termino": "claudia",
    "n": 15,
-   "porque": "duplica «puente carretera felipe»"
+   "porque": "duplica «claudia sheinbaum»"
+  },
+  {
+   "termino": "pronostico",
+   "n": 15,
+   "porque": "duplica «pronostico lluvias»"
   },
   {
    "termino": "datos",
-   "n": 15,
+   "n": 14,
    "porque": "duplica «datos actualizados»"
   },
   {
-   "termino": "proteccion",
-   "n": 15,
-   "porque": "duplica «proteccion civil»"
-  },
-  {
-   "termino": "gomez mont",
+   "termino": "malecon",
    "n": 14,
-   "porque": "duplica «ines gomez mont»"
-  },
-  {
-   "termino": "ines",
-   "n": 14,
-   "porque": "duplica «ines gomez mont»"
-  },
-  {
-   "termino": "mont",
-   "n": 14,
-   "porque": "duplica «ines gomez mont»"
+   "porque": "duplica «malecon felipe»"
   },
   {
    "termino": "navideno basquetbol",
    "n": 14,
    "porque": "duplica «torneo navideno basquetbol»"
+  },
+  {
+   "termino": "vinculan",
+   "n": 14,
+   "porque": "duplica «vinculan proceso»"
+  },
+  {
+   "termino": "gomez",
+   "n": 13,
+   "porque": "duplica «ines gomez mont»"
+  },
+  {
+   "termino": "sexual",
+   "n": 13,
+   "porque": "duplica «abuso sexual»"
+  },
+  {
+   "termino": "efectivo",
+   "n": 12,
+   "porque": "duplica «gasolineras»"
   }
  ],
  "por_zona": {
   "Tijuana": {
-   "notas_ventana": 607,
+   "notas_ventana": 560,
    "minimo": 3,
    "temas": [
     {
-     "termino": "playas",
-     "n": 30,
-     "n_previo": 17,
+     "termino": "oleaje",
+     "n": 14,
+     "n_previo": 1,
      "momento": 13,
      "zonas": {
-      "Tijuana": 30,
-      "Playas de Rosarito": 2
-     },
-     "fuentes": {
-      "imparcial": 11,
-      "afn": 7,
-      "soltij": 4,
-      "zeta": 4,
-      "jornadabc": 2,
-      "gn-6b7d3783657b": 1,
-      "gn-cf84c1e7e819": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "009fdf748d6d2ce3",
-      "06b9de7e6ff20204",
-      "0d5814afd00909dd",
-      "2f5837c2e0101703",
-      "2fff4aa44d03783d",
-      "35c91e66394c5e05",
-      "3b08c365e2f7ec86",
-      "3c8ffaf5a7137fd0",
-      "43c5c891994a6038",
-      "45b9e468e9b15a4c",
-      "654982403f63bdb4",
-      "9dda6b2dea16e417",
-      "a261e63b854b5596",
-      "a597e403df570f6c",
-      "ac2c767de833b069",
-      "b584980f38d6c097",
-      "cf42c69e9fedbb11",
-      "d466a074d923a2b1",
-      "dadf11be8a5fe7d2",
-      "e41c9438af82a84f",
-      "ee0d9252eb31bae2",
-      "ee50d853ef2a8cfb",
-      "f0323dd722e1f5cb",
-      "f2e1a2694d03cdbb",
-      "f31d3c1056d4fe39",
-      "f404938a33d3aa8f",
-      "f4dc17182450e43e",
-      "f55868443146d6a5",
-      "f89f47a542344d79",
-      "ffaa25039f1a0b38"
-     ],
-     "ejemplos": [
-      "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-      "‘El Niño’ podría aumentar la contaminación de playas de Tijuana",
-      "Familias “toman” área verde de Playas de Tijuana donde planeaban construir un 7-Eleven frente al mar: buscan revocar permisos de forma definitiva"
-     ]
-    },
-    {
-     "termino": "oleaje",
-     "n": 13,
-     "n_previo": 1,
-     "momento": 12,
-     "zonas": {
-      "Tijuana": 13,
+      "Tijuana": 14,
       "Playas de Rosarito": 5,
       "Ensenada": 2
      },
      "fuentes": {
       "imparcial": 3,
+      "soltij": 3,
       "afn": 2,
       "jornadabc": 2,
-      "soltij": 2,
       "zeta": 2,
       "gn-24bb87bf33e2": 1,
       "gn-cf84c1e7e819": 1
@@ -1631,171 +1482,123 @@
       "9dda6b2dea16e417",
       "a597e403df570f6c",
       "bcf3569eb632c28c",
+      "d3a0f86722372819",
       "f31d3c1056d4fe39",
       "ffaa25039f1a0b38"
      ],
      "ejemplos": [
       "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-      "Oleaje cubre la arena en Playas; aparecen manchas café en el mar",
-      "En Tijuana y Rosarito oleaje de 3.5 m; en Ensenada, supera pronóstico"
+      "Fuerte oleaje podría erosionar la costa de Playas esta semana: Colegio de Ingenieros Civiles de Tijuana",
+      "Oleaje cubre la arena en Playas; aparecen manchas café en el mar"
      ]
     },
     {
-     "termino": "localizan",
-     "n": 10,
-     "n_previo": 3,
+     "termino": "playas",
+     "n": 28,
+     "n_previo": 21,
      "momento": 7,
      "zonas": {
-      "Tijuana": 10,
-      "Tecate": 2
+      "Tijuana": 28,
+      "Playas de Rosarito": 2
      },
      "fuentes": {
-      "afn": 3,
-      "imparcial": 2,
-      "jornadabc": 2,
-      "zeta": 2,
-      "gn-36bce513f849": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "03b8b49eeaeaf3d7",
-      "06ee88e71a7f725e",
-      "0a2380f2363963f0",
-      "0d5814afd00909dd",
-      "21aa2af0dff9a792",
-      "361aea70912611ea",
-      "534a84644bbb0583",
-      "561d47858a981f6e",
-      "7afacc5fd4c35965",
-      "98b378fbfa36907a"
-     ],
-     "ejemplos": [
-      "Localizan a dos hombres ocultos en la cajuela de un vehículo en la línea fronteriza de Tijuana",
-      "Localizan supuesta granada de mortero frente a una casa",
-      "Localizan cadáver dentro de casa incendiada en Tijuana; tenía herida de bala en la cabeza"
-     ]
-    },
-    {
-     "termino": "colonia",
-     "n": 19,
-     "n_previo": 13,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 19
-     },
-     "fuentes": {
-      "imparcial": 5,
-      "zeta": 4,
-      "afn": 3,
+      "imparcial": 10,
+      "afn": 6,
+      "zeta": 5,
       "soltij": 3,
-      "uniradio": 3,
-      "jornadabc": 1
+      "jornadabc": 2,
+      "gn-6b7d3783657b": 1,
+      "gn-cf84c1e7e819": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "00d12769d5f7ea2f",
-      "0a2380f2363963f0",
-      "1025a36169043f82",
-      "2b5b24fbb807b7a8",
-      "445381021a8fb1f9",
-      "5537b98632bba862",
-      "56e75f8b9db0dff4",
-      "5f59dc0d8fbab091",
-      "61af98d80c0c8f90",
-      "8829c195a59b4354",
-      "8b8f5cf746196ac7",
-      "915dec4f451a88ad",
-      "ca6c9bab297b6039",
-      "d4368e2984f23843",
-      "d621e011a4f71deb",
-      "d890fde2e4c5d32a",
-      "e80eaf9eff6722a1",
-      "ef1898649a75d62f",
-      "f86a81c51728e178"
+      "009fdf748d6d2ce3",
+      "06b9de7e6ff20204",
+      "0d5814afd00909dd",
+      "2f5837c2e0101703",
+      "2fff4aa44d03783d",
+      "35c91e66394c5e05",
+      "3b08c365e2f7ec86",
+      "43c5c891994a6038",
+      "45b9e468e9b15a4c",
+      "654982403f63bdb4",
+      "9dda6b2dea16e417",
+      "a261e63b854b5596",
+      "a597e403df570f6c",
+      "ac2c767de833b069",
+      "b584980f38d6c097",
+      "cf42c69e9fedbb11",
+      "d3a0f86722372819",
+      "dadf11be8a5fe7d2",
+      "e26e19bf15a8552f",
+      "e41c9438af82a84f",
+      "ee0d9252eb31bae2",
+      "f2e1a2694d03cdbb",
+      "f31d3c1056d4fe39",
+      "f404938a33d3aa8f",
+      "f4dc17182450e43e",
+      "f55868443146d6a5",
+      "f89f47a542344d79",
+      "ffaa25039f1a0b38"
      ],
      "ejemplos": [
-      "Rescatista pide reubicación urgente para 84 perros por deslaves en la colonia Divina Providencia",
-      "Asesinan a un hombre en la colonia Sánchez Taboada de Tijuana",
-      "Promueve SSPCM la educación vial entre padres de familia de la colonia Libertad"
+      "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
+      "Área verde en Playas de Tijuana, “en el limbo legal”",
+      "Fuerte oleaje podría erosionar la costa de Playas esta semana: Colegio de Ingenieros Civiles de Tijuana"
      ]
     },
     {
-     "termino": "detienen",
-     "n": 18,
+     "termino": "nino",
+     "n": 19,
      "n_previo": 12,
-     "momento": 6,
+     "momento": 7,
      "zonas": {
-      "Tijuana": 18
+      "Tijuana": 19,
+      "Playas de Rosarito": 1
      },
      "fuentes": {
-      "imparcial": 11,
-      "zeta": 4,
-      "afn": 2,
-      "jornadabc": 1
+      "imparcial": 4,
+      "afn": 3,
+      "jornadabc": 3,
+      "gn-dc1580cd9943": 2,
+      "kpbs": 2,
+      "soltij": 2,
+      "zeta": 2,
+      "gn-103211177a97": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "02968b33f930d692",
-      "1b50f0fb64531ece",
-      "2ac8225cf1a0cbe5",
-      "2d34c7a2c2031b58",
-      "4afaaaea4c75d32c",
-      "5f59dc0d8fbab091",
-      "70a29025e8eeccdd",
-      "7e706c64518e91fc",
-      "8007c6f6567305d6",
-      "850a27b09b581b04",
-      "8792a69af57433e8",
-      "91383c42b6c4adc4",
-      "a31c7fc3b2a6beda",
-      "ad79cc6f1506991c",
-      "b848c9c9ef854007",
-      "d65fe4c2214f990c",
-      "e4642df9271d6000",
-      "e80eaf9eff6722a1"
+      "0cefe25ca5a0754f",
+      "10e8b292778dfc71",
+      "1373fa9f048b882c",
+      "177b1d8eaeb1c3cb",
+      "19b032432c77adbe",
+      "3e2e59ac1c4f3b65",
+      "438ebebab0c47ab2",
+      "4c8f0987f04c94fc",
+      "58342ff90dfc92a9",
+      "595577b99a1a354f",
+      "777659931b7ed0ba",
+      "b15db7fa61e4dc4b",
+      "b808ee0674a937b4",
+      "cf42c69e9fedbb11",
+      "cfb9ba2079c4ac61",
+      "d7fe353779bb4df5",
+      "e6ac044e4103a63c",
+      "ed0d04312bcfcdbf",
+      "fbbf83cd2830db10"
      ],
      "ejemplos": [
-      "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
-      "Tras persecución en Vista del Sol, policías detienen a dos presuntos asaltantes en Tijuana",
-      "Detienen a dos por asalto con violencia; uno era buscado por homicidio"
-     ]
-    },
-    {
-     "termino": "proceso",
-     "n": 9,
-     "n_previo": 3,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 9
-     },
-     "fuentes": {
-      "afn": 4,
-      "zeta": 3,
-      "jornadabc": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3655e8beca00b88f",
-      "4923f9fe0f2607e6",
-      "4947b8ff974c33ae",
-      "4db7c2767170238c",
-      "5f3eb937eccb6d66",
-      "7cc9265d61a03982",
-      "9c93159a6f31a489",
-      "b97fe281dce4f61f",
-      "ef8dd93b8a32d583"
-     ],
-     "ejemplos": [
-      "Vinculan a proceso a “El Chapo Isidro” y dos presuntos colaboradores",
-      "FBI reconoce a fuerzas mexicanas por captura de “El Chapo Isidro”, a quien FGR busca vincular a proceso",
-      "Defiende Castro Trenti proceso de elección de nueva presidencia del INE"
+      "En Tijuana faltan 18 desarenadores; podría colapsar la red hidráulica ante lluvias del Niño",
+      "Super El Niño to Test Tijuana River’s ‘First Line of Defense’ Against Trash",
+      "‘El Niño’ podría aumentar la contaminación de playas de Tijuana"
      ]
     },
     {
      "termino": "asesinan",
      "n": 8,
-     "n_previo": 2,
-     "momento": 6,
+     "n_previo": 1,
+     "momento": 7,
      "zonas": {
       "Tijuana": 8
      },
@@ -1822,68 +1625,80 @@
      ]
     },
     {
-     "termino": "presunta",
-     "n": 8,
-     "n_previo": 2,
+     "termino": "detienen",
+     "n": 18,
+     "n_previo": 12,
      "momento": 6,
      "zonas": {
-      "Tijuana": 8
+      "Tijuana": 18
      },
      "fuentes": {
-      "imparcial": 4,
-      "soltij": 2,
-      "afn": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "1b50f0fb64531ece",
-      "289a4ecf366daeed",
-      "64b9af73334b57d6",
-      "70a29025e8eeccdd",
-      "b1c6b0ac5828e3a1",
-      "b848c9c9ef854007",
-      "f9d6ed08e4e18d0c",
-      "ff543b6ec44278f8"
-     ],
-     "ejemplos": [
-      "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
-      "Aseguran 12 kilos de presunta cocaína en autobús con destino a Estados Unidos en Tijuana",
-      "Detienen en Tijuana a integrantes de red internacional de tráfico de personas; capturan a presunta líder en Querétaro"
-     ]
-    },
-    {
-     "termino": "fuera",
-     "n": 7,
-     "n_previo": 1,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 7
-     },
-     "fuentes": {
-      "soltij": 4,
-      "afn": 1,
-      "gn-6b7d3783657b": 1,
+      "imparcial": 11,
+      "zeta": 4,
+      "afn": 2,
       "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "009fdf748d6d2ce3",
-      "3d6547f5477d01cc",
-      "4cdfd98b835d7053",
-      "99a9550c15245c41",
-      "b584980f38d6c097",
-      "ef8dd93b8a32d583",
-      "f9af88e28a092c67"
+      "02968b33f930d692",
+      "2ac8225cf1a0cbe5",
+      "2d34c7a2c2031b58",
+      "42f97ee86e10fdb6",
+      "4afaaaea4c75d32c",
+      "5f59dc0d8fbab091",
+      "70a29025e8eeccdd",
+      "8007c6f6567305d6",
+      "850a27b09b581b04",
+      "8792a69af57433e8",
+      "91383c42b6c4adc4",
+      "a08846cfb36515ec",
+      "a31c7fc3b2a6beda",
+      "ad79cc6f1506991c",
+      "b848c9c9ef854007",
+      "d65fe4c2214f990c",
+      "e4642df9271d6000",
+      "e80eaf9eff6722a1"
      ],
      "ejemplos": [
-      "Negocios que operan solo con efectivo corren riesgo de quedar fuera de cadenas de suministro y exportación",
-      "Digitalización de pagos será importante para que pequeños negocios no queden fuera del mercado",
-      "¡Ojo si vas de vacaciones! Playas de Tijuana siguen fuera de norma por contaminación"
+      "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
+      "Tras persecución en Vista del Sol, policías detienen a dos presuntos asaltantes en Tijuana",
+      "Detienen a 181 personas en Tijuana durante una semana; decomisan 13 armas"
      ]
     },
     {
-     "termino": "laboral",
+     "termino": "casa",
+     "n": 9,
+     "n_previo": 3,
+     "momento": 6,
+     "zonas": {
+      "Tijuana": 9
+     },
+     "fuentes": {
+      "afn": 5,
+      "jornadabc": 2,
+      "imparcial": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2d560a49ddd2ed3a",
+      "36845cb33f696f0a",
+      "440d1889a0837300",
+      "64b683d4e0e88c85",
+      "783dad2f7740b24a",
+      "7afacc5fd4c35965",
+      "83d96db70682c1ab",
+      "98b378fbfa36907a",
+      "e1662ca011aab1b1"
+     ],
+     "ejemplos": [
+      "Emiten recomendaciones por uso de calentadores en casa",
+      "Casa de los Pobres comparte comida de Acción de Gracias con mil personas",
+      "Hubo dos homicidios en menos de dos horas, a uno le quemaron la casa"
+     ]
+    },
+    {
+     "termino": "bulevar",
      "n": 7,
      "n_previo": 1,
      "momento": 6,
@@ -1891,25 +1706,27 @@
       "Tijuana": 7
      },
      "fuentes": {
-      "soltij": 4,
-      "afn": 1,
+      "afn": 2,
+      "gn-8b479637ed46": 1,
       "jornadabc": 1,
-      "uniradio": 1
+      "soltij": 1,
+      "uniradio": 1,
+      "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "317827f781cba8c1",
-      "6d5e624c07c6473c",
-      "9ab1ad9f0ba3fe9f",
-      "b9c3dbf51eceed5b",
-      "c9d152a238b5ec58",
-      "cdc2bf8a830269c8",
-      "f0ea098250a0522a"
+      "048f49e25cea7a22",
+      "2ac8225cf1a0cbe5",
+      "3d7aca9b296e0e17",
+      "44d6a19211662b5f",
+      "479c137e4c25c05b",
+      "4abdf7f4cb4afbc8",
+      "e02d3bb562c9061d"
      ],
      "ejemplos": [
-      "Despidos sin causa, la queja laboral número uno ante Derechos Humanos en Tijuana",
-      "Entre la necesidad y el deseo de seguir activos, adultos mayores prolongan su vida laboral",
-      "Convenio laboral: ¿puede la pena ser mayor que la deuda o seguir creciendo después de que esta se pagó?"
+      "Trabajadoras de guarderías subrogadas del IMSS y padres de familia bloquean parcialmente el bulevar Agua Caliente",
+      "Muere automovilista tras volcar en el Bulevar 2000",
+      "Muere conductor tras volcadura sobre el bulevar 2000 en Tijuana."
      ]
     },
     {
@@ -1943,263 +1760,33 @@
      ]
     },
     {
-     "termino": "cuentas",
-     "n": 6,
-     "n_previo": 0,
-     "momento": 6,
+     "termino": "gasolineras",
+     "n": 7,
+     "n_previo": 2,
+     "momento": 5,
      "zonas": {
-      "Tijuana": 6,
-      "Ensenada": 1
+      "Tijuana": 7
      },
      "fuentes": {
+      "soltij": 3,
       "afn": 2,
-      "jornadabc": 2,
-      "zeta": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "4a715648b9664880",
-      "6c1999dc06be7a5a",
-      "a01a20ea4574cb30",
-      "a0dd075ca70a47dc",
-      "c5c06628ef03cc10",
-      "e32258cac94f2f0b"
-     ],
-     "ejemplos": [
-      "Congreso reprueba cuentas públicas de Imjuv Tijuana y DIF Ensenada",
-      "Sala Superior del TFJA atrae juicio de Rocha Moya contra bloqueo de cuentas de la UIF",
-      "Sheinbaum afirma que cuentas de Rocha Moya nunca se descongelaron tras fallo del TFJA"
-     ]
-    },
-    {
-     "termino": "entrega",
-     "n": 6,
-     "n_previo": 0,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 6
-     },
-     "fuentes": {
-      "afn": 3,
-      "imparcial": 1,
       "jornadabc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "5d3ee1d3c99edcec",
-      "76ba80140172e6b4",
-      "8528568fe8fb39a4",
-      "95812a506e0e1772",
-      "95c67c32bf09260f",
-      "bd3b695c6f070a80"
-     ],
-     "ejemplos": [
-      "Sánchez entrega apoyos a más de mil familias en Unidad Deportiva Salvatierra",
-      "Ex director de la DEA insiste por la entrega de Rocha",
-      "Tijuana entrega 200 actas de nacimiento por campaña de doble nacionalidad"
-     ]
-    },
-    {
-     "termino": "evitar",
-     "n": 6,
-     "n_previo": 0,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 6,
-      "Mexicali": 1
-     },
-     "fuentes": {
-      "afn": 2,
-      "soltij": 2,
-      "imparcial": 1,
-      "jornadabc": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "1cbdd2159c7c7274",
-      "3febfb10f7416cdc",
-      "6e5277f6daf1c4c5",
-      "72de2e429ccef59a",
-      "fb62bee467659155",
-      "ffd4c5234b017da4"
-     ],
-     "ejemplos": [
-      "Piden obispos de México al INE evitar sobrerrepresentación en 2027",
-      "Urge ampliar infraestructura eléctrica para evitar pérdida de inversiones: CCE",
-      "Piden a migrantes indocumentados evitar desplazamientos durante las fiestas de fin de año"
-     ]
-    },
-    {
-     "termino": "restos humanos",
-     "n": 6,
-     "n_previo": 0,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 6,
-      "Tecate": 3
-     },
-     "fuentes": {
-      "imparcial": 2,
-      "zeta": 2,
-      "afn": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "06ee88e71a7f725e",
-      "534a84644bbb0583",
-      "84a38c72abe30697",
-      "ac2c767de833b069",
-      "de4cf6190e562988",
-      "f89f47a542344d79"
-     ],
-     "ejemplos": [
-      "Piden investigar a propietarios de EcoWaste por hallazgos de restos humanos",
-      "Arroja el mar restos humanos en Playas de Tijuana",
-      "Arroja el mar restos humanos en Playas de Tijuana; estaban mutilados"
-     ]
-    },
-    {
-     "termino": "hombre",
-     "n": 16,
-     "n_previo": 11,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 16
-     },
-     "fuentes": {
-      "afn": 5,
-      "imparcial": 5,
-      "zeta": 4,
-      "jornadabc": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "00d12769d5f7ea2f",
-      "03b8b49eeaeaf3d7",
-      "08fec3a4bfa1b341",
-      "27999231b78117ee",
-      "361aea70912611ea",
-      "54873d48b3758c8d",
-      "61af98d80c0c8f90",
-      "64b683d4e0e88c85",
-      "7bb118b07ba245ea",
-      "7e706c64518e91fc",
-      "8b8f5cf746196ac7",
-      "915dec4f451a88ad",
-      "cd59a89e46427da1",
-      "d621e011a4f71deb",
-      "e4642df9271d6000",
-      "e80eaf9eff6722a1"
-     ],
-     "ejemplos": [
-      "Asesinan a un hombre en la colonia Sánchez Taboada de Tijuana",
-      "Balean a hombre en Lomas Santa Fe; otro es ejecutado en Sánchez Taboada",
-      "Detienen a hombre por presunto maltrato animal; llevaba a un perro amarrado a una camioneta en Tijuana"
-     ]
-    },
-    {
-     "termino": "estados",
-     "n": 11,
-     "n_previo": 6,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 11,
-      "Mexicali": 2,
-      "San Diego": 2
-     },
-     "fuentes": {
-      "gn-f8497491006c": 5,
-      "imparcial": 2,
-      "jornadabc": 2,
-      "afn": 1,
       "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "02968b33f930d692",
-      "1371fd99509a8f26",
-      "52dda685a969f363",
-      "68b9cf14303c9b55",
-      "84e2373d8741a8c3",
-      "993fad8c53fdd12a",
-      "a6ae704e352813ed",
-      "b1c6b0ac5828e3a1",
-      "c4a4bac92f99eb6b",
-      "f74c52480d893ccc",
-      "f78d864732b4fffe"
+      "1bc18adc18945aec",
+      "22a520056b8fd631",
+      "25dbb7197ba5aa90",
+      "910fccc12ce19f94",
+      "bfb4102a7a772087",
+      "d7d7d87d09a52802",
+      "eed62bd938f39857"
      ],
      "ejemplos": [
-      "Aseguran 12 kilos de presunta cocaína en autobús con destino a Estados Unidos en Tijuana",
-      "Garitas en Tijuana alcanzan hasta 160 minutos de demora para cruzar (Datos actualizados a las 10:00 AM PST) El flujo vehicular en la frontera hacia Estados Unidos presenta una fuerte saturación esta mañana, registrando a la Garita de Otay Mesa como el",
-      "Cae en Querétaro “La Chefona”, señalada como operadora de una red que trasladaba migrantes desde Brasil hacia Estados Unidos por México, y detienen a tres presuntos cómplices en Tijuana"
-     ]
-    },
-    {
-     "termino": "burgueno",
-     "n": 9,
-     "n_previo": 4,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 9
-     },
-     "fuentes": {
-      "gn-dc1580cd9943": 2,
-      "soltij": 2,
-      "uniradio": 2,
-      "afn": 1,
-      "imparcial": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "0cefe25ca5a0754f",
-      "3c8ffaf5a7137fd0",
-      "5ff230986a444611",
-      "95812a506e0e1772",
-      "b15db7fa61e4dc4b",
-      "ee50d853ef2a8cfb",
-      "f0323dd722e1f5cb",
-      "f4dc17182450e43e",
-      "f55868443146d6a5"
-     ],
-     "ejemplos": [
-      "Tijuana Mayor Ismael Burgueño Partners with 4×4 Volunteer Groups to Prepare for El Niño Storms",
-      "Da Ismael Burgueño seguimiento a necesidades de familias de Sánchez Taboada y 3 de Octubre",
-      "Tijuana Mayor Ismael Burgueño Partners with 4x4 Volunteer Groups to Prepare for El Niño Storms"
-     ]
-    },
-    {
-     "termino": "casa",
-     "n": 9,
-     "n_previo": 4,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 9
-     },
-     "fuentes": {
-      "afn": 5,
-      "jornadabc": 2,
-      "imparcial": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "2d560a49ddd2ed3a",
-      "36845cb33f696f0a",
-      "440d1889a0837300",
-      "64b683d4e0e88c85",
-      "783dad2f7740b24a",
-      "7afacc5fd4c35965",
-      "83d96db70682c1ab",
-      "98b378fbfa36907a",
-      "e1662ca011aab1b1"
-     ],
-     "ejemplos": [
-      "Emiten recomendaciones por uso de calentadores en casa",
-      "Casa de los Pobres comparte comida de Acción de Gracias con mil personas",
-      "Hubo dos homicidios en menos de dos horas, a uno le quemaron la casa"
+      "Advierte Onexpo BC exclusión de usuarios sin cuenta bancaria si eliminan efectivo en gasolineras",
+      "Serán graduales durante 2027 los pagos digitales en casetas y gasolineras, aclara Hacienda",
+      "Pagos digitales en gasolineras y casetas será gradual"
      ]
     },
     {
@@ -2234,34 +1821,6 @@
      ]
     },
     {
-     "termino": "auto",
-     "n": 6,
-     "n_previo": 1,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 6,
-      "Playas de Rosarito": 1
-     },
-     "fuentes": {
-      "afn": 4,
-      "imparcial": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "048f49e25cea7a22",
-      "08fec3a4bfa1b341",
-      "0ec3ab891bb47c2e",
-      "62bafbaa9c955de1",
-      "673cab6bd23927ce",
-      "e303a352b17a55dd"
-     ],
-     "ejemplos": [
-      "Asesinan a un hombre dentro de auto con arma blanca",
-      "Volcó un auto en bulevar Insurgentes; tripulantes resultaron ilesos",
-      "Lo matan mientras limpiaba su auto; asesinan a conductor de Uber en Buenos Aires Norte"
-     ]
-    },
-    {
      "termino": "camioneta",
      "n": 6,
      "n_previo": 1,
@@ -2287,34 +1846,6 @@
       "Choque entre motocicleta y camioneta deja dos muertos - El Sol de la Laguna",
       "Choque entre motocicleta y camioneta deja dos muertos",
       "Detienen a hombre por presunto maltrato animal; llevaba a un perro amarrado a una camioneta en Tijuana"
-     ]
-    },
-    {
-     "termino": "contaminacion",
-     "n": 6,
-     "n_previo": 1,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 6
-     },
-     "fuentes": {
-      "afn": 3,
-      "imparcial": 2,
-      "gn-6b7d3783657b": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "009fdf748d6d2ce3",
-      "11271c5552c3404b",
-      "a77c3465b46b8309",
-      "b584980f38d6c097",
-      "c2e5b124ca83ae54",
-      "cf42c69e9fedbb11"
-     ],
-     "ejemplos": [
-      "‘El Niño’ podría aumentar la contaminación de playas de Tijuana",
-      "¡Ojo si vas de vacaciones! Playas de Tijuana siguen fuera de norma por contaminación",
-      "Playas de Tijuana siguen fuera de norma por contaminación de aguas residuales: COEPRIS"
      ]
     },
     {
@@ -2347,113 +1878,400 @@
      ]
     },
     {
-     "termino": "toros",
+     "termino": "entrega",
+     "n": 6,
+     "n_previo": 1,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 6
+     },
+     "fuentes": {
+      "afn": 2,
+      "jornadabc": 2,
+      "imparcial": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "5d3ee1d3c99edcec",
+      "8528568fe8fb39a4",
+      "95812a506e0e1772",
+      "95c67c32bf09260f",
+      "97ad61d80db66ede",
+      "bd3b695c6f070a80"
+     ],
+     "ejemplos": [
+      "Caliente entrega obras a Escuela Rancho Tres Piedras con 200 mil pesos recaudados",
+      "Sánchez entrega apoyos a más de mil familias en Unidad Deportiva Salvatierra",
+      "Ex director de la DEA insiste por la entrega de Rocha"
+     ]
+    },
+    {
+     "termino": "espera",
      "n": 6,
      "n_previo": 1,
      "momento": 5,
      "zonas": {
       "Tijuana": 6,
-      "San Diego": 3
+      "Mexicali": 1
      },
      "fuentes": {
-      "soltij": 3,
+      "afn": 2,
+      "gn-f8497491006c": 2,
+      "kpbs": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1371fd99509a8f26",
+      "177b1d8eaeb1c3cb",
+      "5e1a484775cbd739",
+      "c0623244d97ad0a0",
+      "d3f11c965deb7902",
+      "dcb32b5f80b4ae4e"
+     ],
+     "ejemplos": [
+      "Tijuana espera lluvias de hasta 51 milímetros y tormentas eléctricas entre lunes y miércoles",
+      "Coparmex respalda trasladar fila de espera de garita",
+      "Espera Leyzaola definición de alianzas para participar en elección 2027"
+     ]
+    },
+    {
+     "termino": "brasil",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5
+     },
+     "fuentes": {
+      "jornadabc": 2,
+      "gn-250e3d3bf1ff": 1,
+      "imparcial": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "02968b33f930d692",
+      "06e8daf3cdd67922",
+      "a31c7fc3b2a6beda",
+      "a8fc3a09f6a938d8",
+      "d6012bf4c07dfd95"
+     ],
+     "ejemplos": [
+      "Cae La Chefona y tres cómplices en Querétaro y Tijuana: traficaban migrantes de Brasil a EEUU",
+      "“Sabemos que podemos hacer historia”, en el Tri Femenil, dice Blanca Félix con la mirada hacia Brasil 2027",
+      "Detienen a cuatro en Querétaro y Tijuana por presuntamente traficar personas de Brasil hacia EE.UU."
+     ]
+    },
+    {
+     "termino": "choque",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5,
+      "Mexicali": 2
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "soltij": 2,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "02650c989f28b249",
+      "48c7614b5b0951c4",
+      "7d76ae254e627cfe",
+      "d0cf3719b130de19",
+      "dd4d7f6165841e6f"
+     ],
+     "ejemplos": [
+      "Muere mamá de la menor que falleció en choque sobre carretera Tijuana",
+      "Choque entre motocicleta y camioneta deja dos muertos - El Sol de la Laguna",
+      "Fallece menor que fue víctima de choque entre dos vehículos en carretera Mexicali-Tijuana"
+     ]
+    },
+    {
+     "termino": "hombre colonia",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5
+     },
+     "fuentes": {
       "imparcial": 2,
+      "afn": 1,
+      "jornadabc": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "00d12769d5f7ea2f",
+      "61af98d80c0c8f90",
+      "8b8f5cf746196ac7",
+      "915dec4f451a88ad",
+      "e80eaf9eff6722a1"
+     ],
+     "ejemplos": [
+      "Asesinan a un hombre en la colonia Sánchez Taboada de Tijuana",
+      "Detienen a dos por asesinato de hombre en colonia Postal en Tijuana",
+      "Asesinan a tiros a un hombre en la colonia Postal de Tijuana; reportan detenidos"
+     ]
+    },
+    {
+     "termino": "padres",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5
+     },
+     "fuentes": {
+      "soltij": 2,
+      "afn": 1,
+      "imparcial": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "40b6afeb1a1d1a25",
+      "5537b98632bba862",
+      "b45a18f6a96c90d0",
+      "e02d3bb562c9061d",
+      "f86a81c51728e178"
+     ],
+     "ejemplos": [
+      "Trabajadoras de guarderías subrogadas del IMSS y padres de familia bloquean parcialmente el bulevar Agua Caliente",
+      "Rechazan padres de familia que varones lleven faldas en la Prepa",
+      "Adrián Morejón no regresará con Padres y será compañero de Alejandro Kirk en Toronto"
+     ]
+    },
+    {
+     "termino": "pagos",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5
+     },
+     "fuentes": {
+      "afn": 2,
+      "soltij": 2,
       "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "1beef9257a17db85",
-      "27bbdbddcc0189b9",
-      "642e7247ba63cf8f",
-      "93d6131d9542cf6f",
-      "a4ab765d622e61bd",
-      "e4bf47e85971dd8e"
+      "25dbb7197ba5aa90",
+      "3d6547f5477d01cc",
+      "910fccc12ce19f94",
+      "d7d7d87d09a52802",
+      "eed62bd938f39857"
      ],
      "ejemplos": [
-      "Diablos Rojos y Toros de Tijuana disputarán histórica serie en San Diego en 2027",
-      "Toros de Tijuana regresan a San Diego: fechas y detalles de la “Serie Fiesta Mexicana” ante Diablos Rojos en Petco Park",
-      "Toros de Tijuana y Diablos Rojos del México se enfrentarán en el Petco Park de San Diego en 2027"
+      "Digitalización de pagos será importante para que pequeños negocios no queden fuera del mercado",
+      "Serán graduales durante 2027 los pagos digitales en casetas y gasolineras, aclara Hacienda",
+      "Pagos digitales en gasolineras y casetas será gradual"
      ]
-    }
-   ]
-  },
-  "Mexicali": {
-   "notas_ventana": 212,
-   "minimo": 3,
-   "temas": [
+    },
     {
-     "termino": "detienen",
-     "n": 13,
-     "n_previo": 6,
-     "momento": 7,
+     "termino": "tres",
+     "n": 11,
+     "n_previo": 7,
+     "momento": 4,
      "zonas": {
-      "Mexicali": 13
+      "Tijuana": 11,
+      "Mexicali": 1
      },
      "fuentes": {
-      "lavoz": 6,
       "imparcial": 4,
+      "soltij": 2,
+      "afn": 1,
+      "gn-250e3d3bf1ff": 1,
+      "jornadabc": 1,
+      "uniradio": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "02968b33f930d692",
+      "23118a9f7b142bfe",
+      "4c20e5d3ce265501",
+      "7d76ae254e627cfe",
+      "7dc8823074d2faf3",
+      "850a27b09b581b04",
+      "97ad61d80db66ede",
+      "b59675bb6f9a63db",
+      "cd5fb8ca15abe078",
+      "d6012bf4c07dfd95",
+      "d70d5c7be84262da"
+     ],
+     "ejemplos": [
+      "Inauguran dos aulas y tres baños en comunidad vulnerable de Tijuana",
+      "Caliente entrega obras a Escuela Rancho Tres Piedras con 200 mil pesos recaudados",
+      "Un menor grave y tres lesionados tras choque y volcadura en carretera Mexicali-Tijuana"
+     ]
+    },
+    {
+     "termino": "presunta",
+     "n": 7,
+     "n_previo": 3,
+     "momento": 4,
+     "zonas": {
+      "Tijuana": 7
+     },
+     "fuentes": {
+      "imparcial": 3,
+      "soltij": 2,
+      "afn": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "289a4ecf366daeed",
+      "64b9af73334b57d6",
+      "70a29025e8eeccdd",
+      "b1c6b0ac5828e3a1",
+      "b848c9c9ef854007",
+      "f9d6ed08e4e18d0c",
+      "ff543b6ec44278f8"
+     ],
+     "ejemplos": [
+      "Detienen a dos mujeres por presunta agresión física contra una menor en Tijuana",
+      "Aseguran 12 kilos de presunta cocaína en autobús con destino a Estados Unidos en Tijuana",
+      "Detienen en Tijuana a integrantes de red internacional de tráfico de personas; capturan a presunta líder en Querétaro"
+     ]
+    },
+    {
+     "termino": "laboral",
+     "n": 6,
+     "n_previo": 2,
+     "momento": 4,
+     "zonas": {
+      "Tijuana": 6
+     },
+     "fuentes": {
+      "soltij": 3,
+      "afn": 1,
+      "jornadabc": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "317827f781cba8c1",
+      "9ab1ad9f0ba3fe9f",
+      "b9c3dbf51eceed5b",
+      "c9d152a238b5ec58",
+      "cdc2bf8a830269c8",
+      "f0ea098250a0522a"
+     ],
+     "ejemplos": [
+      "Despidos sin causa, la queja laboral número uno ante Derechos Humanos en Tijuana",
+      "Entre la necesidad y el deseo de seguir activos, adultos mayores prolongan su vida laboral",
+      "Convenio laboral: ¿puede la pena ser mayor que la deuda o seguir creciendo después de que esta se pagó?"
+     ]
+    },
+    {
+     "termino": "alerta",
+     "n": 5,
+     "n_previo": 1,
+     "momento": 4,
+     "zonas": {
+      "Tijuana": 5
+     },
+     "fuentes": {
+      "afn": 2,
+      "imparcial": 1,
+      "jornadabc": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1373fa9f048b882c",
+      "a6ae704e352813ed",
+      "cc78bef08ea24cea",
+      "f1a75f899226cf7e",
+      "fe043b2dca0835b1"
+     ],
+     "ejemplos": [
+      "¿Vives en zona de deslave o inundación? Con la app “Alerta Tijuana” ya puedes consultar el Atlas de Riesgos y refugios desde tu celular",
+      "Alerta Sheinbaum por bajas temperaturas en varios estados",
+      "Lanzan «Alerta Tijuana», aplicación preventiva ante el fenómeno de El Niño"
+     ]
+    },
+    {
+     "termino": "congreso",
+     "n": 5,
+     "n_previo": 1,
+     "momento": 4,
+     "zonas": {
+      "Tijuana": 5,
+      "Ensenada": 1
+     },
+     "fuentes": {
+      "jornadabc": 4,
+      "afn": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2e005eda5e496023",
+      "4a715648b9664880",
+      "76ae5f6d86e5708c",
+      "94c3f5990d7f11cd",
+      "ef011e0e40aa2367"
+     ],
+     "ejemplos": [
+      "Congreso de BC reducirá 80 mdp de su presupuesto en el 2027",
+      "Instalan el X Parlamento de las Juventudes en el Congreso de BC",
+      "Congreso reprueba cuentas públicas de Imjuv Tijuana y DIF Ensenada"
+     ]
+    },
+    {
+     "termino": "cuentas",
+     "n": 5,
+     "n_previo": 1,
+     "momento": 4,
+     "zonas": {
+      "Tijuana": 5,
+      "Ensenada": 1
+     },
+     "fuentes": {
+      "jornadabc": 2,
       "zeta": 2,
       "afn": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "14d439f1707b3067",
-      "3b0b388bc60ed5f8",
-      "4c3aadb19e2727ff",
-      "4fb600f4b8b48466",
-      "58fc12a9d613a943",
-      "59f3ebe52886f2f4",
-      "7ed824af18ff55d8",
-      "807f8a42b5471935",
-      "99688d5c7f2c354b",
-      "a7a5319366e97983",
-      "c71d4e42a5653315",
-      "d7c50e4ac063da51",
-      "fa1f2a2893db556b"
+      "4a715648b9664880",
+      "a01a20ea4574cb30",
+      "a0dd075ca70a47dc",
+      "c5c06628ef03cc10",
+      "e32258cac94f2f0b"
      ],
      "ejemplos": [
-      "Detienen a hombre ligado a una célula delictiva en el fraccionamiento Condesa, en Mexicali",
-      "Detienen a tres hombres por allanamiento de morada y portar armas de utilería",
-      "Detienen a sujeto ligado a célula delictiva en Condesa"
+      "Congreso reprueba cuentas públicas de Imjuv Tijuana y DIF Ensenada",
+      "Sala Superior del TFJA atrae juicio de Rocha Moya contra bloqueo de cuentas de la UIF",
+      "Sheinbaum afirma que cuentas de Rocha Moya nunca se descongelaron tras fallo del TFJA"
      ]
-    },
-    {
-     "termino": "charros",
-     "n": 5,
-     "n_previo": 0,
-     "momento": 5,
-     "zonas": {
-      "Mexicali": 5
-     },
-     "fuentes": {
-      "imparcial": 3,
-      "lavoz": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "51a5f18bc7b0daca",
-      "64d0d9bf89626e20",
-      "996b6b31099371a6",
-      "a5ad44ae5db513f4",
-      "d6f7467d91d9fecb"
-     ],
-     "ejemplos": [
-      "Les dieron hasta para llevar; Águilas de Mexicali vence a Charros 15-7",
-      "Esteban “Pony” Quiroz da triunfo a Águilas de Mexicali 10-7 sobre Charros de Jalisco",
-      "Águilas de Mexicali cae ante Charros en el inicio de la segunda vuelta"
-     ]
-    },
+    }
+   ]
+  },
+  "Mexicali": {
+   "notas_ventana": 210,
+   "minimo": 3,
+   "temas": [
     {
      "termino": "uabc",
-     "n": 7,
-     "n_previo": 3,
-     "momento": 4,
+     "n": 10,
+     "n_previo": 2,
+     "momento": 8,
      "zonas": {
-      "Mexicali": 7
+      "Mexicali": 10
      },
      "fuentes": {
-      "lavoz": 4,
-      "imparcial": 3
+      "lavoz": 6,
+      "imparcial": 4
      },
      "un_solo_medio": false,
      "notas": [
@@ -2462,26 +2280,29 @@
       "1df61761b7b3501b",
       "393e57af6521184d",
       "3bf97820f6f478c3",
+      "6c9bb965e61d5877",
+      "73fe835ec79eef79",
+      "7ec49c8a5795fda9",
       "9c389adf5fcebcd4",
       "f12625e4bf470d3d"
      ],
      "ejemplos": [
-      "Requiere UABC reforma sobre equidad de género: politólogo",
-      "Suma UABC Mexicali 2 mil 36 potenciales profesionistas al desarrollo de Baja California",
-      "UABC proyecta presupuesto de 2027 en cerca de 6.2 mmdp"
+      "Junta de gobierno de UABC entrevistará a candidatos a rector para descartar uso de IA",
+      "UABC entrega certificados laborales a 133 estudiantes",
+      "UABC suspende clases presenciales en Mexicali este martes por pronóstico de lluvias"
      ]
     },
     {
      "termino": "carretera",
-     "n": 6,
+     "n": 7,
      "n_previo": 2,
-     "momento": 4,
+     "momento": 5,
      "zonas": {
-      "Mexicali": 6,
-      "Tijuana": 3
+      "Mexicali": 7,
+      "Tijuana": 4
      },
      "fuentes": {
-      "imparcial": 3,
+      "imparcial": 4,
       "lavoz": 3
      },
      "un_solo_medio": false,
@@ -2491,25 +2312,26 @@
       "7d76ae254e627cfe",
       "ae03870df13fd59e",
       "dd4d7f6165841e6f",
-      "e7843e7ad09ead57"
+      "e7843e7ad09ead57",
+      "ec9d8a87048bf2a3"
      ],
      "ejemplos": [
+      "Muere mamá de niña fallecida en volcadura de carretera Mexicali-Tijuana",
       "Tragedia familiar en la carretera Mexicali-Tijuana: muere niña de 7 años en volcadura",
-      "Fallece menor que fue víctima de choque entre dos vehículos en carretera Mexicali-Tijuana",
-      "Choque y volcadura en carretera Mexicali-San Luis deja un muerto y dos lesionados"
+      "Fallece menor que fue víctima de choque entre dos vehículos en carretera Mexicali-Tijuana"
      ]
     },
     {
      "termino": "centro",
-     "n": 5,
+     "n": 6,
      "n_previo": 1,
-     "momento": 4,
+     "momento": 5,
      "zonas": {
-      "Mexicali": 5
+      "Mexicali": 6
      },
      "fuentes": {
-      "lavoz": 3,
-      "imparcial": 2
+      "imparcial": 3,
+      "lavoz": 3
      },
      "un_solo_medio": false,
      "notas": [
@@ -2517,19 +2339,20 @@
       "155500748167f625",
       "15d1e58c7b2d6fdd",
       "41d8086b600e663e",
-      "632deaf7252bb1c1"
+      "632deaf7252bb1c1",
+      "8e4ab2c4968924d9"
      ],
      "ejemplos": [
+      "Arrestan federales a oftalmólogo en el Centro de Mexicali",
       "Mexicali tendrá un centro de atención al autismo con inversión de 49.7 mdp",
-      "Vecinos del Centro Histórico de Mexicali rechazan privatización del Antiguo Mercado Municipal",
-      "Inician operaciones del tribunal violeta en el Centro de Justicia de la colonia Bellavista"
+      "Vecinos del Centro Histórico de Mexicali rechazan privatización del Antiguo Mercado Municipal"
      ]
     },
     {
      "termino": "datos actualizados",
      "n": 5,
-     "n_previo": 1,
-     "momento": 4,
+     "n_previo": 0,
+     "momento": 5,
      "zonas": {
       "Mexicali": 5,
       "Tijuana": 4,
@@ -2553,10 +2376,36 @@
      ]
     },
     {
+     "termino": "lluvias",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Mexicali": 5
+     },
+     "fuentes": {
+      "imparcial": 3,
+      "lavoz": 2
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "144ccae802a3c8dd",
+      "6148a546416df61a",
+      "6c9bb965e61d5877",
+      "7c4d10cd11be5022",
+      "d2a1d30d7a0c15e1"
+     ],
+     "ejemplos": [
+      "Mexicali reprograma operativo “Mueble Viejo” por pronóstico de lluvias; se realizará del 9 al 13 de diciembre",
+      "UABC suspende clases presenciales en Mexicali este martes por pronóstico de lluvias",
+      "Pronostican lluvias para el martes en Mexicali"
+     ]
+    },
+    {
      "termino": "tres",
      "n": 5,
-     "n_previo": 1,
-     "momento": 4,
+     "n_previo": 0,
+     "momento": 5,
      "zonas": {
       "Mexicali": 5,
       "Tijuana": 1
@@ -2580,6 +2429,65 @@
      ]
     },
     {
+     "termino": "detienen",
+     "n": 11,
+     "n_previo": 7,
+     "momento": 4,
+     "zonas": {
+      "Mexicali": 11
+     },
+     "fuentes": {
+      "lavoz": 5,
+      "imparcial": 4,
+      "afn": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "14d439f1707b3067",
+      "3b0b388bc60ed5f8",
+      "4c3aadb19e2727ff",
+      "58fc12a9d613a943",
+      "7ed824af18ff55d8",
+      "807f8a42b5471935",
+      "99688d5c7f2c354b",
+      "a7a5319366e97983",
+      "c71d4e42a5653315",
+      "d7c50e4ac063da51",
+      "fa1f2a2893db556b"
+     ],
+     "ejemplos": [
+      "Detienen a hombre ligado a una célula delictiva en el fraccionamiento Condesa, en Mexicali",
+      "Detienen a tres hombres por allanamiento de morada y portar armas de utilería",
+      "Detienen a sujeto ligado a célula delictiva en Condesa"
+     ]
+    },
+    {
+     "termino": "operativo",
+     "n": 4,
+     "n_previo": 0,
+     "momento": 4,
+     "zonas": {
+      "Mexicali": 4
+     },
+     "fuentes": {
+      "afn": 2,
+      "lavoz": 2
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "190a1f8d223a8015",
+      "229d7d6796abfa62",
+      "d2a1d30d7a0c15e1",
+      "e3fb00b07cb9457f"
+     ],
+     "ejemplos": [
+      "Mexicali reprograma operativo “Mueble Viejo” por pronóstico de lluvias; se realizará del 9 al 13 de diciembre",
+      "Migrantes se resguardan en un albergue en medio de operativo militar en Mexicali",
+      "Preparan operativo de vigilancia preventiva en comercios de Mexicali"
+     ]
+    },
+    {
      "termino": "agua",
      "n": 6,
      "n_previo": 3,
@@ -2588,27 +2496,54 @@
       "Mexicali": 6
      },
      "fuentes": {
-      "lavoz": 4,
-      "afn": 1,
-      "imparcial": 1
+      "lavoz": 5,
+      "afn": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "0f4fe934069e3a18",
       "1bbe546f3f40f07f",
+      "22a6d6a08e772509",
       "a43a6f893ed4b348",
       "b507a9591e469426",
       "b82e813edfd3ea21",
       "c2467f9502c7dc9c"
      ],
      "ejemplos": [
+      "Impulsa SADER BC tecnificación y reconversión de cultivos ante reducción de agua",
       "¿Tienes adeudo de agua? CESPM ofrece condonación de hasta 100%",
-      "Anuncian pago de descanso de tierras y posible toma de la Secretaría del Agua",
-      "Canaliza estado apoyos a 75 usuarios de módulos no ofertadores de agua"
+      "Anuncian pago de descanso de tierras y posible toma de la Secretaría del Agua"
      ]
     },
     {
-     "termino": "adeudos",
+     "termino": "mayor",
+     "n": 5,
+     "n_previo": 2,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 5,
+      "Tijuana": 2
+     },
+     "fuentes": {
+      "gn-f8497491006c": 2,
+      "lavoz": 2,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "24f9cf4bbfdbc920",
+      "4a29e4b43f9389a7",
+      "68b9cf14303c9b55",
+      "d46521a0ebc0829b",
+      "dce11830ad0e01c0"
+     ],
+     "ejemplos": [
+      "Piden justicia por Graciela, adulta mayor que falleció atropellada",
+      "Baja California, cuarto estado con mayor alza de precios del país; en Mexicali subieron 2.90 % y en Tijuana bajaron",
+      "Águilas de Mexicali registró mayor asistencia de gente que toda la LMP"
+     ]
+    },
+    {
+     "termino": "charros",
      "n": 4,
      "n_previo": 1,
      "momento": 3,
@@ -2616,45 +2551,20 @@
       "Mexicali": 4
      },
      "fuentes": {
-      "lavoz": 3,
-      "afn": 1
+      "imparcial": 2,
+      "lavoz": 2
      },
      "un_solo_medio": false,
      "notas": [
-      "33975f2426af1b6a",
-      "47ca1b0c43851e05",
-      "b507a9591e469426",
-      "b82e813edfd3ea21"
+      "51a5f18bc7b0daca",
+      "64d0d9bf89626e20",
+      "a5ad44ae5db513f4",
+      "d6f7467d91d9fecb"
      ],
      "ejemplos": [
-      "Condonan 62 millones de pesos en adeudos de agua a familias de Mexicali",
-      "Condonan 62 mdp en adeudos de agua a casi 4 mil familias de Mexicali",
-      "Descartan adeudos de Mexicali al Issstecali"
-     ]
-    },
-    {
-     "termino": "justicia",
-     "n": 4,
-     "n_previo": 1,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 4
-     },
-     "fuentes": {
-      "lavoz": 3,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "155500748167f625",
-      "41d8086b600e663e",
-      "828c1f03deaec5fa",
-      "8e28199cd4e06c2a"
-     ],
-     "ejemplos": [
-      "Analizarán contaminación y salud pública en Congreso de Justicia Ambiental en Mexicali",
-      "Inician operaciones del tribunal violeta en el Centro de Justicia de la colonia Bellavista",
-      "Inician operaciones del tribunal violenta en el Centro de Justicia de la colonia Bellavista"
+      "Les dieron hasta para llevar; Águilas de Mexicali vence a Charros 15-7",
+      "Esteban “Pony” Quiroz da triunfo a Águilas de Mexicali 10-7 sobre Charros de Jalisco",
+      "Águilas de Mexicali cae ante Charros en el inicio de la segunda vuelta"
      ]
     },
     {
@@ -2732,7 +2642,7 @@
      ]
     },
     {
-     "termino": "aduana",
+     "termino": "aprueba cabildo",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -2740,20 +2650,19 @@
       "Mexicali": 3
      },
      "fuentes": {
-      "imparcial": 1,
-      "lavoz": 1,
-      "uniradio": 1
+      "lavoz": 2,
+      "imparcial": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "a6fc90a5a8652afd",
-      "a701fd80ec62cd74",
-      "fe7847f89a13617e"
+      "151479458f5724ea",
+      "7f889b7d1afb093b",
+      "945b1af73043943e"
      ],
      "ejemplos": [
-      "Pierde industria de Baja California hasta un millón de dólares diarios por horario de la Aduana de Mexicali",
-      "Largas filas en aduana afectan a maquiladoras",
-      "Filas en la Aduana de Mexicali generan pérdidas de hasta 100 mil dólares diarios"
+      "Aprueba Cabildo de Mexicali solicitud de préstamo por 200 MDP del Ayuntamiento",
+      "Aprueba Cabildo concesión de panteón privado por 25 años en Mexicali",
+      "Aprueba Cabildo de Mexicali préstamo de 200 MDP para cierre de año; aseguran finanzas sanas"
      ]
     },
     {
@@ -2853,6 +2762,30 @@
      ]
     },
     {
+     "termino": "cebada",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "19eecd6f1f8c3839",
+      "b1326b06fb8663c6",
+      "eda8096404a4b8ee"
+     ],
+     "ejemplos": [
+      "Evalúan cebada maltera como opción para el Valle de Mexicali",
+      "Arranca SADER BC prueba piloto de cebada maltera para proveer a Heineken",
+      "Buscan producir cebada en 150 hectáreas del Valle de Mexicali con contrato de venta a Heineken"
+     ]
+    },
+    {
      "termino": "condesa",
      "n": 3,
      "n_previo": 0,
@@ -2874,6 +2807,53 @@
       "Detienen a hombre ligado a una célula delictiva en el fraccionamiento Condesa, en Mexicali",
       "Detienen a sujeto ligado a célula delictiva en Condesa",
       "Proyectan inversión de 7.4 MDP para nuevo CDHI en Condesa: Obras Públicas"
+     ]
+    },
+    {
+     "termino": "dejo",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 3
+     },
+     "un_solo_medio": true,
+     "notas": [
+      "052daa8f062c6b48",
+      "11ae159932f616e7",
+      "6063962a66f267e7"
+     ],
+     "ejemplos": [
+      "Ataque armado dejó a un joven lesionado en Real del Río",
+      "Riña en estadio de beisbol dejó a un hombre con fracturas; no hay detenidos",
+      "Incendio en habitación de motel dejó a un hombre intoxicado"
+     ]
+    },
+    {
+     "termino": "discapacidad",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "24e2e39096546448",
+      "3cd453468c4cbca0",
+      "f051d09117e27a4e"
+     ],
+     "ejemplos": [
+      "Marcharán personas con discapacidad visual en Mexicali para exigir una ciudad más accesible",
+      "Patricia desea contar con tarjetón de discapacidad",
+      "No hay discapacidad que impida llevar una vida común"
      ]
     },
     {
@@ -2924,125 +2904,25 @@
       "Garitas de Tijuana y Mexicali operan ágiles con 5 minutos de espera (Datos actualizados a las 07:00 am PST / 10:20 am EST) Las garitas de Baja California registran condiciones de cruce sumamente ágiles esta mañana, destacando tiempos promedio de ta",
       "CANACO espera igualar ventas del Buen Fin"
      ]
-    },
-    {
-     "termino": "familias",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3
-     },
-     "fuentes": {
-      "lavoz": 2,
-      "afn": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "b507a9591e469426",
-      "b82e813edfd3ea21",
-      "ee19cd1be9ee1f38"
-     ],
-     "ejemplos": [
-      "BC da certeza jurídica a otras 15 mil familias",
-      "Condonan 62 millones de pesos en adeudos de agua a familias de Mexicali",
-      "Condonan 62 mdp en adeudos de agua a casi 4 mil familias de Mexicali"
-     ]
-    },
-    {
-     "termino": "filas",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3,
-      "San Diego": 1,
-      "Tijuana": 1
-     },
-     "fuentes": {
-      "gn-f8497491006c": 1,
-      "imparcial": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "a6fc90a5a8652afd",
-      "ed0ca057f17deec1",
-      "fe7847f89a13617e"
-     ],
-     "ejemplos": [
-      "Largas filas en aduana afectan a maquiladoras",
-      "Garitas de Tijuana y Mexicali registran filas de hasta 140 minutos (Datos actualizados a las 2:00 pm PST) Los puertos fronterizos de Baja California registran severas congestiones esta tarde de miércoles, siendo la garita de San Ysidro la más saturada al acu",
-      "Filas en la Aduana de Mexicali generan pérdidas de hasta 100 mil dólares diarios"
-     ]
-    },
-    {
-     "termino": "fronterizos",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3,
-      "Tijuana": 2,
-      "San Diego": 1
-     },
-     "fuentes": {
-      "gn-f8497491006c": 3
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "24f9cf4bbfdbc920",
-      "68b9cf14303c9b55",
-      "ed0ca057f17deec1"
-     ],
-     "ejemplos": [
-      "Garitas de Mexicali registran demoras de hasta una hora este jueves (Datos actualizados a las 2:00 PM PST) Este jueves 26 de noviembre los accesos fronterizos presentan variaciones importantes: Mexicali registra la mayor saturación de la jornada con tiem",
-      "Garitas de Tijuana y Mexicali registran filas de hasta 140 minutos (Datos actualizados a las 2:00 pm PST) Los puertos fronterizos de Baja California registran severas congestiones esta tarde de miércoles, siendo la garita de San Ysidro la más saturada al acu",
-      "Garitas de Tijuana y Mexicali registran esperas de hasta 140 minutos (Datos actualizados a las 11:00 AM PST) Los cruces fronterizos entre Baja California y Estados Unidos registran intensa carga vehicular este mediodía. La mayor saturación se localiza en"
-     ]
-    },
-    {
-     "termino": "incendio",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3
-     },
-     "fuentes": {
-      "lavoz": 2,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "052daa8f062c6b48",
-      "6a0284eb47d5594e",
-      "d7c50e4ac063da51"
-     ],
-     "ejemplos": [
-      "Detienen a pareja por presunto incendio intencional en el valle de Mexicali",
-      "Incendio consume tienda Maxi Family y genera caos vial en Mexicali",
-      "Incendio en habitación de motel dejó a un hombre intoxicado"
-     ]
     }
    ]
   },
   "Ensenada": {
-   "notas_ventana": 70,
+   "notas_ventana": 68,
    "minimo": 3,
    "temas": [
     {
      "termino": "oleaje",
-     "n": 14,
+     "n": 15,
      "n_previo": 0,
-     "momento": 14,
+     "momento": 15,
      "zonas": {
-      "Ensenada": 14,
+      "Ensenada": 15,
       "Playas de Rosarito": 3,
       "Tijuana": 2
      },
      "fuentes": {
-      "uniradio": 4,
+      "uniradio": 5,
       "imparcial": 3,
       "afn": 2,
       "zeta": 2,
@@ -3064,13 +2944,14 @@
       "b1bd5dbdbbc2a30a",
       "bcf3569eb632c28c",
       "c2babf312fd8669d",
+      "c48e3acdc6d525b5",
       "c52dd82883bf6ec2",
       "ee95e07c1f4c80d2"
      ],
      "ejemplos": [
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
       "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada",
-      "En Tijuana y Rosarito oleaje de 3.5 m; en Ensenada, supera pronóstico",
-      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada"
+      "En Tijuana y Rosarito oleaje de 3.5 m; en Ensenada, supera pronóstico"
      ]
     },
     {
@@ -3135,8 +3016,8 @@
     {
      "termino": "playas",
      "n": 6,
-     "n_previo": 1,
-     "momento": 5,
+     "n_previo": 0,
+     "momento": 6,
      "zonas": {
       "Ensenada": 6,
       "Playas de Rosarito": 1
@@ -3161,6 +3042,67 @@
       "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
       "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
       "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+     ]
+    },
+    {
+     "termino": "pronostico",
+     "n": 6,
+     "n_previo": 0,
+     "momento": 6,
+     "zonas": {
+      "Ensenada": 6,
+      "Playas de Rosarito": 1,
+      "Tijuana": 1
+     },
+     "fuentes": {
+      "uniradio": 3,
+      "imparcial": 1,
+      "radarbc": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "03afbc665cb18c42",
+      "3ecbd8e8fbc455b8",
+      "7e2711be028463f1",
+      "b1bd5dbdbbc2a30a",
+      "bcf3569eb632c28c",
+      "c48e3acdc6d525b5"
+     ],
+     "ejemplos": [
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
+      "Suspenden clases ante pronóstico de lluvias en el Estado",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
+     ]
+    },
+    {
+     "termino": "gobierno",
+     "n": 8,
+     "n_previo": 4,
+     "momento": 4,
+     "zonas": {
+      "Ensenada": 8
+     },
+     "fuentes": {
+      "uniradio": 5,
+      "imparcial": 2,
+      "jornadabc": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "03afbc665cb18c42",
+      "3ecbd8e8fbc455b8",
+      "5fa6d81573190a31",
+      "b1bd5dbdbbc2a30a",
+      "c48e3acdc6d525b5",
+      "c52dd82883bf6ec2",
+      "e3404f010d86b05e",
+      "f9c49f6702d41e5d"
+     ],
+     "ejemplos": [
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias",
+      "Informa Gobierno de Ensenada sobre intermitencias en sitios web y servicios digitales"
      ]
     },
     {
@@ -3212,7 +3154,7 @@
      ]
     },
     {
-     "termino": "homicidio",
+     "termino": "pronostico lluvias",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -3220,149 +3162,19 @@
       "Ensenada": 3
      },
      "fuentes": {
-      "elvigia": 1,
-      "imparcial": 1,
+      "uniradio": 2,
       "radarbc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "168e0308a29f1a71",
-      "34125adc39897594",
-      "872b2bf5d181f9e2"
+      "3ecbd8e8fbc455b8",
+      "7e2711be028463f1",
+      "c48e3acdc6d525b5"
      ],
      "ejemplos": [
-      "Fiscalía sin avances en investigación por homicidio de Juan David Ballesteros",
-      "Vinculan a proceso a acusado de homicidio en Ensenada",
-      "Acusan a “El Checo” de homicidio y daños"
-     ]
-    },
-    {
-     "termino": "menores",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "jornadabc": 1,
-      "radarbc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "5fa6d81573190a31",
-      "bdce977e42d1aa06",
-      "c52dd82883bf6ec2"
-     ],
-     "ejemplos": [
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral",
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral",
-      "Aprueba Congreso agravar delito de fraude cuando se cometa contra menores"
-     ]
-    },
-    {
-     "termino": "mujeres",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "elvigia": 2,
-      "radarbc": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "8ba510dffb43b369",
-      "d3d7ac8432f657d6",
-      "f1ab4ef7769aac42"
-     ],
-     "ejemplos": [
-      "Llevan justicia a mujeres de comunidades alejadas",
-      "Reconocen al Cejum por atención a mujeres",
-      "Secretaria de las Mujeres contradice a SGG; reporta avance del 54% en alerta de género"
-     ]
-    },
-    {
-     "termino": "pronostico",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3,
-      "Playas de Rosarito": 1,
-      "Tijuana": 1
-     },
-     "fuentes": {
-      "imparcial": 1,
-      "uniradio": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "03afbc665cb18c42",
-      "b1bd5dbdbbc2a30a",
-      "bcf3569eb632c28c"
-     ],
-     "ejemplos": [
-      "En Tijuana y Rosarito oleaje de 3.5 m; en Ensenada, supera pronóstico",
-      "Anuncia Gobierno de Ensenada cierre preventivo de playas ante pronóstico de oleaje de hasta 5 metros",
-      "Anuncia Gobierno de Ensenada cierre preventivo de playas ante pronóstico de oleaje de hasta 5 metros"
-     ]
-    },
-    {
-     "termino": "salitral",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "imparcial": 1,
-      "jornadabc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "5fa6d81573190a31",
-      "b5648abdd6946956",
-      "c52dd82883bf6ec2"
-     ],
-     "ejemplos": [
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral",
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral",
-      "Vuelven a inundarse viviendas en El Salitral, Ensenada; descartan evacuaciones"
-     ]
-    },
-    {
-     "termino": "gobierno",
-     "n": 6,
-     "n_previo": 4,
-     "momento": 2,
-     "zonas": {
-      "Ensenada": 6
-     },
-     "fuentes": {
-      "uniradio": 3,
-      "imparcial": 2,
-      "jornadabc": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "03afbc665cb18c42",
-      "5fa6d81573190a31",
-      "b1bd5dbdbbc2a30a",
-      "c52dd82883bf6ec2",
-      "e3404f010d86b05e",
-      "f9c49f6702d41e5d"
-     ],
-     "ejemplos": [
-      "Informa Gobierno de Ensenada sobre intermitencias en sitios web y servicios digitales",
-      "Eleva Gobierno de Ensenada a estado de alerta permanente ante la intensidad del fenómeno de El Niño",
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral"
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
+      "Suspenden clases ante pronóstico de lluvias en el Estado",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
      ]
     },
     {
@@ -3392,7 +3204,7 @@
      ]
     },
     {
-     "termino": "alerta",
+     "termino": "estado",
      "n": 3,
      "n_previo": 1,
      "momento": 2,
@@ -3400,20 +3212,20 @@
       "Ensenada": 3
      },
      "fuentes": {
-      "afn": 1,
       "imparcial": 1,
-      "radarbc": 1
+      "radarbc": 1,
+      "uniradio": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "c150e621e2ca8cfb",
-      "e3404f010d86b05e",
-      "f1ab4ef7769aac42"
+      "3ecbd8e8fbc455b8",
+      "7e2711be028463f1",
+      "e3404f010d86b05e"
      ],
      "ejemplos": [
-      "Eleva Gobierno de Ensenada a estado de alerta permanente ante la intensidad del fenómeno de El Niño",
-      "Ensenada entra en alerta permanente por intensidad de \"El Niño\": Claudia Agatón",
-      "Secretaria de las Mujeres contradice a SGG; reporta avance del 54% en alerta de género"
+      "Suspenden clases ante pronóstico de lluvias en el Estado",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias",
+      "Eleva Gobierno de Ensenada a estado de alerta permanente ante la intensidad del fenómeno de El Niño"
      ]
     },
     {
@@ -3441,75 +3253,53 @@
      ]
     },
     {
-     "termino": "danos",
-     "n": 3,
-     "n_previo": 4,
-     "momento": -1,
-     "zonas": {
-      "Ensenada": 3,
-      "Playas de Rosarito": 1
-     },
-     "fuentes": {
-      "afn": 1,
-      "elvigia": 1,
-      "gn-208187d76ea7": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "12a66063a057f1e8",
-      "168e0308a29f1a71",
-      "9b53108f1b1ebe8a"
-     ],
-     "ejemplos": [
-      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada",
-      "Alto oleaje provoca daños en el mirador principal de La Bufadora",
-      "Acusan a “El Checo” de homicidio y daños"
-     ]
-    },
-    {
      "termino": "lluvias",
-     "n": 3,
-     "n_previo": 6,
-     "momento": -3,
+     "n": 5,
+     "n_previo": 4,
+     "momento": 1,
      "zonas": {
-      "Ensenada": 3
+      "Ensenada": 5
      },
      "fuentes": {
-      "imparcial": 2,
+      "uniradio": 2,
+      "imparcial": 1,
+      "radarbc": 1,
       "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
       "2d5b5ea1a54058ac",
+      "3ecbd8e8fbc455b8",
+      "7e2711be028463f1",
       "be091e529bf640ce",
-      "e429af4ffbd3e438"
+      "c48e3acdc6d525b5"
      ],
      "ejemplos": [
-      "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada",
-      "El Niño elevará el nivel del mar y traerá más lluvias a Ensenada",
-      "Vecinos de la colonia 89 en Ensenada exigen reparar calles dañadas por lluvias"
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
+      "Suspenden clases ante pronóstico de lluvias en el Estado",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
      ]
     }
    ]
   },
   "Playas de Rosarito": {
-   "notas_ventana": 84,
+   "notas_ventana": 69,
    "minimo": 3,
    "temas": [
     {
      "termino": "oleaje",
-     "n": 19,
-     "n_previo": 2,
-     "momento": 17,
+     "n": 21,
+     "n_previo": 1,
+     "momento": 20,
      "zonas": {
-      "Playas de Rosarito": 19,
+      "Playas de Rosarito": 21,
       "Tijuana": 5,
       "Ensenada": 3
      },
      "fuentes": {
+      "rosarito": 4,
       "zeta": 4,
       "imparcial": 2,
-      "rosarito": 2,
       "afn": 1,
       "gn-208187d76ea7": 1,
       "gn-24bb87bf33e2": 1,
@@ -3542,21 +3332,23 @@
       "bcf3569eb632c28c",
       "bd33d31bda840e97",
       "d48c68b869f6072f",
+      "eedcb676588443a0",
+      "f08ab7d295eb8976",
       "f09f77edf9ac4b9a"
      ],
      "ejemplos": [
-      "Impacto de mareas altas y alto oleaje en Rosarito",
-      "Oleaje elevado devuelve desechos en playas de Rosarito; retiran cuatro toneladas",
-      "Mantienen vigilancia en Rosarito ante oleaje elevado en playas"
+      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+      "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
+      "Impacto de mareas altas y alto oleaje en Rosarito"
      ]
     },
     {
      "termino": "alto oleaje",
-     "n": 6,
+     "n": 7,
      "n_previo": 0,
-     "momento": 6,
+     "momento": 7,
      "zonas": {
-      "Playas de Rosarito": 6,
+      "Playas de Rosarito": 7,
       "Ensenada": 2,
       "Tijuana": 2
      },
@@ -3565,6 +3357,7 @@
       "gn-697535cb0694": 1,
       "gn-df1d301d141c": 1,
       "imparcial": 1,
+      "rosarito": 1,
       "soltij": 1,
       "zeta": 1
      },
@@ -3575,12 +3368,13 @@
       "53236224e299c17a",
       "8b01b9826c29854c",
       "9b53108f1b1ebe8a",
-      "9dda6b2dea16e417"
+      "9dda6b2dea16e417",
+      "eedcb676588443a0"
      ],
      "ejemplos": [
+      "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
       "Impacto de mareas altas y alto oleaje en Rosarito",
-      "Protección Civil BC mantiene vigilancia en playas de Tijuana y Rosarito por alto oleaje",
-      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada"
+      "Protección Civil BC mantiene vigilancia en playas de Tijuana y Rosarito por alto oleaje"
      ]
     },
     {
@@ -3644,63 +3438,54 @@
      ]
     },
     {
-     "termino": "detienen",
-     "n": 7,
-     "n_previo": 3,
+     "termino": "lluvias nino",
+     "n": 4,
+     "n_previo": 0,
      "momento": 4,
      "zonas": {
-      "Playas de Rosarito": 7
+      "Playas de Rosarito": 4,
+      "Tijuana": 1
      },
      "fuentes": {
       "rosarito": 2,
-      "gn-301061e140e7": 1,
-      "gn-31193328f8e2": 1,
-      "gn-875e5e1681c0": 1,
-      "gn-cf84c1e7e819": 1,
-      "gn-df1d301d141c": 1
+      "afn": 1,
+      "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "04655535160f6d09",
-      "58e6058f82f9972f",
-      "858ca2d12a705abc",
-      "93985d9ced83f93c",
-      "ec9434eb3efc387c",
-      "f16d4b271fa2255e",
-      "fd253e005eba8ed7"
+      "777659931b7ed0ba",
+      "d1ee12f6fbb8a658",
+      "ec6d4c1a337f8dac",
+      "f08ab7d295eb8976"
      ],
      "ejemplos": [
-      "Detienen a dos hombres en Primo Tapia y Puerto Nuevo",
-      "Detienen a cuatro vinculados al Cártel de Sinaloa en Rosarito",
-      "Detienen a cuatro sujetos ligados al Cártel de Sinaloa en Rosarito; entre ellos hay dos policías"
+      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+      "Rosarito eleva al máximo nivel de alertamiento por lluvias de El Niño",
+      "CESPT refuerza mantenimiento en Tijuana y Rosarito ante lluvias por El Niño"
      ]
     },
     {
-     "termino": "predial",
-     "n": 6,
-     "n_previo": 3,
+     "termino": "alta",
+     "n": 3,
+     "n_previo": 0,
      "momento": 3,
      "zonas": {
-      "Playas de Rosarito": 6
+      "Playas de Rosarito": 3
      },
      "fuentes": {
-      "rosarito": 4,
-      "gn-71bdf47d1e88": 1,
-      "tecate": 1
+      "rosarito": 2,
+      "gn-3c0307ff8bbc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "0fe53b6760153abb",
-      "adba76815c1c4188",
-      "e610f0f74a10eac3",
-      "f1a59dbc388becc2",
-      "f48b735033403b27",
-      "fb24c990307813dd"
+      "062e724dc1d8f9af",
+      "4cc17bbd5b8ddf11",
+      "97e7596a369d846d"
      ],
      "ejemplos": [
-      "Impuesto Predial 2027 Playas de Rosarito: reducen cobro en 74 zonas",
-      "Ayuntamiento de Rosarito contempla reducción de predial en 74 zonas",
-      "Denuncian alzas de hasta 587% al predial en Playas de Rosarito"
+      "Tráiler derriba cables de alta tensión y cierra bulevar Benito Juárez",
+      "Marea alta eleva el nivel del mar en Playas de Rosarito",
+      "Marea alta en Playas de Rosarito: video muestra el impresionante oleaje en la costa de Baja California"
      ]
     },
     {
@@ -3724,6 +3509,30 @@
       "Retiran basura acumulada en predio de colonia Lucio Blanco",
       "Arroja basura en bulevar Popotla es detenido; tenía orden de aprehensión",
       "Estas cinco colonias de Rosarito tendrán recolección gratuita de basura pesada"
+     ]
+    },
+    {
+     "termino": "cierran playas",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Playas de Rosarito": 3
+     },
+     "fuentes": {
+      "rosarito": 2,
+      "gn-df1d301d141c": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2933353ce6f48280",
+      "d48c68b869f6072f",
+      "f08ab7d295eb8976"
+     ],
+     "ejemplos": [
+      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+      "Cierran Playas en Rosarito por Alto Oleaje; Reportan Daños a Comercios",
+      "Cierran playas en Rosarito tras inundaciones y caída de bardas por oleaje"
      ]
     },
     {
@@ -3753,28 +3562,29 @@
      ]
     },
     {
-     "termino": "denuncian",
+     "termino": "fuerte",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
      "zonas": {
-      "Playas de Rosarito": 3
+      "Playas de Rosarito": 3,
+      "Tijuana": 1
      },
      "fuentes": {
-      "rosarito": 1,
-      "soltij": 1,
-      "tecate": 1
+      "afn": 1,
+      "gn-cf84c1e7e819": 1,
+      "rosarito": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "b1133a0f9b54ba7b",
-      "f48b735033403b27",
-      "fb24c990307813dd"
+      "077878b091ae70b0",
+      "9cf17d21e3e13fa2",
+      "a597e403df570f6c"
      ],
      "ejemplos": [
-      "Denuncian en redes presunto uso político de Tarjeta Violeta en Playas de Rosarito",
-      "Denuncian alzas de hasta 587% al predial en Playas de Rosarito",
-      "Denuncian alzas de hasta 587% al predial en Playas de Rosarito"
+      "¿Cómo estará el clima hoy en Playas de Rosarito y cuándo llueve fuerte?",
+      "Vigilan playas de Tijuana y Rosarito por fuerte oleaje",
+      "Fuerte oleaje arrastró arena a una vivienda en Rosarito"
      ]
     },
     {
@@ -3800,6 +3610,31 @@
       "¡El mar retrocedió! Reportan disminución en el nivel de la marea en playas de Rosarito hoy sábado",
       "Marea alta eleva el nivel del mar en Playas de Rosarito",
       "Marea alta en Playas de Rosarito: video muestra el impresionante oleaje en la costa de Baja California"
+     ]
+    },
+    {
+     "termino": "nivel",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Playas de Rosarito": 3
+     },
+     "fuentes": {
+      "gn-8c7449ec9af7": 1,
+      "jornadabc": 1,
+      "rosarito": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "4cc17bbd5b8ddf11",
+      "cc0d0d9fa41b4daa",
+      "ec6d4c1a337f8dac"
+     ],
+     "ejemplos": [
+      "Rosarito eleva al máximo nivel de alertamiento por lluvias de El Niño",
+      "¡El mar retrocedió! Reportan disminución en el nivel de la marea en playas de Rosarito hoy sábado",
+      "Marea alta eleva el nivel del mar en Playas de Rosarito"
      ]
     },
     {
@@ -3829,110 +3664,10 @@
      ]
     },
     {
-     "termino": "vigilancia",
+     "termino": "retiran",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3,
-      "Tijuana": 1
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "58e6058f82f9972f",
-      "9dda6b2dea16e417",
-      "f09f77edf9ac4b9a"
-     ],
-     "ejemplos": [
-      "Mantienen vigilancia en Rosarito ante oleaje elevado en playas",
-      "Protección Civil BC mantiene vigilancia en playas de Tijuana y Rosarito por alto oleaje",
-      "Detienen a sujeto en operativos de vigilancia en colonias"
-     ]
-    },
-    {
-     "termino": "deja",
-     "n": 3,
-     "n_previo": 1,
-     "momento": 2,
-     "zonas": {
-      "Playas de Rosarito": 3,
-      "Ensenada": 1
-     },
-     "fuentes": {
-      "gn-208187d76ea7": 1,
-      "gn-316960d0d3af": 1,
-      "rosarito": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "17396b7a12141919",
-      "863deb6c1a9eba55",
-      "9b53108f1b1ebe8a"
-     ],
-     "ejemplos": [
-      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada",
-      "Operativo en Rosarito deja cuatro detenidos presuntamente ligados al Cártel de Sinaloa",
-      "CFE poda árboles en Rosarito y deja ramas tiradas"
-     ]
-    },
-    {
-     "termino": "policia",
-     "n": 3,
-     "n_previo": 1,
-     "momento": 2,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "gn-208187d76ea7": 1,
-      "gn-31193328f8e2": 1,
-      "gn-875e5e1681c0": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "93985d9ced83f93c",
-      "9c108f8145a7406b",
-      "ec9434eb3efc387c"
-     ],
-     "ejemplos": [
-      "Detienen a exagentes de la policía por transportar armas de fuego y un paquete con presunta dr*g* en Rosarito, Baja California https://mile.io/4Ag4iIv",
-      "Policía en activo de Rosarito trabajaba para los hermanos Arzate; había reprobado el C3",
-      "Detienen a Policía de Rosarito con comando armado del Cártel de Sinaloa (video)"
-     ]
-    },
-    {
-     "termino": "predial playas",
-     "n": 3,
-     "n_previo": 1,
-     "momento": 2,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "tecate": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "f1a59dbc388becc2",
-      "f48b735033403b27",
-      "fb24c990307813dd"
-     ],
-     "ejemplos": [
-      "Impuesto Predial 2027 Playas de Rosarito: reducen cobro en 74 zonas",
-      "Denuncian alzas de hasta 587% al predial en Playas de Rosarito",
-      "Denuncian alzas de hasta 587% al predial en Playas de Rosarito"
-     ]
-    },
-    {
-     "termino": "retiran",
-     "n": 3,
-     "n_previo": 1,
-     "momento": 2,
      "zonas": {
       "Playas de Rosarito": 3
      },
@@ -3953,141 +3688,12 @@
      ]
     },
     {
-     "termino": "cartel",
-     "n": 4,
-     "n_previo": 3,
-     "momento": 1,
-     "zonas": {
-      "Playas de Rosarito": 4
-     },
-     "fuentes": {
-      "gn-301061e140e7": 1,
-      "gn-316960d0d3af": 1,
-      "gn-875e5e1681c0": 1,
-      "gn-cf84c1e7e819": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "863deb6c1a9eba55",
-      "93985d9ced83f93c",
-      "f16d4b271fa2255e",
-      "fd253e005eba8ed7"
-     ],
-     "ejemplos": [
-      "Detienen a cuatro vinculados al Cártel de Sinaloa en Rosarito",
-      "Detienen a cuatro sujetos ligados al Cártel de Sinaloa en Rosarito; entre ellos hay dos policías",
-      "Detienen a Policía de Rosarito con comando armado del Cártel de Sinaloa (video)"
-     ]
-    },
-    {
-     "termino": "cuatro",
-     "n": 5,
-     "n_previo": 5,
-     "momento": 0,
-     "zonas": {
-      "Playas de Rosarito": 5
-     },
-     "fuentes": {
-      "gn-168efcf455f8": 1,
-      "gn-301061e140e7": 1,
-      "gn-316960d0d3af": 1,
-      "gn-cf84c1e7e819": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "0328d21260a5028e",
-      "31b83ac64cd3ad23",
-      "863deb6c1a9eba55",
-      "f16d4b271fa2255e",
-      "fd253e005eba8ed7"
-     ],
-     "ejemplos": [
-      "Oleaje elevado devuelve desechos en playas de Rosarito; retiran cuatro toneladas",
-      "Detienen a cuatro vinculados al Cártel de Sinaloa en Rosarito",
-      "Detienen a cuatro sujetos ligados al Cártel de Sinaloa en Rosarito; entre ellos hay dos policías"
-     ]
-    },
-    {
-     "termino": "armas",
-     "n": 3,
-     "n_previo": 3,
-     "momento": 0,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "gn-168efcf455f8": 1,
-      "gn-31193328f8e2": 1,
-      "gn-df1d301d141c": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "31b83ac64cd3ad23",
-      "858ca2d12a705abc",
-      "ec9434eb3efc387c"
-     ],
-     "ejemplos": [
-      "Detienen a exagentes de la policía por transportar armas de fuego y un paquete con presunta dr*g* en Rosarito, Baja California https://mile.io/4Ag4iIv",
-      "Detienen a Dos Ex Policías con Armas y Droga en Rosarito, Baja California",
-      "Caen cuatro con armas de fuego y un kilo de mariguana en Rosarito, Baja California"
-     ]
-    },
-    {
-     "termino": "policias",
-     "n": 3,
-     "n_previo": 3,
-     "momento": 0,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "gn-0b69025e2d99": 1,
-      "gn-301061e140e7": 1,
-      "gn-df1d301d141c": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "71393e4d36d3b399",
-      "858ca2d12a705abc",
-      "f16d4b271fa2255e"
-     ],
-     "ejemplos": [
-      "Detienen a cuatro sujetos ligados al Cártel de Sinaloa en Rosarito; entre ellos hay dos policías",
-      "Detienen a Dos Ex Policías con Armas y Droga en Rosarito, Baja California",
-      "Capturan a ex policías de Rosarito, BC, con un arsenal; los vinculan con una célula criminal que opera en la e"
-     ]
-    },
-    {
-     "termino": "colonias",
-     "n": 3,
-     "n_previo": 4,
+     "termino": "playas",
+     "n": 22,
+     "n_previo": 23,
      "momento": -1,
      "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "rosarito": 3
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "09b85ea8ef110804",
-      "58e6058f82f9972f",
-      "d0bf159df0541d7b"
-     ],
-     "ejemplos": [
-      "Estas cinco colonias de Rosarito tendrán recolección gratuita de basura pesada",
-      "Detienen a sujeto en operativos de vigilancia en colonias",
-      "Instalan filtros de revisión en siete colonias de Rosarito"
-     ]
-    },
-    {
-     "termino": "playas",
-     "n": 23,
-     "n_previo": 25,
-     "momento": -2,
-     "zonas": {
-      "Playas de Rosarito": 23,
+      "Playas de Rosarito": 22,
       "Tijuana": 2,
       "Ensenada": 1
      },
@@ -4102,7 +3708,6 @@
       "gn-df1d301d141c": 1,
       "imparcial": 1,
       "soltij": 1,
-      "tecate": 1,
       "uniradio": 1,
       "zeta": 1
      },
@@ -4111,7 +3716,6 @@
       "0328d21260a5028e",
       "062e724dc1d8f9af",
       "2933353ce6f48280",
-      "3c5e8c97fc54b84b",
       "4311b27147a088eb",
       "4cc17bbd5b8ddf11",
       "58dc328571939928",
@@ -4120,6 +3724,7 @@
       "7e977692d27a689e",
       "951985070f1cdcde",
       "9b53108f1b1ebe8a",
+      "9cf17d21e3e13fa2",
       "9dda6b2dea16e417",
       "a597e403df570f6c",
       "b1133a0f9b54ba7b",
@@ -4127,21 +3732,20 @@
       "cc0d0d9fa41b4daa",
       "d48c68b869f6072f",
       "e1e5d105dd5a9dcb",
+      "f08ab7d295eb8976",
       "f09f77edf9ac4b9a",
-      "f1a59dbc388becc2",
-      "f48b735033403b27",
-      "fb24c990307813dd"
+      "f1a59dbc388becc2"
      ],
      "ejemplos": [
-      "Oleaje elevado devuelve desechos en playas de Rosarito; retiran cuatro toneladas",
-      "Mantienen vigilancia en Rosarito ante oleaje elevado en playas",
-      "Incendio en Playas de Rosarito consume vivienda en Santa Lucía"
+      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+      "¿Cómo estará el clima hoy en Playas de Rosarito y cuándo llueve fuerte?",
+      "Oleaje elevado devuelve desechos en playas de Rosarito; retiran cuatro toneladas"
      ]
     }
    ]
   },
   "Tecate": {
-   "notas_ventana": 48,
+   "notas_ventana": 52,
    "minimo": 3,
    "temas": [
     {
@@ -4178,14 +3782,15 @@
     },
     {
      "termino": "militares",
-     "n": 4,
+     "n": 5,
      "n_previo": 1,
-     "momento": 3,
+     "momento": 4,
      "zonas": {
-      "Tecate": 4,
+      "Tecate": 5,
       "Mexicali": 1
      },
      "fuentes": {
+      "afn": 1,
       "gn-208187d76ea7": 1,
       "gn-24bb87bf33e2": 1,
       "gn-b6e8c9783563": 1,
@@ -4196,12 +3801,40 @@
       "2b8b99a82c1859f7",
       "336b6409d1f97e88",
       "8e46382ced2ca46e",
-      "9642cb081623d9cf"
+      "9642cb081623d9cf",
+      "cf241edc9b838450"
      ],
      "ejemplos": [
+      "Presuntos \"huachicoleros\" agredieron a militares en Tecate; un hombre murió en el lugar",
       "Muere hombre baleado tras presunto enfrentamiento con militares en la autopista Tecate-Mexicali; reportan agresión a soldados y ponchallantas",
-      "Retienen a dos militares tras enfrentamiento en Tecate",
-      "Chocan en Tecate militares con grupo de presuntos huachicoleros; hay un civil herido"
+      "Retienen a dos militares tras enfrentamiento en Tecate"
+     ]
+    },
+    {
+     "termino": "militar",
+     "n": 4,
+     "n_previo": 1,
+     "momento": 3,
+     "zonas": {
+      "Tecate": 4
+     },
+     "fuentes": {
+      "afn": 1,
+      "gn-dabf30bb2bce": 1,
+      "imparcial": 1,
+      "lavoz": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "515f29f50f37509b",
+      "6d299357c74c1bae",
+      "c1a1fbcdf388bd11",
+      "e13f9a34a1ff911c"
+     ],
+     "ejemplos": [
+      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
+      "Vinculan a proceso a dos mujeres por homicidio de ex militar y un agente de AEI en Tecate",
+      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate"
      ]
     },
     {
@@ -4232,29 +3865,28 @@
      ]
     },
     {
-     "termino": "busqueda valle palmas",
+     "termino": "balacera",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
      "zonas": {
-      "Tecate": 3,
-      "Tijuana": 3
+      "Tecate": 3
      },
      "fuentes": {
-      "imparcial": 1,
-      "uniradio": 1,
-      "zeta": 1
+      "afn": 1,
+      "gn-24bb87bf33e2": 1,
+      "gn-87730ce67aff": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "06ee88e71a7f725e",
-      "534a84644bbb0583",
-      "de4cf6190e562988"
+      "2b8b99a82c1859f7",
+      "4b4884b76aa194df",
+      "c50e0a619c748db3"
      ],
      "ejemplos": [
-      "Son localizados restos humanos durante brigada de búsqueda en Valle de las Palmas",
-      "Localizan restos humanos durante búsqueda en Valle de las Palmas",
-      "Localizan restos humanos durante búsqueda en Valle de las Palmas, Tijuana"
+      "Balacera en Tecate deja un muerto",
+      "Balacera en Tecate entre militares y huachicoleros; reportan un presunto delincuente fallecido",
+      "Balacera en el rancho Sandoval en Tecate; hubo un lesionado"
      ]
     },
     {
@@ -4283,7 +3915,7 @@
      ]
     },
     {
-     "termino": "norte",
+     "termino": "fase",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -4291,18 +3923,69 @@
       "Tecate": 3
      },
      "fuentes": {
-      "imparcial": 3
+      "gn-36bce513f849": 1,
+      "gn-6327d1dd772f": 1,
+      "imparcial": 1
      },
-     "un_solo_medio": true,
+     "un_solo_medio": false,
      "notas": [
-      "2502d83108f1df4d",
-      "723cea6a9623d1f0",
-      "e8fdfa9a64020565"
+      "16b6e87564fba004",
+      "2e941e2890921368",
+      "723cea6a9623d1f0"
      ],
      "ejemplos": [
-      "Tecate Pa’l Norte 2027 revela precios y fecha de venta para sus abonos en Fase 1",
-      "Tecate Pa’l Norte 2027: ¿dónde y cuándo comprar los boletos?",
-      "Tecate Pa’l Norte 2027 revela su cartel: Travis Scott, Post Malone, Charli XCX y Julión Álvarez encabezan el festival"
+      "Tecate Seguro reúne en su segunda fase a mandos de seguridad, Fiscalía, alcalde y regidores",
+      "Activan segunda fase del operativo Tecate Seguro",
+      "Tecate Pa’l Norte 2027 revela precios y fecha de venta para sus abonos en Fase 1"
+     ]
+    },
+    {
+     "termino": "homicidios",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Tecate": 3
+     },
+     "fuentes": {
+      "afn": 2,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "515f29f50f37509b",
+      "613ea4fa9107824e",
+      "ff02f46915786450"
+     ],
+     "ejemplos": [
+      "Desarticulan célula del CJNG en Tecate; la relacionan con al menos 10 homicidios",
+      "Clasifican comunidades de Tecate como \"foco rojo\" por homicidios",
+      "Dos mujeres vinculadas por los homicidios del agente estatal y el militar en Tecate"
+     ]
+    },
+    {
+     "termino": "huachicoleros",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Tecate": 3
+     },
+     "fuentes": {
+      "afn": 1,
+      "gn-208187d76ea7": 1,
+      "gn-24bb87bf33e2": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2b8b99a82c1859f7",
+      "336b6409d1f97e88",
+      "cf241edc9b838450"
+     ],
+     "ejemplos": [
+      "Presuntos \"huachicoleros\" agredieron a militares en Tecate; un hombre murió en el lugar",
+      "Chocan en Tecate militares con grupo de presuntos huachicoleros; hay un civil herido",
+      "Balacera en Tecate entre militares y huachicoleros; reportan un presunto delincuente fallecido"
      ]
     },
     {
@@ -4360,8 +4043,8 @@
     {
      "termino": "homicidio",
      "n": 4,
-     "n_previo": 5,
-     "momento": -1,
+     "n_previo": 4,
+     "momento": 0,
      "zonas": {
       "Tecate": 4
      },
@@ -4385,61 +4068,33 @@
      ]
     },
     {
-     "termino": "militar",
-     "n": 4,
-     "n_previo": 5,
-     "momento": -1,
-     "zonas": {
-      "Tecate": 4
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-dabf30bb2bce": 1,
-      "imparcial": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "515f29f50f37509b",
-      "6d299357c74c1bae",
-      "c1a1fbcdf388bd11",
-      "e13f9a34a1ff911c"
-     ],
-     "ejemplos": [
-      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de ex militar y un agente de AEI en Tecate",
-      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate"
-     ]
-    },
-    {
-     "termino": "estatal",
+     "termino": "asesinato",
      "n": 3,
-     "n_previo": 4,
-     "momento": -1,
+     "n_previo": 6,
+     "momento": -3,
      "zonas": {
       "Tecate": 3
      },
      "fuentes": {
-      "afn": 1,
-      "gn-36bce513f849": 1,
-      "gn-dabf30bb2bce": 1
+      "imparcial": 2,
+      "afn": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "515f29f50f37509b",
-      "6d299357c74c1bae",
-      "fa17f4eb32fd10ff"
+      "18b88db6281a4b65",
+      "740bdf5bce761924",
+      "c1a1fbcdf388bd11"
      ],
      "ejemplos": [
-      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate",
-      "Dos mujeres vinculadas por los homicidios del agente estatal y el militar en Tecate",
-      "Tras denuncia, detiene Fuerza Estatal a dos sujetos en posesión de un arma de fuego en Tecate"
+      "Investigan asesinato presuntamente cometido por un soldado en Tecate",
+      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
+      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate"
      ]
     }
    ]
   },
   "San Quintín": {
-   "notas_ventana": 31,
+   "notas_ventana": 26,
    "minimo": 3,
    "temas": [
     {
@@ -4522,31 +4177,6 @@
      ]
     },
     {
-     "termino": "cedhbc",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Quintín": 3
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-b69697f8b5c8": 1,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "99103493150f93de",
-      "aea6d44b3b0cadcc",
-      "c2198d3e7e9024d2"
-     ],
-     "ejemplos": [
-      "Emitió CEDHBC recomendación a San Quintín; Policías ignoraron búsqueda de Keyla Nicole",
-      "CEDHBC emite recomendación a San Quintín por omisiones en búsqueda de Keila Nicol",
-      "Emite CEDHBC recomendación a alcaldesa de San Quintín por omisión policial"
-     ]
-    },
-    {
      "termino": "cejum",
      "n": 3,
      "n_previo": 0,
@@ -4566,226 +4196,44 @@
       "fd37741431bd1fae"
      ],
      "ejemplos": [
+      "CEJUM San Quintín recibe certificación federal de integridad",
       "Arranca operaciones en San Quintín “CEJUM en Territorio”",
-      "Arranca en San Quintín el programa \"CEJUM en Territorio\"",
-      "CEJUM San Quintín recibe certificación federal de integridad"
-     ]
-    },
-    {
-     "termino": "vinculan",
-     "n": 3,
-     "n_previo": 1,
-     "momento": 2,
-     "zonas": {
-      "San Quintín": 3
-     },
-     "fuentes": {
-      "gn-6fdc6e337e59": 1,
-      "gn-b69697f8b5c8": 1,
-      "gn-df1d301d141c": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "08c4ed114811a5de",
-      "9528b7f8312dcfd0",
-      "a62095e95ddf34d7"
-     ],
-     "ejemplos": [
-      "Sale del camino camioneta en tramo San Juan Tepa – Vicente Guerrero; la vinculan con edil de FIM",
-      "Vinculan a proceso a sujeto por tentativa de feminicidio en San Quintín",
-      "Vinculan a Proceso a Filiberto ‘N’ por Tentativa de Feminicidio en San Quintín, BC"
+      "Arranca en San Quintín el programa \"CEJUM en Territorio\""
      ]
     },
     {
      "termino": "vicente guerrero",
-     "n": 5,
-     "n_previo": 5,
-     "momento": 0,
+     "n": 4,
+     "n_previo": 6,
+     "momento": -2,
      "zonas": {
-      "San Quintín": 5
+      "San Quintín": 4
      },
      "fuentes": {
       "gn-2aaf697f6b1b": 1,
-      "gn-6fdc6e337e59": 1,
+      "gn-84a2b69c8f15": 1,
       "gn-8ee09012c4d0": 1,
-      "gn-ad785a88ce44": 1,
-      "soltij": 1
+      "gn-ad785a88ce44": 1
      },
      "un_solo_medio": false,
      "notas": [
       "2ed238527f4857df",
-      "7149c6efa0cde405",
       "81a692760b077608",
       "a57e7121a8c69153",
-      "a62095e95ddf34d7"
+      "f7ea636eb4cf47a7"
      ],
      "ejemplos": [
+      "Reconoce Armando Martínez a primaria Vicente Guerrero en su 50 aniversario",
       "Identifican a pareja de motociclistas que murió al chocar con camioneta en Vicente Guerrero",
-      "Vecinos de la Vicente Guerrero Oriente denuncian a presunto acosador sexual",
-      "Ejecutan a balazos a un hombre en la Vicente Guerrero, Zihuatanejo"
-     ]
-    },
-    {
-     "termino": "feminicidio",
-     "n": 3,
-     "n_previo": 3,
-     "momento": 0,
-     "zonas": {
-      "San Quintín": 3
-     },
-     "fuentes": {
-      "bajanews": 1,
-      "gn-b69697f8b5c8": 1,
-      "gn-df1d301d141c": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "08c4ed114811a5de",
-      "49d568af1937428b",
-      "9528b7f8312dcfd0"
-     ],
-     "ejemplos": [
-      "Señalan a policías de San Quintín por no buscar de inmediato a adolescente víctima de feminicidio",
-      "Vinculan a proceso a sujeto por tentativa de feminicidio en San Quintín",
-      "Vinculan a Proceso a Filiberto ‘N’ por Tentativa de Feminicidio en San Quintín, BC"
+      "Vecinos de la Vicente Guerrero Oriente denuncian a presunto acosador sexual"
      ]
     }
    ]
   },
   "San Felipe": {
-   "notas_ventana": 44,
+   "notas_ventana": 36,
    "minimo": 3,
    "temas": [
-    {
-     "termino": "felipe",
-     "n": 44,
-     "n_previo": 25,
-     "momento": 19,
-     "zonas": {
-      "San Felipe": 44
-     },
-     "fuentes": {
-      "gn-13afd86dbb5f": 7,
-      "gn-507c32aa93b3": 5,
-      "afn": 4,
-      "gn-da769adb9964": 4,
-      "gn-c1d6f8717505": 2,
-      "gn-df1d301d141c": 2,
-      "imparcial": 2,
-      "lavoz": 2,
-      "uniradio": 2,
-      "bajanews": 1,
-      "gn-01e4fd06574f": 1,
-      "gn-208187d76ea7": 1,
-      "gn-53fe2da95fac": 1,
-      "gn-6327d1dd772f": 1,
-      "gn-71bdf47d1e88": 1,
-      "gn-8c7449ec9af7": 1,
-      "gn-b69697f8b5c8": 1,
-      "gn-d33696b00d82": 1,
-      "gn-dc5a4d87b215": 1,
-      "gn-eb1d00af1fda": 1,
-      "jornadabc": 1,
-      "soltij": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "03f8bb626c8a8c33",
-      "04535b7648348b14",
-      "075bde6e110e2f51",
-      "07ac990d992653aa",
-      "0bdf8b138fe5c0b9",
-      "0d727f6354a2945c",
-      "161ebeedf68c4431",
-      "1a0d0d4da1d35b21",
-      "2aaec10e316e149b",
-      "36be3096784aff16",
-      "39c322784435b32a",
-      "44517767a1c9ca68",
-      "475cc5feca792499",
-      "4a7efdfc65025457",
-      "53241426485e8cad",
-      "5626e0e02fadd47f",
-      "65fbc71463cf7280",
-      "6e751bfd721fa40a",
-      "7035900ecb4f5a97",
-      "74d06150d3decb5d",
-      "77acdec8689c70d0",
-      "78693c14d8cf61bb",
-      "82205ab5e6bc1d1c",
-      "85af80dd429f23e7",
-      "88f2aac92e9cfcb1",
-      "8b16c506546705a0",
-      "95ef5ed4bd08ea36",
-      "9e864b2fea6b3362",
-      "adcff9aed0552763",
-      "b25d26f87428b11d",
-      "b7210ffe326cd1f6",
-      "c84dca07a38d7bba",
-      "c8f63a356f92b263",
-      "cfaf2815f9a2a6a3",
-      "d66c915eb9752ae5",
-      "d66d0caf3bb0d810",
-      "dbadfee1e85fe08e",
-      "df1cd05ccee95323",
-      "e2aecad8f11a8307",
-      "e57342aaefc9d666",
-      "ec27668381f2d74e",
-      "f5d7445f1e60b1b5",
-      "fd212e359564a0df",
-      "ff384f3919baa344"
-     ],
-     "ejemplos": [
-      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
-      "Weak mag. 2.8 earthquake - 86 km northwest of San Felipe, Estado de Baja California, Mexico, on Sunday, Nov 29, 2026, at 03:37 am (Mexico_City time)",
-      "Exigen pescadores de San Felipe retiro de bloques de concreto en el Alto Golfo de California"
-     ]
-    },
-    {
-     "termino": "puente carretera felipe",
-     "n": 13,
-     "n_previo": 0,
-     "momento": 13,
-     "zonas": {
-      "San Felipe": 13
-     },
-     "fuentes": {
-      "gn-df1d301d141c": 2,
-      "afn": 1,
-      "gn-208187d76ea7": 1,
-      "gn-b69697f8b5c8": 1,
-      "gn-d33696b00d82": 1,
-      "gn-da769adb9964": 1,
-      "imparcial": 1,
-      "jornadabc": 1,
-      "lavoz": 1,
-      "soltij": 1,
-      "uniradio": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "075bde6e110e2f51",
-      "0bdf8b138fe5c0b9",
-      "53241426485e8cad",
-      "6e751bfd721fa40a",
-      "7035900ecb4f5a97",
-      "74d06150d3decb5d",
-      "8b16c506546705a0",
-      "b25d26f87428b11d",
-      "b7210ffe326cd1f6",
-      "c84dca07a38d7bba",
-      "cfaf2815f9a2a6a3",
-      "e2aecad8f11a8307",
-      "ff384f3919baa344"
-     ],
-     "ejemplos": [
-      "Colapsa Puente en la Carretera San Felipe-Puertecitos en Baja California",
-      "Reportan colapso del puente en carretera San Felipe Puer...",
-      "Colapsa puente en carretera San Felipe-Puertecitos; SICT habilita ruta alterna"
-     ]
-    },
     {
      "termino": "malecon felipe",
      "n": 9,
@@ -4823,44 +4271,21 @@
      ]
     },
     {
-     "termino": "colapso puente carretera",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
+     "termino": "puente carretera felipe",
+     "n": 9,
+     "n_previo": 4,
+     "momento": 5,
      "zonas": {
-      "San Felipe": 4
+      "San Felipe": 9
      },
      "fuentes": {
+      "gn-df1d301d141c": 2,
+      "gn-208187d76ea7": 1,
       "gn-b69697f8b5c8": 1,
       "gn-d33696b00d82": 1,
-      "gn-df1d301d141c": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "74d06150d3decb5d",
-      "8b16c506546705a0",
-      "cfaf2815f9a2a6a3",
-      "ff384f3919baa344"
-     ],
-     "ejemplos": [
-      "Reportan colapso del puente en carretera San Felipe Puer...",
-      "Colapsó puente en carretera San Felipe-Puertecitos",
-      "Habilitan Ruta Alterna tras Colapso de Puente en Carretera San Felipe-Puertecitos, BC"
-     ]
-    },
-    {
-     "termino": "habilitan ruta alterna",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
-     "zonas": {
-      "San Felipe": 4
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-df1d301d141c": 1,
       "imparcial": 1,
+      "jornadabc": 1,
+      "soltij": 1,
       "zeta": 1
      },
      "un_solo_medio": false,
@@ -4868,12 +4293,17 @@
       "0bdf8b138fe5c0b9",
       "6e751bfd721fa40a",
       "74d06150d3decb5d",
-      "78693c14d8cf61bb"
+      "8b16c506546705a0",
+      "b25d26f87428b11d",
+      "b7210ffe326cd1f6",
+      "c84dca07a38d7bba",
+      "cfaf2815f9a2a6a3",
+      "e2aecad8f11a8307"
      ],
      "ejemplos": [
-      "Habilitan Ruta Alterna tras Colapso de Puente en Carretera San Felipe-Puertecitos, BC",
-      "Colapsa puente en la carretera San Felipe-Puertecitos; habilitan ruta alterna",
-      "Colapsa puente en la carretera San Felipe-Puertecitos; habilitan ruta alterna para todo tipo de vehículos"
+      "Colapsa Puente en la Carretera San Felipe-Puertecitos en Baja California",
+      "Reportan colapso del puente en carretera San Felipe Puer...",
+      "Colapsa puente en carretera San Felipe-Puertecitos; SICT habilita ruta alterna"
      ]
     },
     {
@@ -4901,31 +4331,6 @@
       "Invertirán 60 millones en renovar el malecón de San Felipe",
       "Destinarán 60 millones de pesos a renovar el malecón de San Felipe",
       "Marina del Pilar invertirá 60 millones de pesos para renovar el malecón de San Felipe"
-     ]
-    },
-    {
-     "termino": "noroeste felipe",
-     "n": 4,
-     "n_previo": 1,
-     "momento": 3,
-     "zonas": {
-      "San Felipe": 4
-     },
-     "fuentes": {
-      "gn-13afd86dbb5f": 2,
-      "gn-507c32aa93b3": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "39c322784435b32a",
-      "77acdec8689c70d0",
-      "88f2aac92e9cfcb1",
-      "c8f63a356f92b263"
-     ],
-     "ejemplos": [
-      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
-      "Light mag. 3.5 earthquake - Mexico: 55 km Al NOROESTE De SAN FELIPE, BC, on Sunday, Nov 29, 2026, at 12:25 pm (Mexico_City time)",
-      "Terremoto leve mag. 3.5 - 66 km al noroeste de San Felipe, Baja California, México, Friday 27 Nov 2026 a las 09:19 (Hora Mexico_City)"
      ]
     },
     {
@@ -4979,10 +4384,137 @@
      ]
     },
     {
+     "termino": "felipe",
+     "n": 36,
+     "n_previo": 34,
+     "momento": 2,
+     "zonas": {
+      "San Felipe": 36
+     },
+     "fuentes": {
+      "gn-13afd86dbb5f": 7,
+      "gn-507c32aa93b3": 3,
+      "imparcial": 3,
+      "afn": 2,
+      "gn-c1d6f8717505": 2,
+      "gn-da769adb9964": 2,
+      "gn-df1d301d141c": 2,
+      "bajanews": 1,
+      "gn-01e4fd06574f": 1,
+      "gn-208187d76ea7": 1,
+      "gn-53fe2da95fac": 1,
+      "gn-6327d1dd772f": 1,
+      "gn-71bdf47d1e88": 1,
+      "gn-8c7449ec9af7": 1,
+      "gn-b69697f8b5c8": 1,
+      "gn-d33696b00d82": 1,
+      "gn-dc5a4d87b215": 1,
+      "jornadabc": 1,
+      "lavoz": 1,
+      "soltij": 1,
+      "uniradio": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "03f8bb626c8a8c33",
+      "04535b7648348b14",
+      "07ac990d992653aa",
+      "0bdf8b138fe5c0b9",
+      "0d727f6354a2945c",
+      "161ebeedf68c4431",
+      "1a0d0d4da1d35b21",
+      "3170328a463c6c30",
+      "36be3096784aff16",
+      "44517767a1c9ca68",
+      "4a7efdfc65025457",
+      "59bfd029fea20b8b",
+      "65fbc71463cf7280",
+      "6e751bfd721fa40a",
+      "74d06150d3decb5d",
+      "77acdec8689c70d0",
+      "82205ab5e6bc1d1c",
+      "85af80dd429f23e7",
+      "88f2aac92e9cfcb1",
+      "8b16c506546705a0",
+      "95ef5ed4bd08ea36",
+      "9e864b2fea6b3362",
+      "adcff9aed0552763",
+      "b25d26f87428b11d",
+      "b7210ffe326cd1f6",
+      "c84dca07a38d7bba",
+      "c8f63a356f92b263",
+      "cfaf2815f9a2a6a3",
+      "d66c915eb9752ae5",
+      "dbadfee1e85fe08e",
+      "df1cd05ccee95323",
+      "e2aecad8f11a8307",
+      "e57342aaefc9d666",
+      "ec27668381f2d74e",
+      "f5d7445f1e60b1b5",
+      "fd212e359564a0df"
+     ],
+     "ejemplos": [
+      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
+      "Terremoto leve mag. 3.3 - 80 km al oeste de San Felipe, Baja California, México, Sunday 29 Nov 2026 a las 23:10 (Hora Mexico_City)",
+      "San Felipe espera lluvias y vientos de 90 km/h este martes"
+     ]
+    },
+    {
+     "termino": "colapso puente carretera",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Felipe": 3
+     },
+     "fuentes": {
+      "gn-b69697f8b5c8": 1,
+      "gn-d33696b00d82": 1,
+      "gn-df1d301d141c": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "74d06150d3decb5d",
+      "8b16c506546705a0",
+      "cfaf2815f9a2a6a3"
+     ],
+     "ejemplos": [
+      "Reportan colapso del puente en carretera San Felipe Puer...",
+      "Colapsó puente en carretera San Felipe-Puertecitos",
+      "Habilitan Ruta Alterna tras Colapso de Puente en Carretera San Felipe-Puertecitos, BC"
+     ]
+    },
+    {
+     "termino": "habilitan ruta alterna",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Felipe": 3
+     },
+     "fuentes": {
+      "gn-df1d301d141c": 1,
+      "imparcial": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0bdf8b138fe5c0b9",
+      "6e751bfd721fa40a",
+      "74d06150d3decb5d"
+     ],
+     "ejemplos": [
+      "Habilitan Ruta Alterna tras Colapso de Puente en Carretera San Felipe-Puertecitos, BC",
+      "Colapsa puente en la carretera San Felipe-Puertecitos; habilitan ruta alterna",
+      "Colapsa puente en la carretera San Felipe-Puertecitos; habilitan ruta alterna para todo tipo de vehículos"
+     ]
+    },
+    {
      "termino": "felipe city",
      "n": 5,
-     "n_previo": 3,
-     "momento": 2,
+     "n_previo": 4,
+     "momento": 1,
      "zonas": {
       "San Felipe": 5
      },
@@ -4992,38 +4524,39 @@
      "un_solo_medio": true,
      "notas": [
       "03f8bb626c8a8c33",
-      "475cc5feca792499",
+      "59bfd029fea20b8b",
       "77acdec8689c70d0",
       "c8f63a356f92b263",
       "ec27668381f2d74e"
      ],
      "ejemplos": [
+      "Terremoto leve mag. 3.3 - 80 km al oeste de San Felipe, Baja California, México, Sunday 29 Nov 2026 a las 23:10 (Hora Mexico_City)",
       "Light mag. 3.5 earthquake - Mexico: 55 km Al NOROESTE De SAN FELIPE, BC, on Sunday, Nov 29, 2026, at 12:25 pm (Mexico_City time)",
-      "Terremoto leve mag. 3.5 - 66 km al noroeste de San Felipe, Baja California, México, Friday 27 Nov 2026 a las 09:19 (Hora Mexico_City)",
-      "Terremoto leve mag. 3.3 - 63 km Al NORESTE De SAN FELIPE, BC, Tuesday 24 Nov 2026 a las 05:29 (Hora Mexico_City)"
+      "Terremoto leve mag. 3.5 - 66 km al noroeste de San Felipe, Baja California, México, Friday 27 Nov 2026 a las 09:19 (Hora Mexico_City)"
      ]
     },
     {
-     "termino": "registran sismo magnitud",
+     "termino": "noroeste felipe",
      "n": 3,
-     "n_previo": 3,
-     "momento": 0,
+     "n_previo": 2,
+     "momento": 1,
      "zonas": {
       "San Felipe": 3
      },
      "fuentes": {
-      "gn-507c32aa93b3": 3
+      "gn-13afd86dbb5f": 2,
+      "gn-507c32aa93b3": 1
      },
-     "un_solo_medio": true,
+     "un_solo_medio": false,
      "notas": [
-      "0d727f6354a2945c",
-      "2aaec10e316e149b",
-      "88f2aac92e9cfcb1"
+      "77acdec8689c70d0",
+      "88f2aac92e9cfcb1",
+      "c8f63a356f92b263"
      ],
      "ejemplos": [
       "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
-      "Registran sismo de magnitud 3.6 al sureste de San Felipe, Baja California",
-      "Registran sismo de magnitud 3.9 al noreste de San Felipe, Baja California"
+      "Light mag. 3.5 earthquake - Mexico: 55 km Al NOROESTE De SAN FELIPE, BC, on Sunday, Nov 29, 2026, at 12:25 pm (Mexico_City time)",
+      "Terremoto leve mag. 3.5 - 66 km al noroeste de San Felipe, Baja California, México, Friday 27 Nov 2026 a las 09:19 (Hora Mexico_City)"
      ]
     },
     {
@@ -5050,33 +4583,6 @@
      ]
     },
     {
-     "termino": "sismo magnitud",
-     "n": 6,
-     "n_previo": 9,
-     "momento": -3,
-     "zonas": {
-      "San Felipe": 6
-     },
-     "fuentes": {
-      "gn-507c32aa93b3": 5,
-      "gn-8c7449ec9af7": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "07ac990d992653aa",
-      "0d727f6354a2945c",
-      "2aaec10e316e149b",
-      "39c322784435b32a",
-      "44517767a1c9ca68",
-      "88f2aac92e9cfcb1"
-     ],
-     "ejemplos": [
-      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
-      "Sismo de magnitud 3.5 sacude las cercanías de San Felipe en Baja California",
-      "Sismo de magnitud 4.0 se registra al sureste de San Felipe, Baja California"
-     ]
-    },
-    {
      "termino": "sureste felipe",
      "n": 3,
      "n_previo": 6,
@@ -5100,66 +4606,83 @@
       "Registran sismo de magnitud 3.6 al sureste de San Felipe, Baja California",
       "Terremoto leve mag. 3.6 - 90 km al sureste de San Felipe, Baja California, México, Wednesday 25 Nov 2026 a las 04:19 (Hora Mexico_City)"
      ]
+    },
+    {
+     "termino": "sismo magnitud",
+     "n": 4,
+     "n_previo": 11,
+     "momento": -7,
+     "zonas": {
+      "San Felipe": 4
+     },
+     "fuentes": {
+      "gn-507c32aa93b3": 3,
+      "gn-8c7449ec9af7": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "07ac990d992653aa",
+      "0d727f6354a2945c",
+      "44517767a1c9ca68",
+      "88f2aac92e9cfcb1"
+     ],
+     "ejemplos": [
+      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California",
+      "Sismo de magnitud 3.5 sacude las cercanías de San Felipe en Baja California",
+      "Sismo de magnitud 4.0 se registra al sureste de San Felipe, Baja California"
+     ]
     }
    ]
   },
   "San Diego": {
-   "notas_ventana": 199,
+   "notas_ventana": 186,
    "minimo": 3,
    "temas": [
     {
-     "termino": "thanksgiving",
-     "n": 17,
-     "n_previo": 10,
-     "momento": 7,
+     "termino": "holiday",
+     "n": 10,
+     "n_previo": 4,
+     "momento": 6,
      "zonas": {
-      "San Diego": 17
+      "San Diego": 10
      },
      "fuentes": {
-      "kpbs": 10,
       "timessd": 5,
-      "gn-4b075bf74df6": 1,
-      "imparcial": 1
+      "kpbs": 4,
+      "gn-dc1580cd9943": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "2c5da854395626a8",
-      "380b920a743d41e4",
+      "1606f4db92c020bf",
       "39c0a01ce818faaf",
-      "3bea00946959b4fe",
-      "3cfb5415ac2ebde5",
+      "506cc2fe821543b6",
       "65a346a181eee8b0",
-      "69eaa3c03a4d608a",
-      "71e2ea2640fcc99a",
-      "8d0e241af530a478",
-      "9e7ba79a3d1006c3",
-      "ad846ec2dda6f6c1",
-      "bcb941e7aed873dc",
-      "c0a1f8464b8159d8",
-      "da70b857423d0c16",
-      "df6bb480b2a6ff54",
-      "ea99453ded77a086",
-      "f5a01a3d7fc58f17"
+      "66ded1a971bbc1c2",
+      "684ea23d2900fae5",
+      "78c177cfbde26f74",
+      "81b24bba23cbb770",
+      "8d15d29b0788eac1",
+      "8d6f071cb890b8b5"
      ],
      "ejemplos": [
-      "Storms expected to affect travel for some as millions head home after Thanksgiving",
-      "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
-      "Record number of low-income seniors enjoy Thanksgiving dinner at downtown wellness center"
+      "Holiday cybersecurity tips offered by city of San Diego",
+      "Want to avoid holiday cyberscams? This city website can help you shop safely",
+      "Grossmont Center open for holiday shoppers while owner plans new dining options"
      ]
     },
     {
      "termino": "black",
-     "n": 7,
-     "n_previo": 0,
-     "momento": 7,
+     "n": 6,
+     "n_previo": 1,
+     "momento": 5,
      "zonas": {
-      "San Diego": 7
+      "San Diego": 6
      },
      "fuentes": {
       "kpbs": 3,
-      "timessd": 2,
       "imparcial": 1,
-      "jornadabc": 1
+      "jornadabc": 1,
+      "timessd": 1
      },
      "un_solo_medio": false,
      "notas": [
@@ -5167,7 +4690,6 @@
       "65a346a181eee8b0",
       "9d353133be2158ed",
       "b58309fb3460918d",
-      "ce5448a2e28e0118",
       "f05adcab49078ead",
       "fc90bc052190d133"
      ],
@@ -5178,67 +4700,41 @@
      ]
     },
     {
-     "termino": "holiday",
-     "n": 9,
-     "n_previo": 4,
-     "momento": 5,
-     "zonas": {
-      "San Diego": 9
-     },
-     "fuentes": {
-      "timessd": 5,
-      "kpbs": 3,
-      "gn-dc1580cd9943": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "1606f4db92c020bf",
-      "39c0a01ce818faaf",
-      "65a346a181eee8b0",
-      "66ded1a971bbc1c2",
-      "684ea23d2900fae5",
-      "78c177cfbde26f74",
-      "81b24bba23cbb770",
-      "8d15d29b0788eac1",
-      "8d6f071cb890b8b5"
-     ],
-     "ejemplos": [
-      "Want to avoid holiday cyberscams? This city website can help you shop safely",
-      "Grossmont Center open for holiday shoppers while owner plans new dining options",
-      "San Diego’s Liberty Station celebrates the holidays — A list of family-friendly holiday events"
-     ]
-    },
-    {
-     "termino": "garita",
-     "n": 8,
-     "n_previo": 4,
+     "termino": "thanksgiving",
+     "n": 15,
+     "n_previo": 11,
      "momento": 4,
      "zonas": {
-      "San Diego": 8,
-      "Tijuana": 5,
-      "Mexicali": 1
+      "San Diego": 15
      },
      "fuentes": {
-      "gn-f8497491006c": 5,
-      "imparcial": 1,
-      "jornadabc": 1,
-      "zeta": 1
+      "kpbs": 9,
+      "timessd": 4,
+      "gn-4b075bf74df6": 1,
+      "imparcial": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "1bb702f48ec957f2",
-      "52dda685a969f363",
-      "6e7482e587da35ad",
-      "a57ac959b9074bba",
-      "af616dceaa96ef17",
-      "ed0ca057f17deec1",
-      "f75d770640813573",
-      "f9c2979e8f7ff19a"
+      "2c5da854395626a8",
+      "380b920a743d41e4",
+      "39c0a01ce818faaf",
+      "3cfb5415ac2ebde5",
+      "65a346a181eee8b0",
+      "69eaa3c03a4d608a",
+      "71e2ea2640fcc99a",
+      "8d0e241af530a478",
+      "9e7ba79a3d1006c3",
+      "ad846ec2dda6f6c1",
+      "c0a1f8464b8159d8",
+      "da70b857423d0c16",
+      "df6bb480b2a6ff54",
+      "ea99453ded77a086",
+      "f5a01a3d7fc58f17"
      ],
      "ejemplos": [
-      "Ciclista choca contra camioneta en carriles Sentri de la Garita de San Ysidro",
-      "🚨 San Ysidro registra filas intensas con demoras de hasta 115 minutos (Datos actualizados a las 06:00 AM PST) El reporte fronterizo de esta mañana muestra una notable saturación vehicular hacia Estados Unidos, posicionando a San Ysidro como la garita",
-      "Garitas en Tijuana alcanzan hasta 160 minutos de demora para cruzar (Datos actualizados a las 10:00 AM PST) El flujo vehicular en la frontera hacia Estados Unidos presenta una fuerte saturación esta mañana, registrando a la Garita de Otay Mesa como el"
+      "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
+      "Record number of low-income seniors enjoy Thanksgiving dinner at downtown wellness center"
      ]
     },
     {
@@ -5269,28 +4765,87 @@
      ]
     },
     {
-     "termino": "beef",
-     "n": 5,
-     "n_previo": 2,
+     "termino": "beach",
+     "n": 7,
+     "n_previo": 4,
      "momento": 3,
      "zonas": {
-      "San Diego": 5
+      "San Diego": 7
      },
      "fuentes": {
-      "voiceofsd": 5
+      "kpbs": 2,
+      "timessd": 2,
+      "gn-4b075bf74df6": 1,
+      "gn-5bad11419dae": 1,
+      "inewsource": 1
      },
-     "un_solo_medio": true,
+     "un_solo_medio": false,
      "notas": [
-      "50ace59f8bff4fb6",
-      "6bcf3ddb6c022f49",
-      "75f1c72bb7f7cf00",
-      "e19b7cba537f9316",
-      "e34de1de8caeef2d"
+      "11ca2cbf9964a0af",
+      "265c9e0c565aa439",
+      "32fe77f428d69f36",
+      "74b6de38a4d4018a",
+      "b39a4074ca1924d3",
+      "bdeca361f2ff34ed",
+      "c49866ba2d41d03a"
      ],
      "ejemplos": [
-      "It’s No Longer DeMaio vs. Republicans; DeMaio Is the SD GOP But Still They Beef",
-      "Beef Week: Republicans Are Still Fighting Carl DeMaio",
-      "Beef Week: The Blurring Line Between Local Influencers and Local News"
+      "El Niño-charged tides washed away San Diego County beach access. A massive storm is next.",
+      "City releases new Ocean Beach Library designs ahead of 2027 construction",
+      "Beach Boys co-founder Mike Love dies aged 85"
+     ]
+    },
+    {
+     "termino": "border",
+     "n": 4,
+     "n_previo": 1,
+     "momento": 3,
+     "zonas": {
+      "San Diego": 4,
+      "Tijuana": 3
+     },
+     "fuentes": {
+      "gn-24c820b4644d": 1,
+      "gn-5bad11419dae": 1,
+      "gn-6f93c73fd5b5": 1,
+      "gn-dc1580cd9943": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1652dc99bc9da82d",
+      "72c200834f28a132",
+      "ae07d7420c0da126",
+      "b2382f44b353aff0"
+     ],
+     "ejemplos": [
+      "Cartels increasingly using drones to surveil agents at San Diego-Tijuana border",
+      "How Much Can You Bring Across the San Diego–Tijuana Border Duty-Free?",
+      "Border Patrol agent in Chula Vista AOR"
+     ]
+    },
+    {
+     "termino": "season",
+     "n": 4,
+     "n_previo": 1,
+     "momento": 3,
+     "zonas": {
+      "San Diego": 4
+     },
+     "fuentes": {
+      "kpbs": 3,
+      "gn-dc1580cd9943": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "41ea75468463a0d3",
+      "78c177cfbde26f74",
+      "8d6f071cb890b8b5",
+      "af57960dec97d3b1"
+     ],
+     "ejemplos": [
+      "Masterpiece: All Creatures Great and Small: Season 7",
+      "Travelers getting ready for crowded roadways and skyways this holiday season",
+      "Starlight Parade: Chula Vista Gears Up to Welcome the Holiday Season"
      ]
     },
     {
@@ -5340,54 +4895,6 @@
       "San Diego approves $51 annual permit fee for out-of-town cannabis deliveries",
       "North County braces for king tide, including annual turkey trot",
       "Homemade goodies, cookies and crafts at annual Christmas Marketplace"
-     ]
-    },
-    {
-     "termino": "californians pull themselves",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "inewsource": 1,
-      "kpbs": 1,
-      "timessd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "211a406c8276a5eb",
-      "36eac52d1cb932bc",
-      "feaf6650ad9eb4bf"
-     ],
-     "ejemplos": [
-      "What it took for 5 Californians to pull themselves out of homelessness",
-      "What it took for 5 Californians to pull themselves out of homelessness",
-      "What it took for 5 Californians to pull themselves out of homelessness"
-     ]
-    },
-    {
-     "termino": "celebrates",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "timessd": 3
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "4d0a507231cce84e",
-      "66ded1a971bbc1c2",
-      "9d353133be2158ed"
-     ],
-     "ejemplos": [
-      "Vatrer Power celebrates Black Friday with battery giveaways to power your next adventure",
-      "San Diego’s Liberty Station celebrates the holidays — A list of family-friendly holiday events",
-      "San Diego celebrates Record Store Day and much more — This week in live music"
      ]
     },
     {
@@ -5464,52 +4971,26 @@
      ]
     },
     {
-     "termino": "fronterizo",
+     "termino": "making",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
      "zonas": {
-      "San Diego": 3,
-      "Tijuana": 2
+      "San Diego": 3
      },
      "fuentes": {
-      "gn-f8497491006c": 2,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "6e7482e587da35ad",
-      "84e2373d8741a8c3",
-      "a57ac959b9074bba"
-     ],
-     "ejemplos": [
-      "🚨 San Ysidro registra filas intensas con demoras de hasta 115 minutos (Datos actualizados a las 06:00 AM PST) El reporte fronterizo de esta mañana muestra una notable saturación vehicular hacia Estados Unidos, posicionando a San Ysidro como la garita",
-      "Ricardo Arjona canta en la garita de San Ysidro y el muro fronterizo de Tijuana",
-      "Reporte de garitas: filas de hasta 90 minutos en Otay y Calexico (Datos actualizados a las 9:00 AM PST) Esta mañana el cruce fronterizo hacia Estados Unidos presenta sus demoras más altas en el carril Ready Lane de Otay Mesa y en el carril General de C"
-     ]
-    },
-    {
-     "termino": "hacia estados unidos",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3,
-      "Tijuana": 2
-     },
-     "fuentes": {
-      "gn-f8497491006c": 3
+      "kpbs": 3
      },
      "un_solo_medio": true,
      "notas": [
-      "52dda685a969f363",
-      "6e7482e587da35ad",
-      "84e2373d8741a8c3"
+      "7e0eafcfe50de0a2",
+      "da6d56626e02be34",
+      "f2ac578f6c463673"
      ],
      "ejemplos": [
-      "🚨 San Ysidro registra filas intensas con demoras de hasta 115 minutos (Datos actualizados a las 06:00 AM PST) El reporte fronterizo de esta mañana muestra una notable saturación vehicular hacia Estados Unidos, posicionando a San Ysidro como la garita",
-      "Garitas en Tijuana alcanzan hasta 160 minutos de demora para cruzar (Datos actualizados a las 10:00 AM PST) El flujo vehicular en la frontera hacia Estados Unidos presenta una fuerte saturación esta mañana, registrando a la Garita de Otay Mesa como el",
-      "Reporte de garitas: filas de hasta 90 minutos en Otay y Calexico (Datos actualizados a las 9:00 AM PST) Esta mañana el cruce fronterizo hacia Estados Unidos presenta sus demoras más altas en el carril Ready Lane de Otay Mesa y en el carril General de C"
+      "These identical twins are making history, with one replacing the other in Congress",
+      "The jewels of Route 66: Neon signs are making a comeback",
+      "Board games are making a comeback in San Diego County"
      ]
     },
     {
@@ -5536,75 +5017,35 @@
      ]
     },
     {
-     "termino": "plans",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
+     "termino": "garita",
+     "n": 7,
+     "n_previo": 5,
+     "momento": 2,
      "zonas": {
-      "San Diego": 3
+      "San Diego": 7,
+      "Tijuana": 4,
+      "Mexicali": 1
      },
      "fuentes": {
-      "timessd": 2,
-      "kpbs": 1
+      "gn-f8497491006c": 4,
+      "imparcial": 1,
+      "jornadabc": 1,
+      "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "10b45d962405e954",
-      "81b24bba23cbb770",
-      "ad846ec2dda6f6c1"
+      "1bb702f48ec957f2",
+      "52dda685a969f363",
+      "6e7482e587da35ad",
+      "a57ac959b9074bba",
+      "ed0ca057f17deec1",
+      "f75d770640813573",
+      "f9c2979e8f7ff19a"
      ],
      "ejemplos": [
-      "Grossmont Center open for holiday shoppers while owner plans new dining options",
-      "Turkey trots, charity, basketball highlight county's Thanksgiving plans",
-      "‘We’re not done’ – Westfield UTC unveils luxury wing and hints at future investment plans"
-     ]
-    },
-    {
-     "termino": "residentes",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "uniradio": 2,
-      "timessd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "1af2e48aa19a1cff",
-      "6fc02501ff01b177",
-      "796c5bedf6cdbc81"
-     ],
-     "ejemplos": [
-      "Emiten advertencia para navegantes y residentes de San Diego ante lo más fuerte de las mareas altas",
-      "Invitan a residentes de San Diego a opinar sobre proyectos que impactan sus comunidades",
-      "Anuncian cambios en Medi-Cal para residentes del condado de San Diego"
-     ]
-    },
-    {
-     "termino": "rule",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "kpbs": 2,
-      "timessd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "af12c58359046c28",
-      "c07043ed8788c569",
-      "cf360d02fd710a8a"
-     ],
-     "ejemplos": [
-      "California sues to block Trump rule denying aid to families with mixed immigration statuses",
-      "California, San Diego, among agencies suing to block Trump administration housing rule",
-      "Thousands of mixed-status California families to lose housing under Trump HUD rule"
+      "Ciclista choca contra camioneta en carriles Sentri de la Garita de San Ysidro",
+      "🚨 San Ysidro registra filas intensas con demoras de hasta 115 minutos (Datos actualizados a las 06:00 AM PST) El reporte fronterizo de esta mañana muestra una notable saturación vehicular hacia Estados Unidos, posicionando a San Ysidro como la garita",
+      "Garitas en Tijuana alcanzan hasta 160 minutos de demora para cruzar (Datos actualizados a las 10:00 AM PST) El flujo vehicular en la frontera hacia Estados Unidos presenta una fuerte saturación esta mañana, registrando a la Garita de Otay Mesa como el"
      ]
     },
     {
@@ -5661,6 +5102,33 @@
      ]
     },
     {
+     "termino": "says",
+     "n": 5,
+     "n_previo": 3,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 5
+     },
+     "fuentes": {
+      "kpbs": 3,
+      "timessd": 1,
+      "voiceofsd": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "363cfcc62b44fc58",
+      "3faea6971a92f6b1",
+      "40270cd368185c03",
+      "6703eb66d149ce61",
+      "c7e76b64ef2b7b86"
+     ],
+     "ejemplos": [
+      "Chula Vista Mayor Says Union Leader Bragged City Officials Were ‘In His Pocket’",
+      "College Board says hackers likely used AI to access student accounts",
+      "EPA says initial tests show no toxic lead contamination in Iowa following detonation"
+     ]
+    },
+    {
      "termino": "american",
      "n": 4,
      "n_previo": 2,
@@ -5687,53 +5155,51 @@
      ]
     },
     {
-     "termino": "demoras",
-     "n": 4,
-     "n_previo": 2,
+     "termino": "christmas",
+     "n": 3,
+     "n_previo": 1,
      "momento": 2,
      "zonas": {
-      "San Diego": 4,
-      "Tijuana": 3
+      "San Diego": 3
      },
      "fuentes": {
-      "gn-f8497491006c": 4
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "6e7482e587da35ad",
-      "84e2373d8741a8c3",
-      "af616dceaa96ef17",
-      "f75d770640813573"
-     ],
-     "ejemplos": [
-      "🚨 San Ysidro registra filas intensas con demoras de hasta 115 minutos (Datos actualizados a las 06:00 AM PST) El reporte fronterizo de esta mañana muestra una notable saturación vehicular hacia Estados Unidos, posicionando a San Ysidro como la garita",
-      "🚨 San Ysidro y Otay registran filas de hasta 130 minutos (Datos actualizados a las 2:00 PM PST) La frontera registra intensa actividad vehicular esta tarde de viernes. La garita de San Ysidro reporta demoras de hasta 115 minutos en carril Normal y 100 minut",
-      "Garita de Otay Mesa registra demoras de hasta 100 minutos (Datos actualizados a las 06:00 a.m. PST) Las garitas de Baja California presentan una mañana de intensa actividad fronteriza, siendo el puerto de Otay Mesa el punto más saturado de la región al"
-     ]
-    },
-    {
-     "termino": "medi",
-     "n": 4,
-     "n_previo": 2,
-     "momento": 2,
-     "zonas": {
-      "San Diego": 4
-     },
-     "fuentes": {
-      "timessd": 3,
-      "uniradio": 1
+      "kpbs": 2,
+      "timessd": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "1af2e48aa19a1cff",
-      "7ce210e4e8ea7753",
-      "ee405064eb78ba9d",
-      "f22434f1e4132683"
+      "2c8de4b6cb949d07",
+      "5e2b5244117b7790",
+      "c64a1df4d34e0aef"
      ],
      "ejemplos": [
-      "Un auditor encuentra supervisión insuficiente de los pagos de Medi-Cal",
-      "Auditor cites insufficient oversight of Medi-Cal payments",
-      "El estado podría gastar millones en alimentos para los beneficiarios de Medi-Cal"
+      "Peace on Earth: Christmas with The Taberbnacle Choir",
+      "Fruitcake weather! Truman Capote reads 'A Christmas Memory'",
+      "Homemade goodies, cookies and crafts at annual Christmas Marketplace"
+     ]
+    },
+    {
+     "termino": "flood",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "timessd": 2,
+      "kpbs": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "40613a647126f596",
+      "c2045d2b513dddcf",
+      "e7ca7cca306935a9"
+     ],
+     "ejemplos": [
+      "Heavy rain, flood threat loom for San Diego County",
+      "San Diego County under flood watch as heavy rain, high winds hit Tuesday",
+      "Flood watch in effect for San Diego starting on Tuesday"
      ]
     },
     {
@@ -5757,6 +5223,77 @@
       "Aftershocks expected to continue following California's earthquakes, authorities say",
       "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
       "EPA says initial tests show no toxic lead contamination in Iowa following detonation"
+     ]
+    },
+    {
+     "termino": "inundaciones",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "uniradio": 2,
+      "kpbs": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "15616be53b6eae8e",
+      "66573d7f0921f0cc",
+      "7d248e9ede30aeb9"
+     ],
+     "ejemplos": [
+      "Tormenta en San Diego: fuertes lluvias, alerta de inundaciones y carreteras peligrosas",
+      "Lluvias intensas y riesgo de inundaciones amenazan al condado de San Diego",
+      "Pronostican fuertes lluvias, vientos y riesgo de inundaciones en San Diego"
+     ]
+    },
+    {
+     "termino": "leader",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "voiceofsd": 2,
+      "kpbs": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "48967dbb68a7add9",
+      "b40d1b09df4f6907",
+      "c7e76b64ef2b7b86"
+     ],
+     "ejemplos": [
+      "Chula Vista Mayor Says Union Leader Bragged City Officials Were ‘In His Pocket’",
+      "CV Mayor: Union Leader Bragged City Officials Were ‘In His Pocket’",
+      "What does a Senate majority leader actually do anyway?"
+     ]
+    },
+    {
+     "termino": "macy",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "kpbs": 3
+     },
+     "un_solo_medio": true,
+     "notas": [
+      "39c0a01ce818faaf",
+      "6814d44d565be404",
+      "9f78b3684c47a827"
+     ],
+     "ejemplos": [
+      "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "Can luxury save Macy's?",
+      "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed"
      ]
     }
    ]
