@@ -1,63 +1,53 @@
 {
  "esquema": 1,
- "generado": "2026-12-01T09:23:08+00:00",
+ "generado": "2026-12-02T02:57:40+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2736,
- "posts_vigentes": 406,
- "opinion": 2449,
- "repetidos": 177,
- "reacciones": 245,
+ "comentarios_vigentes": 2482,
+ "posts_vigentes": 371,
+ "opinion": 2214,
+ "repetidos": 166,
+ "reacciones": 234,
  "por_zona": {
-  "Ensenada": 15,
+  "Ensenada": 14,
   "Mexicali": 45,
   "Playas de Rosarito": 7,
   "San Diego": 25,
-  "Tecate": 37,
-  "Tijuana": 924,
-  "estatal": 1371,
-  "internacional": 96,
-  "nacional": 216
+  "Tecate": 32,
+  "Tijuana": 847,
+  "estatal": 1212,
+  "internacional": 94,
+  "nacional": 206
  },
  "por_cuenta": {
-  "aztecabc_fb": 129,
-  "blanconegro_fb": 1045,
-  "blancorojo_fb": 796,
-  "ndtijuana_fb": 740,
-  "psn_fb": 26
+  "aztecabc_fb": 122,
+  "blanconegro_fb": 946,
+  "blancorojo_fb": 726,
+  "ndtijuana_fb": 663,
+  "psn_fb": 25
  },
  "por_idioma": {
-  "es": 2736
+  "es": 2482
  },
  "por_tema": [
   {
-   "tema": "justicia",
-   "comentarios": 15,
-   "posts": 11
+   "tema": "deja",
+   "comentarios": 9,
+   "posts": 9
   },
   {
-   "tema": "mujeres",
-   "comentarios": 11,
-   "posts": 10
+   "tema": "diputados",
+   "comentarios": 5,
+   "posts": 3
   },
   {
-   "tema": "clases",
-   "comentarios": 8,
-   "posts": 5
-  },
-  {
-   "tema": "cuentas",
-   "comentarios": 6,
+   "tema": "fuertes",
+   "comentarios": 5,
    "posts": 4
   },
   {
-   "tema": "lluvias",
-   "comentarios": 6,
-   "posts": 5
-  },
-  {
-   "tema": "espera",
+   "tema": "oficial",
    "comentarios": 5,
    "posts": 5
   },
@@ -67,29 +57,24 @@
    "posts": 4
   },
   {
-   "tema": "choque",
+   "tema": "tormenta",
+   "comentarios": 4,
+   "posts": 3
+  },
+  {
+   "tema": "bulevar",
    "comentarios": 3,
    "posts": 3
   },
   {
-   "tema": "entrega",
+   "tema": "clases",
    "comentarios": 3,
    "posts": 3
   },
   {
-   "tema": "federal",
+   "tema": "lluvias",
    "comentarios": 3,
    "posts": 3
-  },
-  {
-   "tema": "camioneta",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
-   "tema": "carretera",
-   "comentarios": 2,
-   "posts": 2
   },
   {
    "tema": "congreso",
@@ -107,20 +92,20 @@
    "posts": 2
   },
   {
-   "tema": "mantiene",
+   "tema": "inundaciones",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "playas",
+   "tema": "luis",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 297,
-  "negativo": 1182,
-  "neutral": 970,
+  "positivo": 276,
+  "negativo": 1074,
+  "neutral": 864,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
