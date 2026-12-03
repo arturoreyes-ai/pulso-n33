@@ -1,59 +1,54 @@
 {
  "esquema": 1,
- "generado": "2026-12-02T02:57:40+00:00",
+ "generado": "2026-12-03T07:34:29+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2482,
- "posts_vigentes": 371,
- "opinion": 2214,
- "repetidos": 166,
- "reacciones": 234,
+ "comentarios_vigentes": 2293,
+ "posts_vigentes": 345,
+ "opinion": 2035,
+ "repetidos": 160,
+ "reacciones": 229,
  "por_zona": {
-  "Ensenada": 14,
-  "Mexicali": 45,
+  "Ensenada": 4,
+  "Mexicali": 35,
   "Playas de Rosarito": 7,
   "San Diego": 25,
   "Tecate": 32,
-  "Tijuana": 847,
-  "estatal": 1212,
-  "internacional": 94,
+  "Tijuana": 792,
+  "estatal": 1108,
+  "internacional": 84,
   "nacional": 206
  },
  "por_cuenta": {
-  "aztecabc_fb": 122,
-  "blanconegro_fb": 946,
-  "blancorojo_fb": 726,
-  "ndtijuana_fb": 663,
+  "aztecabc_fb": 106,
+  "blanconegro_fb": 880,
+  "blancorojo_fb": 665,
+  "ndtijuana_fb": 617,
   "psn_fb": 25
  },
  "por_idioma": {
-  "es": 2482
+  "es": 2293
  },
  "por_tema": [
   {
+   "tema": "agua",
+   "comentarios": 12,
+   "posts": 10
+  },
+  {
    "tema": "deja",
-   "comentarios": 9,
-   "posts": 9
-  },
-  {
-   "tema": "diputados",
-   "comentarios": 5,
-   "posts": 3
-  },
-  {
-   "tema": "fuertes",
-   "comentarios": 5,
-   "posts": 4
-  },
-  {
-   "tema": "oficial",
    "comentarios": 5,
    "posts": 5
   },
   {
-   "tema": "alerta",
-   "comentarios": 4,
+   "tema": "emergencia",
+   "comentarios": 5,
+   "posts": 5
+  },
+  {
+   "tema": "fuertes",
+   "comentarios": 5,
    "posts": 4
   },
   {
@@ -62,19 +57,14 @@
    "posts": 3
   },
   {
-   "tema": "bulevar",
+   "tema": "lluvias",
    "comentarios": 3,
    "posts": 3
   },
   {
    "tema": "clases",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
-   "tema": "lluvias",
-   "comentarios": 3,
-   "posts": 3
+   "comentarios": 2,
+   "posts": 2
   },
   {
    "tema": "congreso",
@@ -82,30 +72,30 @@
    "posts": 1
   },
   {
-   "tema": "evitar",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
    "tema": "pagos",
    "comentarios": 2,
    "posts": 2
   },
   {
-   "tema": "inundaciones",
+   "tema": "colegio",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "luis",
+   "tema": "evitar",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "inundaciones",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 276,
-  "negativo": 1074,
-  "neutral": 864,
+  "positivo": 258,
+  "negativo": 978,
+  "neutral": 799,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
