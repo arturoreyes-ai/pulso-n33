@@ -1,47 +1,54 @@
 {
  "origen": "prensa",
- "generado": "2026-12-02",
+ "generado": "2026-12-03",
  "ventana_dias": 7,
  "minimo": 3,
- "notas_ventana": 1979,
- "notas_previas": 2455,
+ "notas_ventana": 1876,
+ "notas_previas": 2436,
  "temas": [
   {
    "termino": "lluvias",
-   "n": 121,
-   "n_previo": 27,
-   "momento": 94,
+   "n": 156,
+   "n_previo": 16,
+   "momento": 140,
    "zonas": {
-    "Tijuana": 50,
-    "estatal": 19,
-    "Playas de Rosarito": 14,
-    "nacional": 14,
-    "Ensenada": 12,
-    "Mexicali": 10,
-    "San Diego": 5,
+    "Tijuana": 65,
+    "Playas de Rosarito": 21,
+    "estatal": 21,
+    "nacional": 19,
+    "Ensenada": 14,
+    "Mexicali": 13,
+    "San Diego": 6,
+    "San Quintín": 2,
     "San Felipe": 1,
     "Tecate": 1
    },
    "fuentes": {
-    "imparcial": 41,
-    "soltij": 15,
-    "uniradio": 10,
+    "imparcial": 44,
+    "soltij": 22,
+    "afn": 13,
+    "rosarito": 12,
+    "uniradio": 11,
+    "zeta": 10,
     "jornadabc": 9,
-    "afn": 8,
-    "rosarito": 7,
-    "zeta": 7,
-    "lavoz": 5,
+    "lavoz": 8,
     "gn-b69697f8b5c8": 3,
+    "bajanews": 2,
     "gn-36bce513f849": 2,
+    "gn-df1d301d141c": 2,
     "timessd": 2,
-    "bajanews": 1,
+    "elvigia": 1,
+    "gn-168efcf455f8": 1,
+    "gn-17ea95b57971": 1,
     "gn-18c343e23753": 1,
     "gn-208187d76ea7": 1,
     "gn-301061e140e7": 1,
     "gn-31193328f8e2": 1,
+    "gn-6b7d3783657b": 1,
     "gn-b19603df3d29": 1,
     "gn-c1d6f8717505": 1,
     "gn-cc156eadba27": 1,
+    "gn-d1c81087beeb": 1,
     "gn-d33696b00d82": 1,
     "gn-dabf30bb2bce": 1,
     "kpbs": 1,
@@ -50,36 +57,51 @@
    "un_solo_medio": false,
    "notas": [
     "00fd8be3b9bd66dc",
+    "04f47984b11ee480",
     "0525ffaff4db0d2a",
+    "058797e33a080cb8",
+    "06e907f3699ef6ee",
+    "06f67f1502da9df6",
     "079f230d84fd0208",
+    "0879647189733aae",
+    "1001f33e7b553a58",
     "107a68276d90a36f",
     "11ed73d6f44bd053",
     "144ccae802a3c8dd",
     "14f4ffe5713e0b43",
     "15616be53b6eae8e",
+    "1602f519bd68268a",
     "178c71a7174cf961",
+    "1b76e07a567bbc79",
     "1e374424153b028d",
     "1fbc3e983db0509a",
     "21d23dabf2675f29",
     "222113dfccdfcb8c",
     "24df7d7da3be74a1",
     "2573766a9e12c920",
+    "28b13ae427d101b9",
+    "28d4b087ace9a02f",
     "2d5b5ea1a54058ac",
     "2f162018629eb2d1",
     "3170328a463c6c30",
     "337f104564ade042",
     "3473c0f69927f378",
+    "361642f676578306",
+    "367d82e876c9a8b3",
     "3688e384b057a3bb",
     "372a82b0d262e941",
     "3771e2b47a39532f",
     "37fe91424e5c4e7d",
     "389314ad2a077f39",
+    "3ae5acbd0022f6c8",
     "3b3d7a6c0de96927",
     "3c836a00b7d9c714",
     "3cec308c71f8263b",
     "3e2e59ac1c4f3b65",
+    "3e88b1eb1536c5f6",
     "3ecbd8e8fbc455b8",
     "42f9b41feeb71c8b",
+    "433b18eeb17203bb",
     "438ebebab0c47ab2",
     "4599dbc9b0d2982a",
     "4775c00ccc073b5b",
@@ -88,37 +110,46 @@
     "4c232c756c37e772",
     "4c5932950aa0a7fb",
     "4c8f0987f04c94fc",
+    "4ca9f3c5f23bb779",
     "525f788c1671e37a",
+    "54e3f15ddaafd2e4",
     "5565668ee4bd623b",
     "56e41c1a4655dc97",
     "58b249ac1e4df496",
+    "59337370e879ee63",
     "5963680fd65cac45",
     "5dbca9f6d1de12d2",
     "5dd764e3dafb6441",
     "5e3a881cf0f98789",
-    "6146485342fd436b",
     "6148a546416df61a",
     "61b26fa0c6dad4da",
     "62668e21da6df2bb",
+    "647f4b3ddef7f777",
     "6549048af0b013f8",
     "66573d7f0921f0cc",
+    "6b753af67f7e1a42",
     "6c9ac8686a4b25b4",
     "6c9bb965e61d5877",
     "6d992599d25c3bfe",
+    "7372839042137304",
+    "739dc34391d030a6",
     "7433719d2dbac29c",
+    "74637c2ad04dc494",
     "7568d2b43ead7db2",
     "777659931b7ed0ba",
     "7785575428ccd772",
+    "789898f0a84b1a25",
     "797b02f444d4bcd7",
-    "79bc7fc41fe06bd5",
     "7b0971c7d7aa49f4",
     "7b80af12f05476bd",
     "7c4d10cd11be5022",
     "7d248e9ede30aeb9",
     "7e2711be028463f1",
     "7eaa606546bef625",
+    "7eeff210aa9a7b48",
     "80e0c0ddf94e162c",
     "811686c8946790ef",
+    "8153fd1946034a3f",
     "821ce162168c07d4",
     "835b8228d4914028",
     "83df36c74361704a",
@@ -126,18 +157,24 @@
     "87db60c4629d8897",
     "93e69511b59ccbb9",
     "974fa36b57bfc88d",
-    "9d0003b5011785e3",
+    "9ab04765d128aaec",
     "a234313b7e6aead0",
+    "a2e692f4c81f502e",
     "a6db0c0d9980ac2c",
+    "a6e138d541658eed",
+    "a8324e3d61313e1b",
     "aa4c1affec8c4725",
+    "aa70ad3682f890f0",
     "ab9095462c7c75b4",
     "ad21cac3908dc7b5",
+    "b02f2bfcd8341ca6",
     "b6a7a69f0c22b231",
     "b7a81b1b5922bbb2",
     "b7eb8b2e0932f994",
     "b86f8861604d09d1",
     "b947959018558d3a",
     "b99ded5e54592410",
+    "ba7e3bdc11cf8db7",
     "baf7df90dfd6b5f3",
     "bc2575de7b54bf07",
     "bc42828a3dd26cdc",
@@ -150,20 +187,25 @@
     "ca3798681b32382f",
     "cb3edd15d296f216",
     "cbbf7e0b45c342b4",
+    "cbdb60afd8946ca0",
     "ce0ecbedafc484f0",
     "d1ee12f6fbb8a658",
     "d2a1d30d7a0c15e1",
     "d3f11c965deb7902",
+    "d71afc654cf37f08",
     "d8358690d3ac8ecf",
+    "d8952c14757a0efe",
     "d8db98011029cf22",
+    "d90006cb9f36db7b",
     "da3183d464d2ae62",
     "daa130ef8f201b3d",
-    "e1c481d18df32d0e",
+    "e1992ae140559184",
     "ea076d6bdaa6c185",
     "eac6e0226587ae89",
     "ec6d4c1a337f8dac",
     "ee5bbf09f105c11e",
     "eedcb676588443a0",
+    "f08052d791f55c66",
     "f08ab7d295eb8976",
     "f355996d97adf7a1",
     "f41531c3d0c5d7b5",
@@ -172,113 +214,22 @@
     "fd92c4357a029f9f"
    ],
    "ejemplos": [
-    "Cierran cuatro vialidades en Tijuana por lluvias; recomiendan utilizar rutas alternas",
-    "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
-    "Habilitan líneas de emergencia por delegación en Tijuana para recepción de reportes de lluvias"
-   ]
-  },
-  {
-   "termino": "oleaje",
-   "n": 50,
-   "n_previo": 3,
-   "momento": 47,
-   "zonas": {
-    "Playas de Rosarito": 21,
-    "Ensenada": 15,
-    "Tijuana": 15,
-    "estatal": 4,
-    "nacional": 3
-   },
-   "fuentes": {
-    "imparcial": 9,
-    "afn": 6,
-    "uniradio": 5,
-    "jornadabc": 4,
-    "rosarito": 4,
-    "soltij": 4,
-    "zeta": 4,
-    "gn-b19603df3d29": 2,
-    "gn-da769adb9964": 2,
-    "bajanews": 1,
-    "gn-208187d76ea7": 1,
-    "gn-24bb87bf33e2": 1,
-    "gn-36bce513f849": 1,
-    "gn-3c0307ff8bbc": 1,
-    "gn-697535cb0694": 1,
-    "gn-cc156eadba27": 1,
-    "gn-cf84c1e7e819": 1,
-    "gn-df1d301d141c": 1,
-    "lavoz": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "0328d21260a5028e",
-    "047aa6e71ec87c27",
-    "062e724dc1d8f9af",
-    "077878b091ae70b0",
-    "12a66063a057f1e8",
-    "12f243b7c03361bf",
-    "14f4ffe5713e0b43",
-    "1fbc3e983db0509a",
-    "20098c102d78cb47",
-    "206eef9a1c4bf9ff",
-    "2933353ce6f48280",
-    "2d5b5ea1a54058ac",
-    "35c91e66394c5e05",
-    "3b08c365e2f7ec86",
-    "474ad4f0e5062633",
-    "4bc541393dcd69b6",
-    "4fb2c781d6bddcfd",
-    "5305f057bdcf231b",
-    "53236224e299c17a",
-    "541de92117126726",
-    "56c630d8d42468a5",
-    "5cb2caf93a1b38d3",
-    "5fa6d81573190a31",
-    "654982403f63bdb4",
-    "6888c70ec2beed73",
-    "6d992599d25c3bfe",
-    "6e5277f6daf1c4c5",
-    "7d287adf3e54b7cd",
-    "8b01b9826c29854c",
-    "9395f447c410020e",
-    "9b53108f1b1ebe8a",
-    "9dda6b2dea16e417",
-    "a597e403df570f6c",
-    "b1bd5dbdbbc2a30a",
-    "b6a7a69f0c22b231",
-    "bcf3569eb632c28c",
-    "bd33d31bda840e97",
-    "c2babf312fd8669d",
-    "c48e3acdc6d525b5",
-    "c52dd82883bf6ec2",
-    "d3a0f86722372819",
-    "d48c68b869f6072f",
-    "e1e8e3e4a099293d",
-    "e99b3aea697a69e1",
-    "ee95e07c1f4c80d2",
-    "eedcb676588443a0",
-    "f08ab7d295eb8976",
-    "f09f77edf9ac4b9a",
-    "f31d3c1056d4fe39",
-    "ffaa25039f1a0b38"
-   ],
-   "ejemplos": [
-    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
-    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
-    "Marina advierte por oleaje de hasta 5.3 metros y vientos fuertes en costas de Baja California"
+    "Evaluación de daños por lluvias en Playas de Rosarito reúne a autoridades federales y estatales",
+    "Sube a tres, la cifra de muertos por lluvias; continúan buscando a dos hombres desaparecidos",
+    "Ni las lluvias del 93 afectaron tanto a albergues de la Zona Norte"
    ]
   },
   {
    "termino": "clases",
-   "n": 23,
-   "n_previo": 4,
-   "momento": 19,
+   "n": 29,
+   "n_previo": 3,
+   "momento": 26,
    "zonas": {
-    "estatal": 7,
+    "estatal": 9,
+    "Tijuana": 6,
     "nacional": 6,
-    "Tijuana": 5,
     "Mexicali": 3,
+    "San Quintín": 3,
     "Ensenada": 2,
     "Playas de Rosarito": 1,
     "San Felipe": 1,
@@ -286,38 +237,48 @@
    },
    "fuentes": {
     "imparcial": 8,
+    "soltij": 3,
+    "afn": 2,
     "gn-36bce513f849": 2,
-    "soltij": 2,
-    "afn": 1,
+    "gn-17ea95b57971": 1,
     "gn-301061e140e7": 1,
     "gn-31193328f8e2": 1,
     "gn-31ae7e9b28e1": 1,
+    "gn-6b7d3783657b": 1,
     "gn-8c7449ec9af7": 1,
     "gn-b69697f8b5c8": 1,
     "gn-dabf30bb2bce": 1,
+    "gn-df1d301d141c": 1,
     "jornadabc": 1,
     "lavoz": 1,
     "radarbc": 1,
-    "uniradio": 1
+    "uniradio": 1,
+    "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
     "00fd8be3b9bd66dc",
+    "04f47984b11ee480",
     "079f230d84fd0208",
     "0d6590f53046231a",
     "11ed73d6f44bd053",
     "196c46b3b0366d36",
     "3360de1d7e43b63a",
     "372a82b0d262e941",
+    "37f9964a8822343a",
+    "3f03371d51b6a509",
     "46250e684d0db5e2",
     "4a0e7f4b5add89d7",
     "4c5932950aa0a7fb",
+    "54e3f15ddaafd2e4",
     "61b26fa0c6dad4da",
     "6c9bb965e61d5877",
     "6d2b38887546319a",
+    "739dc34391d030a6",
     "7e2711be028463f1",
     "8813539f612f4e8d",
     "a234313b7e6aead0",
+    "b4cde5067e511a96",
     "c664c6b11cf34fc8",
     "d8358690d3ac8ecf",
     "eac6e0226587ae89",
@@ -327,65 +288,209 @@
     "f41a574c4995ae88"
    ],
    "ejemplos": [
-    "Suspenden clases presenciales también para el miércoles, pero no en todo el Estado",
-    "Atienden 105 reportes por lluvias en Tijuana; suspenden clases este miércoles",
-    "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales"
+    "Mantienen suspensión de clases presenciales para este jueves 3 de diciembre por mal clima en Baja California",
+    "Prepa federal suspenderá clases mañana ante afectaciones por lluvias",
+    "Baja California reporta fallecidos y personas en búsqueda por lluvias; San Quintín suspende clases"
    ]
   },
   {
    "termino": "inundaciones",
-   "n": 21,
-   "n_previo": 3,
-   "momento": 18,
+   "n": 27,
+   "n_previo": 4,
+   "momento": 23,
    "zonas": {
-    "Tijuana": 9,
-    "San Diego": 6,
-    "Playas de Rosarito": 4,
-    "Ensenada": 2,
+    "Tijuana": 13,
+    "San Diego": 7,
+    "Playas de Rosarito": 5,
+    "Ensenada": 4,
     "nacional": 2,
     "estatal": 1
    },
    "fuentes": {
-    "imparcial": 4,
+    "imparcial": 5,
+    "uniradio": 4,
+    "afn": 3,
+    "gn-31193328f8e2": 3,
     "timessd": 3,
-    "uniradio": 3,
-    "afn": 2,
-    "gn-31193328f8e2": 2,
-    "rosarito": 2,
+    "gn-df1d301d141c": 2,
+    "soltij": 2,
     "gn-18c343e23753": 1,
-    "gn-df1d301d141c": 1,
+    "gn-d1c81087beeb": 1,
     "kpbs": 1,
-    "soltij": 1,
+    "rosarito": 1,
     "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
     "079f230d84fd0208",
+    "097461335106112a",
+    "1001f33e7b553a58",
     "15616be53b6eae8e",
     "28f03b372ded15fb",
     "42f9b41feeb71c8b",
     "53c3a1c60056c0a3",
+    "637228de147bb93a",
     "66573d7f0921f0cc",
     "6c48795a425d126b",
+    "789898f0a84b1a25",
     "7d248e9ede30aeb9",
     "83df36c74361704a",
     "8813539f612f4e8d",
     "94dbef409dac2e41",
     "976c0d87e448ed99",
-    "9d0003b5011785e3",
+    "9ab04765d128aaec",
     "a83793c0d344037d",
+    "b9d0234411b26764",
+    "bb5495dc38424bfb",
     "bd4f947f5f4f739a",
     "c499b84442c4a70c",
     "cbbf7e0b45c342b4",
-    "d48c68b869f6072f",
     "daa130ef8f201b3d",
     "e36d12398dbf2922",
+    "e644cc5d7f883569",
     "ee15ff6a44483c2b"
    ],
    "ejemplos": [
-    "Por inundaciones cierran vialidades en Tijuana, ¡Tome sus precauciones!",
-    "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales",
-    "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia"
+    "MILENIO. . 🚨 Las severas inundaciones causadas por el frente frío número 10 en Tijuana, Rosarito y Ensenada dejaron al menos tres fallecidos y la búsqueda de dos personas arrastradas por la corriente, en Baja California. 📺 #MILENIO22h con Alejandro Do",
+    "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito",
+    "Por inundaciones cierran vialidades en Tijuana, ¡Tome sus precauciones!"
+   ]
+  },
+  {
+   "termino": "fuertes",
+   "n": 23,
+   "n_previo": 1,
+   "momento": 22,
+   "zonas": {
+    "Tijuana": 9,
+    "San Diego": 4,
+    "estatal": 4,
+    "nacional": 3,
+    "Ensenada": 2,
+    "Mexicali": 2,
+    "Playas de Rosarito": 2
+   },
+   "fuentes": {
+    "uniradio": 5,
+    "timessd": 3,
+    "imparcial": 2,
+    "lavoz": 2,
+    "soltij": 2,
+    "zeta": 2,
+    "gn-18c343e23753": 1,
+    "gn-208187d76ea7": 1,
+    "gn-31193328f8e2": 1,
+    "gn-b69697f8b5c8": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-dabf30bb2bce": 1,
+    "jornadabc": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "079f230d84fd0208",
+    "107a68276d90a36f",
+    "12f243b7c03361bf",
+    "15616be53b6eae8e",
+    "247081646033437b",
+    "3771e2b47a39532f",
+    "37fe91424e5c4e7d",
+    "3b3d7a6c0de96927",
+    "3cec308c71f8263b",
+    "42f9b41feeb71c8b",
+    "433b18eeb17203bb",
+    "6c9ac8686a4b25b4",
+    "7d248e9ede30aeb9",
+    "821ce162168c07d4",
+    "87b3ffae7c43fb7a",
+    "a83793c0d344037d",
+    "ab9095462c7c75b4",
+    "b7a81b1b5922bbb2",
+    "c499b84442c4a70c",
+    "d71308e5580e8f27",
+    "da3183d464d2ae62",
+    "daa130ef8f201b3d",
+    "e99b3aea697a69e1"
+   ],
+   "ejemplos": [
+    "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
+    "Inundaciones y deslaves afectan a Tijuana por fuertes lluvias",
+    "Lluvias provocan fuertes corrientes de agua y cierran vialidad en Los Laureles, Tijuana"
+   ]
+  },
+  {
+   "termino": "oleaje",
+   "n": 35,
+   "n_previo": 18,
+   "momento": 17,
+   "zonas": {
+    "Playas de Rosarito": 18,
+    "Tijuana": 10,
+    "Ensenada": 9,
+    "estatal": 3,
+    "nacional": 1
+   },
+   "fuentes": {
+    "imparcial": 6,
+    "rosarito": 3,
+    "soltij": 3,
+    "zeta": 3,
+    "afn": 2,
+    "gn-208187d76ea7": 2,
+    "gn-b19603df3d29": 2,
+    "gn-da769adb9964": 2,
+    "jornadabc": 2,
+    "uniradio": 2,
+    "bajanews": 1,
+    "gn-24bb87bf33e2": 1,
+    "gn-36bce513f849": 1,
+    "gn-697535cb0694": 1,
+    "gn-cc156eadba27": 1,
+    "gn-cf84c1e7e819": 1,
+    "gn-df1d301d141c": 1,
+    "lavoz": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "0328d21260a5028e",
+    "12f243b7c03361bf",
+    "14f4ffe5713e0b43",
+    "1fbc3e983db0509a",
+    "20098c102d78cb47",
+    "2933353ce6f48280",
+    "2d5b5ea1a54058ac",
+    "39a24bb5078ae189",
+    "3b08c365e2f7ec86",
+    "474ad4f0e5062633",
+    "4bc541393dcd69b6",
+    "5305f057bdcf231b",
+    "53236224e299c17a",
+    "541de92117126726",
+    "56c630d8d42468a5",
+    "5cb2caf93a1b38d3",
+    "6888c70ec2beed73",
+    "6d992599d25c3bfe",
+    "6e5277f6daf1c4c5",
+    "9b53108f1b1ebe8a",
+    "9dda6b2dea16e417",
+    "a597e403df570f6c",
+    "b6a7a69f0c22b231",
+    "bcf3569eb632c28c",
+    "bd33d31bda840e97",
+    "c2babf312fd8669d",
+    "c48e3acdc6d525b5",
+    "d3a0f86722372819",
+    "e99b3aea697a69e1",
+    "ee95e07c1f4c80d2",
+    "eedcb676588443a0",
+    "f08ab7d295eb8976",
+    "f09f77edf9ac4b9a",
+    "f31d3c1056d4fe39",
+    "ffaa25039f1a0b38"
+   ],
+   "ejemplos": [
+    "Emergencia continúa en Playas de Rosarito: alertan por escurrimientos y alto oleaje",
+    "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
+    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje"
    ]
   },
   {
@@ -485,196 +590,76 @@
    ]
   },
   {
-   "termino": "fuertes",
-   "n": 22,
-   "n_previo": 7,
-   "momento": 15,
+   "termino": "vientos",
+   "n": 17,
+   "n_previo": 3,
+   "momento": 14,
    "zonas": {
-    "Tijuana": 9,
-    "San Diego": 4,
-    "estatal": 4,
-    "nacional": 3,
-    "Ensenada": 2,
-    "Playas de Rosarito": 2,
-    "Mexicali": 1
-   },
-   "fuentes": {
-    "uniradio": 5,
-    "timessd": 3,
-    "imparcial": 2,
-    "soltij": 2,
-    "zeta": 2,
-    "gn-18c343e23753": 1,
-    "gn-208187d76ea7": 1,
-    "gn-31193328f8e2": 1,
-    "gn-b69697f8b5c8": 1,
-    "gn-c1d6f8717505": 1,
-    "gn-dabf30bb2bce": 1,
-    "jornadabc": 1,
-    "lavoz": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "079f230d84fd0208",
-    "107a68276d90a36f",
-    "12f243b7c03361bf",
-    "15616be53b6eae8e",
-    "247081646033437b",
-    "3771e2b47a39532f",
-    "37fe91424e5c4e7d",
-    "3b3d7a6c0de96927",
-    "3cec308c71f8263b",
-    "42f9b41feeb71c8b",
-    "6c9ac8686a4b25b4",
-    "7d248e9ede30aeb9",
-    "821ce162168c07d4",
-    "87b3ffae7c43fb7a",
-    "a83793c0d344037d",
-    "ab9095462c7c75b4",
-    "b7a81b1b5922bbb2",
-    "c499b84442c4a70c",
-    "d71308e5580e8f27",
-    "da3183d464d2ae62",
-    "daa130ef8f201b3d",
-    "e99b3aea697a69e1"
-   ],
-   "ejemplos": [
-    "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
-    "Inundaciones y deslaves afectan a Tijuana por fuertes lluvias",
-    "Lluvias provocan fuertes corrientes de agua y cierran vialidad en Los Laureles, Tijuana"
-   ]
-  },
-  {
-   "termino": "alto oleaje",
-   "n": 16,
-   "n_previo": 1,
-   "momento": 15,
-   "zonas": {
-    "Playas de Rosarito": 7,
-    "Ensenada": 6,
-    "Tijuana": 6,
+    "estatal": 6,
+    "Ensenada": 3,
+    "San Diego": 3,
+    "Mexicali": 2,
+    "San Felipe": 1,
+    "Tijuana": 1,
     "nacional": 1
    },
    "fuentes": {
-    "afn": 3,
-    "imparcial": 3,
-    "uniradio": 3,
-    "gn-208187d76ea7": 1,
-    "gn-697535cb0694": 1,
-    "gn-df1d301d141c": 1,
-    "jornadabc": 1,
-    "rosarito": 1,
-    "soltij": 1,
+    "imparcial": 6,
+    "lavoz": 2,
+    "soltij": 2,
+    "timessd": 2,
+    "uniradio": 2,
+    "gn-cc156eadba27": 1,
+    "gn-da769adb9964": 1,
     "zeta": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "12a66063a057f1e8",
     "12f243b7c03361bf",
-    "206eef9a1c4bf9ff",
-    "2933353ce6f48280",
-    "35c91e66394c5e05",
-    "5305f057bdcf231b",
-    "53236224e299c17a",
-    "654982403f63bdb4",
-    "6e5277f6daf1c4c5",
-    "8b01b9826c29854c",
-    "9b53108f1b1ebe8a",
-    "9dda6b2dea16e417",
-    "e1e8e3e4a099293d",
-    "ee95e07c1f4c80d2",
-    "eedcb676588443a0",
-    "f31d3c1056d4fe39"
+    "14f4ffe5713e0b43",
+    "15616be53b6eae8e",
+    "1fbc3e983db0509a",
+    "20098c102d78cb47",
+    "3170328a463c6c30",
+    "3771e2b47a39532f",
+    "3b3d7a6c0de96927",
+    "42f9b41feeb71c8b",
+    "5e3a881cf0f98789",
+    "6148a546416df61a",
+    "62668e21da6df2bb",
+    "7568d2b43ead7db2",
+    "a83793c0d344037d",
+    "b7a81b1b5922bbb2",
+    "d71308e5580e8f27",
+    "e99b3aea697a69e1"
    ],
    "ejemplos": [
-    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
-    "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-    "Impacto de mareas altas y alto oleaje en Rosarito"
-   ]
-  },
-  {
-   "termino": "deja",
-   "n": 28,
-   "n_previo": 14,
-   "momento": 14,
-   "zonas": {
-    "Tijuana": 12,
-    "nacional": 10,
-    "Ensenada": 2,
-    "San Diego": 2,
-    "Mexicali": 1,
-    "Playas de Rosarito": 1,
-    "Tecate": 1
-   },
-   "fuentes": {
-    "imparcial": 12,
-    "zeta": 5,
-    "jornadabc": 3,
-    "soltij": 2,
-    "uniradio": 2,
-    "afn": 1,
-    "gn-208187d76ea7": 1,
-    "gn-87730ce67aff": 1,
-    "kpbs": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "02650c989f28b249",
-    "0ee0589824d32424",
-    "1bb702f48ec957f2",
-    "1e5de1a1f4f87149",
-    "28f03b372ded15fb",
-    "43c358da2e568838",
-    "48c7614b5b0951c4",
-    "4b4884b76aa194df",
-    "512ed3fb8bd74d92",
-    "55f931950177dbd5",
-    "576b547dca51bba7",
-    "69b4cb57bd3b69b1",
-    "6e32b2e71954695e",
-    "6f3bd7b47f6040cf",
-    "803273cb825686dc",
-    "8241a556127f3d42",
-    "9b53108f1b1ebe8a",
-    "ae03870df13fd59e",
-    "bdc61f68299f9d8e",
-    "c01faf50b3ebb84e",
-    "c095fb507d574aba",
-    "c13edcd17b5a6c92",
-    "c4205ea8de689aef",
-    "cb7fc2fc04373b57",
-    "d4b4e8bf4897032b",
-    "dfd75cbcf0608b1f",
-    "e5f2e5f8b5e05c86",
-    "f31d3c1056d4fe39"
-   ],
-   "ejemplos": [
-    "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
-    "Apagón deja sin luz al Hospital Fernando Ocaranza durante más de cinco horas",
-    "Inundación en bulevar Agua Caliente deja varadas a personas en Calete"
+    "Marina advierte por oleaje de hasta 5.3 metros y vientos fuertes en costas de Baja California",
+    "Por fuertes vientos, caen postes de electricidad en el Valle de Mexicali",
+    "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta"
    ]
   },
   {
    "termino": "evitar",
-   "n": 23,
+   "n": 22,
    "n_previo": 9,
-   "momento": 14,
+   "momento": 13,
    "zonas": {
-    "nacional": 11,
+    "nacional": 9,
     "Tijuana": 7,
     "estatal": 3,
+    "San Diego": 2,
     "Mexicali": 1,
-    "Playas de Rosarito": 1,
-    "San Diego": 1
+    "Playas de Rosarito": 1
    },
    "fuentes": {
-    "imparcial": 13,
+    "imparcial": 12,
     "soltij": 3,
     "jornadabc": 2,
-    "uniradio": 2,
+    "timessd": 2,
     "afn": 1,
     "gn-b19603df3d29": 1,
-    "timessd": 1
+    "uniradio": 1
    },
    "un_solo_medio": false,
    "notas": [
@@ -689,62 +674,22 @@
     "541de92117126726",
     "6c831ed8cc1b5657",
     "6e5277f6daf1c4c5",
-    "9713765d59050491",
     "a694bc7bf2dd7161",
     "ad21cac3908dc7b5",
-    "af4238b120f625d9",
     "bccec32d6b6f3582",
     "be10e2ab740dc90b",
     "c0d5525a2e4747ae",
     "c1baaa92a971a241",
     "cf2fa443851593e1",
     "fb62bee467659155",
+    "fb9e8b961bc9b165",
     "fbcb0c1ccd9715a6",
     "ffd4c5234b017da4"
    ],
    "ejemplos": [
+    "Inscripción abierta de Medicare: qué está cambiando y qué errores debes evitar",
     "Cruz Roja pide evitar traslados innecesarios ante emergencias por lluvias en Tijuana",
-    "Lluvias mantienen calles intransitables y provocan cierres viales en Tijuana; gobierno pide evitar salir de casa",
-    "Nvidia refuerza los controles para rastrear sus chips de inteligencia artificial y evitar que lleguen a China, mientras anuncia la instalación de más de 200 mil procesadores en Israel hasta 2030"
-   ]
-  },
-  {
-   "termino": "diputados",
-   "n": 16,
-   "n_previo": 3,
-   "momento": 13,
-   "zonas": {
-    "nacional": 11,
-    "Tijuana": 5
-   },
-   "fuentes": {
-    "imparcial": 9,
-    "afn": 5,
-    "uniradio": 2
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "137efc2154255ea2",
-    "1be5ceca4b51cb93",
-    "3828080c2f9e15a1",
-    "3cc0d22802b87e9c",
-    "4f99db00e3a32bd4",
-    "52f962ce76456aef",
-    "61f320f72f56cc17",
-    "64e54ed031898d67",
-    "68774fbffd63ed94",
-    "91a5acad98890a7a",
-    "92052ff82b62dc5d",
-    "95c67c32bf09260f",
-    "a6232e1c19556a15",
-    "af8bec69d4ea676a",
-    "c2f0229544bbe12b",
-    "ec82f4061abab787"
-   ],
-   "ejemplos": [
-    "Diputados aprueban reforma para regular la contratación de seguro de gastos médicos",
-    "En fast track, Diputados aprueban reforma para regular seguros médicos",
-    "Trabajadores ahora podrían pedir cambios en su horario laboral sin perder salario ni prestaciones con una nueva iniciativa en la Cámara de Diputados que obligaría a las empresas a responder por escrito en un plazo máximo de 15 días naturales"
+    "Lluvias mantienen calles intransitables y provocan cierres viales en Tijuana; gobierno pide evitar salir de casa"
    ]
   },
   {
@@ -793,61 +738,10 @@
    ]
   },
   {
-   "termino": "reforma",
-   "n": 22,
-   "n_previo": 11,
-   "momento": 11,
-   "zonas": {
-    "nacional": 14,
-    "Tijuana": 5,
-    "Mexicali": 2,
-    "Ensenada": 1
-   },
-   "fuentes": {
-    "imparcial": 10,
-    "uniradio": 4,
-    "afn": 2,
-    "lavoz": 2,
-    "soltij": 2,
-    "radarbc": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "1025a36169043f82",
-    "137efc2154255ea2",
-    "194e2e094b9199e5",
-    "2b43c810de404658",
-    "34b27858db7cb648",
-    "3828080c2f9e15a1",
-    "3bf97820f6f478c3",
-    "3cc0d22802b87e9c",
-    "40e8730c7db29169",
-    "525f788c1671e37a",
-    "64e54ed031898d67",
-    "76d45712c053fdff",
-    "900cdd26ac242682",
-    "91a5acad98890a7a",
-    "92052ff82b62dc5d",
-    "937287ce7a49c3af",
-    "93ddbf370a56b694",
-    "c2f0229544bbe12b",
-    "cb3edd15d296f216",
-    "cc6f0963d375a0bf",
-    "d4368e2984f23843",
-    "ec82f4061abab787"
-   ],
-   "ejemplos": [
-    "Ante las lluvias el refugio temporal de la Unidad Deportiva Reforma continua recibiendo personas con alimento, descanso y espacio para mascotas",
-    "Diputados aprueban reforma para regular la contratación de seguro de gastos médicos",
-    "Avala Comisión de Hacienda reforma para regular Seguros de Gastos Médicos Mayores"
-   ]
-  },
-  {
    "termino": "lluvias intensas",
    "n": 13,
-   "n_previo": 2,
-   "momento": 11,
+   "n_previo": 1,
+   "momento": 12,
    "zonas": {
     "estatal": 6,
     "Ensenada": 2,
@@ -890,127 +784,79 @@
    ]
   },
   {
-   "termino": "alerta",
+   "termino": "deja",
    "n": 26,
-   "n_previo": 16,
-   "momento": 10,
+   "n_previo": 15,
+   "momento": 11,
    "zonas": {
-    "nacional": 9,
-    "Tijuana": 5,
-    "Playas de Rosarito": 3,
-    "San Diego": 3,
-    "estatal": 3,
-    "Ensenada": 1,
+    "Tijuana": 12,
+    "nacional": 8,
+    "Ensenada": 2,
+    "San Diego": 2,
     "Mexicali": 1,
+    "Playas de Rosarito": 1,
     "Tecate": 1
    },
    "fuentes": {
-    "imparcial": 8,
-    "uniradio": 7,
+    "imparcial": 12,
+    "zeta": 4,
     "jornadabc": 2,
-    "rosarito": 2,
     "soltij": 2,
-    "timessd": 2,
     "afn": 1,
     "gn-208187d76ea7": 1,
-    "gn-b19603df3d29": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "1373fa9f048b882c",
-    "20ebabec3374627c",
-    "222113dfccdfcb8c",
-    "23c229f9ed0bcf0d",
-    "389314ad2a077f39",
-    "42f9b41feeb71c8b",
-    "4bc541393dcd69b6",
-    "6b8cb3ce9a0bbf91",
-    "7d248e9ede30aeb9",
-    "82333b88a3b66310",
-    "9e3b27ee1ffb9456",
-    "a0ab257c003647ab",
-    "a6ae704e352813ed",
-    "a83793c0d344037d",
-    "aa258cb19dedc378",
-    "aa4c1affec8c4725",
-    "b3c88304a5eb4c72",
-    "cc78bef08ea24cea",
-    "e3404f010d86b05e",
-    "e9944d128317af04",
-    "eb3850c27099d35b",
-    "eedcb676588443a0",
-    "f1a75f899226cf7e",
-    "f25df3d4f8096150",
-    "f355996d97adf7a1",
-    "f9031c2d086ef684"
-   ],
-   "ejemplos": [
-    "SDSU suspende clases presenciales ante alerta por las lluvias",
-    "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
-    "Piden no salir de casa tras cinco días de alerta por lluvias en Playas de Rosarito"
-   ]
-  },
-  {
-   "termino": "congreso",
-   "n": 18,
-   "n_previo": 8,
-   "momento": 10,
-   "zonas": {
-    "Mexicali": 7,
-    "Tijuana": 5,
-    "estatal": 5,
-    "Ensenada": 1,
-    "nacional": 1
-   },
-   "fuentes": {
-    "lavoz": 8,
-    "jornadabc": 3,
-    "afn": 2,
-    "imparcial": 2,
-    "gn-291a95aaf8ce": 1,
-    "gn-c1d6f8717505": 1,
+    "gn-87730ce67aff": 1,
+    "kpbs": 1,
+    "timessd": 1,
     "uniradio": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "0368f37dba7f9827",
-    "15823df9ec9fb4ea",
-    "2d4f9aeb6e7b9a00",
-    "2e005eda5e496023",
-    "4a715648b9664880",
-    "59b7b3ea17c7a2b2",
-    "5a65fe38c47f8b76",
-    "76ae5f6d86e5708c",
-    "7e7171a93245afc3",
-    "8e28199cd4e06c2a",
-    "a51a3661fb05eb38",
-    "afd529204d334c1c",
-    "c49a5cc419c94135",
-    "c8ed8143d39b4c8f",
-    "d4c1601ac7c4cd8c",
-    "d8bb390dd44b3dc5",
-    "ef011e0e40aa2367",
-    "f891701dafb89134"
+    "02650c989f28b249",
+    "0ee0589824d32424",
+    "1e5de1a1f4f87149",
+    "28f03b372ded15fb",
+    "3da91f023c7f00aa",
+    "43c358da2e568838",
+    "48c7614b5b0951c4",
+    "4b4884b76aa194df",
+    "55f931950177dbd5",
+    "576b547dca51bba7",
+    "69b4cb57bd3b69b1",
+    "6e259d9520761794",
+    "6e32b2e71954695e",
+    "6f3bd7b47f6040cf",
+    "803273cb825686dc",
+    "8241a556127f3d42",
+    "9b53108f1b1ebe8a",
+    "ae03870df13fd59e",
+    "bdc61f68299f9d8e",
+    "c095fb507d574aba",
+    "c13edcd17b5a6c92",
+    "c4205ea8de689aef",
+    "d4b4e8bf4897032b",
+    "dfd75cbcf0608b1f",
+    "e5f2e5f8b5e05c86",
+    "f31d3c1056d4fe39"
    ],
    "ejemplos": [
-    "Designan a Teresa Méndez como presidenta del Congreso de BC",
-    "Congreso aprueba jubilación a los 25 años de servicio y 50 de edad en policías",
-    "Revientan congreso de la Sección 2 del SNTE"
+    "Inundación deja tres vehículos varados y alcanza edificios en Zona Río",
+    "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
+    "Apagón deja sin luz al Hospital Fernando Ocaranza durante más de cinco horas"
    ]
   },
   {
    "termino": "pagos",
-   "n": 14,
+   "n": 15,
    "n_previo": 4,
-   "momento": 10,
+   "momento": 11,
    "zonas": {
+    "nacional": 7,
     "Tijuana": 6,
-    "nacional": 6,
     "San Diego": 1,
     "estatal": 1
    },
    "fuentes": {
-    "imparcial": 5,
+    "imparcial": 6,
     "soltij": 3,
     "afn": 2,
     "uniradio": 2,
@@ -1019,6 +865,7 @@
    },
    "un_solo_medio": false,
    "notas": [
+    "1a77570aa20b9041",
     "25dbb7197ba5aa90",
     "3c8030133e8183f4",
     "3d6547f5477d01cc",
@@ -1035,68 +882,28 @@
     "f22434f1e4132683"
    ],
    "ejemplos": [
+    "Tras impulso de pagos digitales, Gasolineros en México se preocupan por las fallas de cobertura bancaria y de Internet necesarias para concretar transacciones",
     "Pemex da prioridad a los pagos de empresas de refinación y producción de petróleo mientras adeuda más de 414 mil millones de pesos a sus proveedores",
-    "Sin acuerdo entre IMSS y guarderías subrogadas en BC por pagos para 2027",
-    "La lavadora semiautomática Mabe de 22 kg doble tina cuesta $6,255 MXN en Mercado Libre, con 32% de descuento sobre $9,199 MXN, envío gratis a todo el país y pagos a meses sin intereses"
-   ]
-  },
-  {
-   "termino": "serie",
-   "n": 14,
-   "n_previo": 4,
-   "momento": 10,
-   "zonas": {
-    "nacional": 7,
-    "Mexicali": 4,
-    "Tijuana": 3,
-    "San Diego": 2
-   },
-   "fuentes": {
-    "imparcial": 8,
-    "uniradio": 3,
-    "afn": 1,
-    "jornadabc": 1,
-    "lavoz": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "0d339abb40dfb7c5",
-    "16f3901715b66434",
-    "1beef9257a17db85",
-    "3fbd074e69e2489c",
-    "480094840b12fb7f",
-    "487bec13a1e66947",
-    "642e7247ba63cf8f",
-    "772af8bc03b2c905",
-    "79dbf9bf25a99b05",
-    "a146e03bce4e772e",
-    "abc17e17a1f12d95",
-    "cc03b3f320d2527a",
-    "d8e9373c63bf3daf",
-    "fb90b51866a26c5b"
-   ],
-   "ejemplos": [
-    "Lluvia modifica la serie entre Águilas de Mexicali y Jaguares de Nayarit",
-    "\"Me gustaría que nos sentáramos a hablar\": Luis de Llano pide conversar con Sasha Sokol y critica la serie de Timbiriche",
-    "Naranjeros empareja la serie vs Águilas de Mexicana con gran actuación ofensiva"
+    "Sin acuerdo entre IMSS y guarderías subrogadas en BC por pagos para 2027"
    ]
   },
   {
    "termino": "tormenta",
-   "n": 14,
+   "n": 15,
    "n_previo": 4,
-   "momento": 10,
+   "momento": 11,
    "zonas": {
-    "nacional": 7,
-    "Tijuana": 4,
+    "nacional": 6,
+    "Tijuana": 5,
     "Ensenada": 2,
-    "San Diego": 1
+    "San Diego": 2
    },
    "fuentes": {
-    "imparcial": 6,
-    "jornadabc": 3,
+    "imparcial": 5,
+    "jornadabc": 4,
     "uniradio": 3,
-    "afn": 2
+    "afn": 2,
+    "timessd": 1
    },
    "un_solo_medio": false,
    "notas": [
@@ -1106,235 +913,129 @@
     "28f03b372ded15fb",
     "2d9b3baf6091fa0d",
     "3dca26a94ab76623",
+    "48c3f31b722ef0cd",
     "56e41c1a4655dc97",
     "6b8cb3ce9a0bbf91",
+    "6e259d9520761794",
     "7d248e9ede30aeb9",
     "7fc2cb471f4682dc",
     "8813539f612f4e8d",
     "c664c6b11cf34fc8",
-    "e1c481d18df32d0e",
     "f78d864732b4fffe"
    ],
    "ejemplos": [
-    "Tormenta deja apagones, inundaciones y daños en infraestructura en Ensenada",
-    "Daños en infraestructura urbana y fallas en servicios, saldo preliminar de la tormenta en Ensenada",
-    "Tormenta extrema amenaza Los Ángeles: ordenan evacuar 215 viviendas y piden evitar traslados"
+    "Fallecidos, desaparecidos, daños y falta de servicios en BC por la tormenta",
+    "La tormenta deja a San Diego con 158 árboles caídos o dañados, 68 desagües pluviales averiados y un socavón",
+    "Tormenta deja apagones, inundaciones y daños en infraestructura en Ensenada"
    ]
   },
   {
-   "termino": "plurinominales",
-   "n": 12,
-   "n_previo": 2,
+   "termino": "congreso",
+   "n": 20,
+   "n_previo": 10,
    "momento": 10,
    "zonas": {
-    "nacional": 8,
-    "Tijuana": 4
-   },
-   "fuentes": {
-    "imparcial": 7,
-    "afn": 3,
-    "uniradio": 1,
-    "zeta": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "16c84312c3702c42",
-    "30ecd188ab97c6a9",
-    "5a1e0e5558e4db15",
-    "5e51fe643b8cbd68",
-    "60f51597c42407f5",
-    "855080d42a38f198",
-    "8adfdb46ccf35c14",
-    "af8bec69d4ea676a",
-    "b16ee65d15e6751e",
-    "c9e7cfa2d833d609",
-    "cd9b9fab158fcd00",
-    "d174a057b342400a"
-   ],
-   "ejemplos": [
-    "INE aprueba fórmula para repartir diputaciones plurinominales de 2027 en sesión virtual tras toma de panistas",
-    "Luego de que la oposición tomó sus instalaciones, INE aprobó plurinominales para 2027 y que sobrerrepresentación sea por partido y no por coalición",
-    "PAN y PRI acampan en el INE y amenazan con permanecer por tiempo indefinido en protesta por las reglas de asignación de diputaciones plurinominales en 2027"
-   ]
-  },
-  {
-   "termino": "luis",
-   "n": 23,
-   "n_previo": 14,
-   "momento": 9,
-   "zonas": {
-    "nacional": 19,
-    "Mexicali": 2,
-    "Tijuana": 2
-   },
-   "fuentes": {
-    "imparcial": 13,
-    "uniradio": 4,
-    "afn": 2,
-    "gn-291a95aaf8ce": 1,
-    "gn-906741a25e9c": 1,
-    "gn-a77e2d607939": 1,
-    "lavoz": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "059481a2bea96163",
-    "06d82c86a3de1b96",
-    "078a078dbee00f68",
-    "208184b45892d9b6",
-    "2ecc6d2a69ef48a5",
-    "42485685b8c962a0",
-    "462ccb3446b3d4bf",
-    "5e3a881cf0f98789",
-    "772af8bc03b2c905",
-    "7d6d93f60e86abef",
-    "7d8d612d2128125d",
-    "8c1f143d35eaadc3",
-    "8c97190732286617",
-    "a146e03bce4e772e",
-    "a21fe73525be4016",
-    "ae03870df13fd59e",
-    "b99f11a55e125a73",
-    "cb6ae96f1fec09f4",
-    "ce32f96736f3a615",
-    "f299e3a887499695",
-    "fd5d8cf2f664956d",
-    "ff159ea3c70ae14a",
-    "ffb8696683c82e4c"
-   ],
-   "ejemplos": [
-    "Luis Miguel Tour 2027\": el cantante vuelve a redes con un video y emociona a sus seguidores",
-    "San Luis activa Comité de Emergencias ante lluvias y vientos de hasta 78 km/h",
-    "Durazo dice que desconocía antecedentes de Guadalupe Taddei y defiende trayectoria de su hijo Luis Rogelio Piñeda"
-   ]
-  },
-  {
-   "termino": "bulevar",
-   "n": 14,
-   "n_previo": 5,
-   "momento": 9,
-   "zonas": {
-    "Tijuana": 10,
-    "Playas de Rosarito": 2,
+    "estatal": 6,
+    "Mexicali": 5,
+    "Tijuana": 5,
+    "Ensenada": 3,
     "nacional": 2
    },
    "fuentes": {
-    "afn": 3,
-    "jornadabc": 3,
-    "imparcial": 2,
-    "rosarito": 2,
-    "gn-8b479637ed46": 1,
-    "soltij": 1,
-    "uniradio": 1,
-    "zeta": 1
+    "lavoz": 7,
+    "jornadabc": 4,
+    "afn": 2,
+    "uniradio": 2,
+    "bajanews": 1,
+    "gn-291a95aaf8ce": 1,
+    "gn-c1d6f8717505": 1,
+    "imparcial": 1,
+    "radarbc": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "048f49e25cea7a22",
-    "2ac8225cf1a0cbe5",
-    "36598efcf04ec77f",
-    "3d7aca9b296e0e17",
-    "44d6a19211662b5f",
-    "4abdf7f4cb4afbc8",
-    "4fe951ee82a5599f",
-    "55f931950177dbd5",
-    "69b4cb57bd3b69b1",
-    "72aa86807667a065",
-    "803273cb825686dc",
-    "97e7596a369d846d",
-    "c4205ea8de689aef",
-    "e02d3bb562c9061d"
+    "06e907f3699ef6ee",
+    "15823df9ec9fb4ea",
+    "2d4f9aeb6e7b9a00",
+    "2e005eda5e496023",
+    "353564acfb768108",
+    "4a715648b9664880",
+    "59b7b3ea17c7a2b2",
+    "5a65fe38c47f8b76",
+    "76ae5f6d86e5708c",
+    "7e7171a93245afc3",
+    "a51a3661fb05eb38",
+    "afd529204d334c1c",
+    "c0b737cb9b7c33c0",
+    "c49a5cc419c94135",
+    "c8ed8143d39b4c8f",
+    "cc07bded1e3e32aa",
+    "d4c1601ac7c4cd8c",
+    "d8cd4e5bc4cbf750",
+    "ef011e0e40aa2367",
+    "f891701dafb89134"
    ],
    "ejemplos": [
-    "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
-    "Inundación en bulevar Agua Caliente deja varadas a personas en Calete",
-    "Inundación deja a decenas de personas varadas en el bulevar Agua Caliente"
+    "Congreso analiza Ley de Ingresos 2027 de Ensenada",
+    "Inauguran cuarta edición de Congreso Ambientalízate",
+    "Presenta Ismael Burgueño Ruiz ante el Congreso del Estado iniciativa de Ley de Ingresos para el ejercicio fiscal 2027"
    ]
   },
   {
-   "termino": "oficial",
-   "n": 13,
-   "n_previo": 4,
-   "momento": 9,
+   "termino": "exigen",
+   "n": 15,
+   "n_previo": 5,
+   "momento": 10,
    "zonas": {
-    "nacional": 11,
-    "Tecate": 1,
-    "estatal": 1
+    "nacional": 7,
+    "San Quintín": 3,
+    "Mexicali": 2,
+    "Ensenada": 1,
+    "San Felipe": 1,
+    "Tijuana": 1
    },
    "fuentes": {
-    "imparcial": 11,
-    "gn-bcb3aac555e0": 1,
-    "uniradio": 1
-   },
-   "un_solo_medio": false,
-   "notas": [
-    "04068f9d84b3c303",
-    "192833adeac3a9b4",
-    "1f57203d6320581e",
-    "515d13f37176e9af",
-    "5f93a934a7188402",
-    "86b97d7647c937c5",
-    "9e3b27ee1ffb9456",
-    "af4238b120f625d9",
-    "b13ff6c2c95b2b80",
-    "c664c6b11cf34fc8",
-    "d12b0f0b381a5260",
-    "d1feb68fe082b456",
-    "e4f15a6824ef0dc8"
-   ],
-   "ejemplos": [
-    "Claudia Sheinbaum confirmó el incremento oficial de la Pensión del Bienestar para 2027, garantizando por mandato constitucional que el apoyo económico se mantenga por arriba de la tasa de inflación anual para proteger el poder adquisitivo de más de 13 millones de adultos mayores en todo México",
-    "Ya es oficial: SAT podrá cobrar impuestos a empresas y trabajadores independientes por depósitos bancarios no aclarados tras el fallo de la Suprema Corte que eliminó la obligación de detallar movimiento por movimiento",
-    "Ya es oficial: Ley Federal del Trabajo confirmó el descanso obligatorio de 30 minutos mínimos de comida y advirtió que si el trabajador no puede salir de la oficina ese tiempo debe pagarse como jornada laboral"
-   ]
-  },
-  {
-   "termino": "invernal",
-   "n": 11,
-   "n_previo": 2,
-   "momento": 9,
-   "zonas": {
-    "nacional": 6,
-    "Tijuana": 4,
-    "Playas de Rosarito": 1
-   },
-   "fuentes": {
-    "imparcial": 5,
-    "jornadabc": 3,
+    "imparcial": 9,
+    "lavoz": 3,
     "afn": 1,
-    "rosarito": 1,
-    "uniradio": 1
+    "gn-b19603df3d29": 1,
+    "soltij": 1
    },
    "un_solo_medio": false,
    "notas": [
-    "1044f69483c9cffb",
-    "27f3ba1103fe1c83",
-    "2d9b3baf6091fa0d",
-    "56e41c1a4655dc97",
-    "6b8cb3ce9a0bbf91",
-    "796993cd2df67ab4",
-    "7fc2cb471f4682dc",
-    "c664c6b11cf34fc8",
-    "e1c481d18df32d0e",
-    "efe3ffd53b1640b3",
-    "f78d864732b4fffe"
+    "1bb033db76738a6e",
+    "528b3e81d5dda807",
+    "571112b510388786",
+    "5a1e0e5558e4db15",
+    "5dd764e3dafb6441",
+    "5df92f48d5b469ac",
+    "6baad2cf4ac34fbb",
+    "70ac1d7152af91da",
+    "757f37f717dfe357",
+    "a6e138d541658eed",
+    "b054ff31d07a4522",
+    "b7295890d7b7418f",
+    "dbadfee1e85fe08e",
+    "e4d68399886ef2fc",
+    "fbc11e9adef5ef1c"
    ],
    "ejemplos": [
-    "Rosarito alista plan invernal y rutas alternas con empresas",
-    "¿Habrá clases mañana lunes 30 de noviembre por la tormenta invernal? Esto dice el calendario oficial de la SEP y qué medidas aplican por frío",
-    "Se debilita tormenta invernal, pero llega frente frío número 9"
+    "Exigen reubicación de yonke que tapó el cauce del arroyo Agua de la Tuna con las lluvias",
+    "“Seguiré luchando por mi mamá”: exigen justicia por adulta mayor atropellada en Mexicali",
+    "Exigen justicia ejidatarios de San Quintín y que jueces no protejan a empresario"
    ]
   },
   {
    "termino": "fuertes lluvias",
-   "n": 9,
+   "n": 10,
    "n_previo": 0,
-   "momento": 9,
+   "momento": 10,
    "zonas": {
     "Tijuana": 6,
     "San Diego": 3,
     "Playas de Rosarito": 2,
-    "Ensenada": 1
+    "Ensenada": 1,
+    "Mexicali": 1
    },
    "fuentes": {
     "uniradio": 3,
@@ -1342,6 +1043,7 @@
     "gn-18c343e23753": 1,
     "gn-208187d76ea7": 1,
     "gn-31193328f8e2": 1,
+    "lavoz": 1,
     "zeta": 1
    },
    "un_solo_medio": false,
@@ -1351,6 +1053,7 @@
     "37fe91424e5c4e7d",
     "3cec308c71f8263b",
     "42f9b41feeb71c8b",
+    "433b18eeb17203bb",
     "7d248e9ede30aeb9",
     "87b3ffae7c43fb7a",
     "c499b84442c4a70c",
@@ -1359,30 +1062,360 @@
    "ejemplos": [
     "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
     "Inundaciones y deslaves afectan a Tijuana por fuertes lluvias",
-    "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales"
+    "Secretaría de Salud activa plan preventivo ante fuertes lluvias"
+   ]
+  },
+  {
+   "termino": "suspenden clases presenciales",
+   "n": 10,
+   "n_previo": 0,
+   "momento": 10,
+   "zonas": {
+    "estatal": 4,
+    "Tijuana": 2,
+    "nacional": 2,
+    "San Quintín": 1,
+    "Tecate": 1
+   },
+   "fuentes": {
+    "afn": 2,
+    "gn-36bce513f849": 2,
+    "soltij": 2,
+    "gn-31ae7e9b28e1": 1,
+    "gn-b69697f8b5c8": 1,
+    "imparcial": 1,
+    "uniradio": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "00fd8be3b9bd66dc",
+    "372a82b0d262e941",
+    "3f03371d51b6a509",
+    "4c5932950aa0a7fb",
+    "61b26fa0c6dad4da",
+    "6d2b38887546319a",
+    "8813539f612f4e8d",
+    "a234313b7e6aead0",
+    "eac6e0226587ae89",
+    "f41531c3d0c5d7b5"
+   ],
+   "ejemplos": [
+    "Suspenden clases presenciales también para el miércoles, pero no en todo el Estado",
+    "Suspenden clases presenciales en San Quintín, por pronóstico de lluvia el jueves",
+    "Suspenden clases presenciales este miércoles en Tijuana y otros 4 municipios de BC por lluvias"
+   ]
+  },
+  {
+   "termino": "colegio",
+   "n": 11,
+   "n_previo": 2,
+   "momento": 9,
+   "zonas": {
+    "nacional": 9,
+    "Tijuana": 2
+   },
+   "fuentes": {
+    "imparcial": 9,
+    "soltij": 1,
+    "zeta": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "1427fb8bd8b3b348",
+    "1a256b579cb13490",
+    "1dc2c7ea089ed82c",
+    "3b16e230c5d102e0",
+    "3b2b24f126289088",
+    "5453bc35f8582cfa",
+    "59e2aeecb6645f6d",
+    "886db7a48bb32caa",
+    "c13edcd17b5a6c92",
+    "cfb418283c8680d0",
+    "d3a0f86722372819"
+   ],
+   "ejemplos": [
+    "Colegio Gante gana el título femenil 2013-14 del Torneo Navideño de Basquetbol",
+    "Colegio Irish gana su primer título en el Torneo Navideño de Basquetbol 2026",
+    "Colegio Alerce y Campogrande ganan títulos del Torneo Navideño EL IMPARCIAL"
+   ]
+  },
+  {
+   "termino": "gasolineras casetas",
+   "n": 9,
+   "n_previo": 0,
+   "momento": 9,
+   "zonas": {
+    "nacional": 5,
+    "Tijuana": 4
+   },
+   "fuentes": {
+    "imparcial": 5,
+    "afn": 1,
+    "jornadabc": 1,
+    "soltij": 1,
+    "zeta": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "14ea7b968af2978b",
+    "25dbb7197ba5aa90",
+    "26f0e1ccf10bebd6",
+    "77ea52811ee83352",
+    "86b97d7647c937c5",
+    "910fccc12ce19f94",
+    "bfb4102a7a772087",
+    "d4b4e8bf4897032b",
+    "d7d7d87d09a52802"
+   ],
+   "ejemplos": [
+    "Tras la eliminación del efectivo en algunos servicios como gasolineras y casetas, impulsada por Claudia Sheinbaum, la transición al pago digital será gradual y podría extenderse durante todo 2027 por falta de cobertura y conectividad",
+    "Luego de que Sheinbaum confirmó que eliminará el efectivo en algunos servicios, como gasolineras y casetas, la Secretaría de Hacienda apostó por el TAG para agilizar el cruce en autopistas y respaldó la transición con CoDi, la CURP Digital y el Expediente Digital Ciudadano",
+    "Luego de que Sheinbaum hizo oficial la eliminación definitiva del efectivo en algunos servicios como gasolineras y casetas de peaje, ahora las autoridades tienen 15 días hábiles para fijar las reglas de cobro electrónico y detallar cómo operarán los pagos con tarjeta, QR, NFC y telepeaje"
+   ]
+  },
+  {
+   "termino": "refugios",
+   "n": 9,
+   "n_previo": 0,
+   "momento": 9,
+   "zonas": {
+    "Playas de Rosarito": 5,
+    "Tijuana": 4,
+    "Ensenada": 2
+   },
+   "fuentes": {
+    "rosarito": 3,
+    "imparcial": 2,
+    "soltij": 2,
+    "gn-36bce513f849": 1,
+    "uniradio": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "049bf1a6c3fe2970",
+    "178c71a7174cf961",
+    "5963680fd65cac45",
+    "80e0c0ddf94e162c",
+    "87db60c4629d8897",
+    "b947959018558d3a",
+    "cc78bef08ea24cea",
+    "d0fda0d9528b79f4",
+    "fa833dcc91930fa1"
+   ],
+   "ejemplos": [
+    "Refugios en Rosarito ofrecen médicos, vacunas y actas a damnificados",
+    "VIDEO.- Caen 2.05 pulgadas de lluvia (52 mm) en un día en Tijuana y Rosarito; hay 256 personas en refugios",
+    "Habilita Gobierno de Ensenada refugios temporales en las delegaciones San Vicente y Real del Castillo"
+   ]
+  },
+  {
+   "termino": "storm",
+   "n": 9,
+   "n_previo": 0,
+   "momento": 9,
+   "zonas": {
+    "San Diego": 4,
+    "Tijuana": 3,
+    "nacional": 3
+   },
+   "fuentes": {
+    "kpbs": 2,
+    "gn-17b5c36f6ce2": 1,
+    "gn-36ca2ec15bde": 1,
+    "gn-53857f5b3bdc": 1,
+    "gn-5bad11419dae": 1,
+    "gn-633c928dff79": 1,
+    "gn-7d06a5601de9": 1,
+    "inewsource": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "2a1fd4cfbd809f1f",
+    "32fe77f428d69f36",
+    "4ebef462faf68f8a",
+    "57edf79fd3ef25bf",
+    "6e023a6fa2224746",
+    "aabdbfc5b8d41d1d",
+    "bfb873ea0ab554b0",
+    "d94a0183b740b2d2",
+    "e51362dfade02149"
+   ],
+   "ejemplos": [
+    "Flooding in Tijuana, Mexico, after massive storm in Southern California",
+    "Steps taken to protect people experiencing homelessness in San Diego during big storm",
+    "Storm brought mud, water rescues and a closed border crossing in Southern California and Mexico"
+   ]
+  },
+  {
+   "termino": "agua",
+   "n": 23,
+   "n_previo": 15,
+   "momento": 8,
+   "zonas": {
+    "Tijuana": 7,
+    "Mexicali": 5,
+    "nacional": 5,
+    "Ensenada": 2,
+    "Playas de Rosarito": 2,
+    "San Quintín": 2
+   },
+   "fuentes": {
+    "imparcial": 9,
+    "lavoz": 5,
+    "afn": 2,
+    "elvigia": 2,
+    "jornadabc": 2,
+    "rosarito": 1,
+    "soltij": 1,
+    "zeta": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "1bbe546f3f40f07f",
+    "22a6d6a08e772509",
+    "3b1f8361b1a4f340",
+    "4b4a4ff22a846060",
+    "5cb2caf93a1b38d3",
+    "6327a40886b2fb0b",
+    "69b4cb57bd3b69b1",
+    "75d34a6417855b9c",
+    "803273cb825686dc",
+    "8a3e4caefda95b04",
+    "8ccc350d98f12015",
+    "a43a6f893ed4b348",
+    "a6e138d541658eed",
+    "ab9095462c7c75b4",
+    "b3cd3e220338ca5e",
+    "c2467f9502c7dc9c",
+    "c4205ea8de689aef",
+    "c534058143a8d03c",
+    "dccd594d31de8b3d",
+    "e02d3bb562c9061d",
+    "e31df862ed10cef2",
+    "f94d1a77e64ee960",
+    "ff23d3e166203cb0"
+   ],
+   "ejemplos": [
+    "Exigen reubicación de yonke que tapó el cauce del arroyo Agua de la Tuna con las lluvias",
+    "Agua supera el metro en Plaza Iris; comercios sufren pérdidas totales",
+    "Entre corrientes de agua, basura y alcantarillas tapadas, José María hace un trabajo que pocos ven, pero que cobra importancia cada vez que llueve en Tijuana"
+   ]
+  },
+  {
+   "termino": "proteccion civil",
+   "n": 17,
+   "n_previo": 9,
+   "momento": 8,
+   "zonas": {
+    "Tijuana": 6,
+    "Playas de Rosarito": 5,
+    "estatal": 4,
+    "nacional": 3,
+    "Ensenada": 1
+   },
+   "fuentes": {
+    "imparcial": 3,
+    "gn-36bce513f849": 2,
+    "jornadabc": 2,
+    "uniradio": 2,
+    "gn-01e4fd06574f": 1,
+    "gn-208187d76ea7": 1,
+    "gn-24bb87bf33e2": 1,
+    "gn-b19603df3d29": 1,
+    "gn-b69697f8b5c8": 1,
+    "gn-c1d6f8717505": 1,
+    "gn-dabf30bb2bce": 1,
+    "soltij": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "0525ffaff4db0d2a",
+    "107a68276d90a36f",
+    "12f243b7c03361bf",
+    "32eda460eec539c2",
+    "44a36811d75e09f0",
+    "4c232c756c37e772",
+    "541de92117126726",
+    "56c630d8d42468a5",
+    "6888c70ec2beed73",
+    "6c9ac8686a4b25b4",
+    "821ce162168c07d4",
+    "82333b88a3b66310",
+    "855b18d70b75a924",
+    "8e34f377bf32f0e2",
+    "9dda6b2dea16e417",
+    "da3183d464d2ae62",
+    "f73b64c8f81eca67"
+   ],
+   "ejemplos": [
+    "INFORMA PROTECCIÓN CIVIL SOBRE CONDICIONES METEOROLÓGICAS PARA LOS PRÓXIMOS DÍAS EN BAJA CALIFORNIA",
+    "Protección Civil intenta evacuar asentamiento en El Zorrillo; pobladores se resisten",
+    "Informa Protección Civil Estatal sobre condiciones meteorológicas para los próximos días en Baja California"
+   ]
+  },
+  {
+   "termino": "emergencia",
+   "n": 14,
+   "n_previo": 6,
+   "momento": 8,
+   "zonas": {
+    "Tijuana": 5,
+    "Ensenada": 4,
+    "Playas de Rosarito": 2,
+    "nacional": 2,
+    "estatal": 1
+   },
+   "fuentes": {
+    "uniradio": 3,
+    "afn": 2,
+    "jornadabc": 2,
+    "gn-208187d76ea7": 1,
+    "imparcial": 1,
+    "lavoz": 1,
+    "rosarito": 1,
+    "soltij": 1,
+    "timessd": 1,
+    "zeta": 1
+   },
+   "un_solo_medio": false,
+   "notas": [
+    "14f4ffe5713e0b43",
+    "216e4d8bf00e9374",
+    "28d4b087ace9a02f",
+    "39a24bb5078ae189",
+    "3ecbd8e8fbc455b8",
+    "6feef3a5c7bb9806",
+    "811686c8946790ef",
+    "873650c91dd85851",
+    "880c1087eedd23f0",
+    "890d93abd2ae20cd",
+    "b99ded5e54592410",
+    "ce0ecbedafc484f0",
+    "d1ee12f6fbb8a658",
+    "daa130ef8f201b3d"
+   ],
+   "ejemplos": [
+    "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
+    "Habilitan líneas de emergencia por delegación en Tijuana para recepción de reportes de lluvias",
+    "Newsom declara estado de emergencia en Los Ángeles y Ventura por daños de tormentas"
    ]
   }
  ],
  "descartados": [
   {
    "termino": "estados",
-   "n": 37,
+   "n": 33,
    "porque": "duplica «estados unidos»"
   },
   {
    "termino": "unidos",
-   "n": 31,
+   "n": 27,
    "porque": "duplica «estados unidos»"
   },
   {
-   "termino": "alto",
-   "n": 22,
-   "porque": "duplica «alto oleaje»"
-  },
-  {
-   "termino": "proceso",
-   "n": 22,
-   "porque": "duplica «vinculan proceso»"
+   "termino": "navideno",
+   "n": 21,
+   "porque": "duplica «torneo navideno basquetbol»"
   },
   {
    "termino": "pronostico",
@@ -1395,9 +1428,14 @@
    "porque": "duplica «proteccion civil»"
   },
   {
-   "termino": "chapo",
-   "n": 19,
-   "porque": "duplica «chapo isidro»"
+   "termino": "proceso",
+   "n": 20,
+   "porque": "duplica «vinculan proceso»"
+  },
+  {
+   "termino": "proteccion",
+   "n": 20,
+   "porque": "duplica «proteccion civil»"
   },
   {
    "termino": "intensas",
@@ -1405,29 +1443,34 @@
    "porque": "duplica «lluvias intensas»"
   },
   {
-   "termino": "proteccion",
+   "termino": "torneo",
    "n": 19,
-   "porque": "duplica «proteccion civil»"
+   "porque": "duplica «torneo navideno basquetbol»"
   },
   {
-   "termino": "torneo",
-   "n": 18,
+   "termino": "clases presenciales",
+   "n": 16,
+   "porque": "duplica «suspenden clases presenciales»"
+  },
+  {
+   "termino": "presenciales",
+   "n": 16,
+   "porque": "duplica «suspenden clases presenciales»"
+  },
+  {
+   "termino": "torneo navideno",
+   "n": 16,
    "porque": "duplica «torneo navideno basquetbol»"
   },
   {
    "termino": "vinculan",
-   "n": 17,
+   "n": 16,
    "porque": "duplica «vinculan proceso»"
   },
   {
-   "termino": "isidro",
-   "n": 16,
-   "porque": "duplica «chapo isidro»"
-  },
-  {
-   "termino": "torneo navideno",
+   "termino": "suspenden",
    "n": 15,
-   "porque": "duplica «torneo navideno basquetbol»"
+   "porque": "duplica «suspenden clases presenciales»"
   },
   {
    "termino": "basquetbol",
@@ -1435,69 +1478,71 @@
    "porque": "duplica «torneo navideno basquetbol»"
   },
   {
-   "termino": "clases presenciales",
-   "n": 13,
+   "termino": "navideno basquetbol",
+   "n": 14,
+   "porque": "duplica «torneo navideno basquetbol»"
+  },
+  {
+   "termino": "salario",
+   "n": 14,
+   "porque": "duplica «salario minimo»"
+  },
+  {
+   "termino": "suspenden clases",
+   "n": 14,
    "porque": "duplica «suspenden clases presenciales»"
   },
   {
-   "termino": "claudia",
+   "termino": "chapo",
    "n": 13,
-   "porque": "duplica «claudia sheinbaum»"
+   "porque": "duplica «chapo isidro»"
   },
   {
    "termino": "efectivo",
    "n": 13,
    "porque": "duplica «gasolineras»"
-  },
-  {
-   "termino": "malecon",
-   "n": 13,
-   "porque": "duplica «malecon felipe»"
-  },
-  {
-   "termino": "navideno basquetbol",
-   "n": 13,
-   "porque": "duplica «torneo navideno basquetbol»"
-  },
-  {
-   "termino": "presenciales",
-   "n": 13,
-   "porque": "duplica «suspenden clases presenciales»"
   }
  ],
  "por_zona": {
   "Tijuana": {
-   "notas_ventana": 555,
+   "notas_ventana": 532,
    "minimo": 3,
    "temas": [
     {
      "termino": "lluvias",
-     "n": 50,
-     "n_previo": 10,
-     "momento": 40,
+     "n": 65,
+     "n_previo": 5,
+     "momento": 60,
      "zonas": {
-      "Tijuana": 50,
-      "Playas de Rosarito": 4,
-      "Ensenada": 1
+      "Tijuana": 65,
+      "Playas de Rosarito": 5,
+      "Ensenada": 1,
+      "San Diego": 1
      },
      "fuentes": {
+      "soltij": 18,
       "imparcial": 14,
-      "soltij": 12,
-      "afn": 8,
+      "afn": 13,
+      "zeta": 7,
       "jornadabc": 6,
-      "zeta": 4,
       "uniradio": 2,
       "gn-18c343e23753": 1,
       "gn-208187d76ea7": 1,
       "gn-31193328f8e2": 1,
+      "gn-d1c81087beeb": 1,
       "timessd": 1
      },
      "un_solo_medio": false,
      "notas": [
       "0525ffaff4db0d2a",
       "079f230d84fd0208",
+      "0879647189733aae",
+      "1001f33e7b553a58",
+      "1602f519bd68268a",
       "178c71a7174cf961",
       "1e374424153b028d",
+      "28b13ae427d101b9",
+      "28d4b087ace9a02f",
       "2f162018629eb2d1",
       "37fe91424e5c4e7d",
       "3b3d7a6c0de96927",
@@ -1510,19 +1555,26 @@
       "4c232c756c37e772",
       "4c5932950aa0a7fb",
       "4c8f0987f04c94fc",
+      "4ca9f3c5f23bb779",
       "5dbca9f6d1de12d2",
+      "647f4b3ddef7f777",
+      "6b753af67f7e1a42",
+      "739dc34391d030a6",
+      "74637c2ad04dc494",
       "777659931b7ed0ba",
       "7785575428ccd772",
       "797b02f444d4bcd7",
-      "79bc7fc41fe06bd5",
       "7b80af12f05476bd",
       "7eaa606546bef625",
+      "7eeff210aa9a7b48",
       "811686c8946790ef",
+      "8153fd1946034a3f",
       "835b8228d4914028",
       "83df36c74361704a",
       "87b3ffae7c43fb7a",
       "93e69511b59ccbb9",
-      "9d0003b5011785e3",
+      "9ab04765d128aaec",
+      "a8324e3d61313e1b",
       "ab9095462c7c75b4",
       "b6a7a69f0c22b231",
       "b7eb8b2e0932f994",
@@ -1536,8 +1588,11 @@
       "cb3edd15d296f216",
       "ce0ecbedafc484f0",
       "d3f11c965deb7902",
+      "d71afc654cf37f08",
+      "d90006cb9f36db7b",
       "da3183d464d2ae62",
       "daa130ef8f201b3d",
+      "e1992ae140559184",
       "ea076d6bdaa6c185",
       "ee5bbf09f105c11e",
       "f355996d97adf7a1",
@@ -1546,52 +1601,51 @@
       "fbcb0c1ccd9715a6"
      ],
      "ejemplos": [
-      "Cierran cuatro vialidades en Tijuana por lluvias; recomiendan utilizar rutas alternas",
-      "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
-      "Habilitan líneas de emergencia por delegación en Tijuana para recepción de reportes de lluvias"
+      "Sube a tres, la cifra de muertos por lluvias; continúan buscando a dos hombres desaparecidos",
+      "Prepa federal suspenderá clases mañana ante afectaciones por lluvias",
+      "Localizan cadáver de Adrián Irazoqui en San Diego; víctima de las lluvias en Tijuana"
      ]
     },
     {
-     "termino": "oleaje",
-     "n": 15,
-     "n_previo": 1,
-     "momento": 14,
+     "termino": "inundaciones",
+     "n": 13,
+     "n_previo": 2,
+     "momento": 11,
      "zonas": {
-      "Tijuana": 15,
-      "Playas de Rosarito": 5,
+      "Tijuana": 13,
+      "Playas de Rosarito": 3,
       "Ensenada": 2
      },
      "fuentes": {
       "afn": 3,
-      "imparcial": 3,
-      "soltij": 3,
-      "jornadabc": 2,
-      "zeta": 2,
-      "gn-24bb87bf33e2": 1,
-      "gn-cf84c1e7e819": 1
+      "gn-31193328f8e2": 3,
+      "soltij": 2,
+      "gn-18c343e23753": 1,
+      "gn-d1c81087beeb": 1,
+      "imparcial": 1,
+      "timessd": 1,
+      "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "35c91e66394c5e05",
-      "3b08c365e2f7ec86",
-      "4fb2c781d6bddcfd",
-      "56c630d8d42468a5",
-      "654982403f63bdb4",
-      "6e5277f6daf1c4c5",
-      "7d287adf3e54b7cd",
-      "8b01b9826c29854c",
-      "9dda6b2dea16e417",
-      "a597e403df570f6c",
-      "b6a7a69f0c22b231",
-      "bcf3569eb632c28c",
-      "d3a0f86722372819",
-      "f31d3c1056d4fe39",
-      "ffaa25039f1a0b38"
+      "079f230d84fd0208",
+      "1001f33e7b553a58",
+      "637228de147bb93a",
+      "83df36c74361704a",
+      "976c0d87e448ed99",
+      "9ab04765d128aaec",
+      "b9d0234411b26764",
+      "bd4f947f5f4f739a",
+      "c499b84442c4a70c",
+      "daa130ef8f201b3d",
+      "e36d12398dbf2922",
+      "e644cc5d7f883569",
+      "ee15ff6a44483c2b"
      ],
      "ejemplos": [
-      "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-      "Fuerte oleaje podría erosionar la costa de Playas esta semana: Colegio de Ingenieros Civiles de Tijuana",
-      "Advierten riesgo de deslaves y erosión costera por lluvias y oleaje en Tijuana"
+      "MILENIO. . 🚨 Las severas inundaciones causadas por el frente frío número 10 en Tijuana, Rosarito y Ensenada dejaron al menos tres fallecidos y la búsqueda de dos personas arrastradas por la corriente, en Baja California. 📺 #MILENIO22h con Alejandro Do",
+      "Por inundaciones cierran vialidades en Tijuana, ¡Tome sus precauciones!",
+      "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales"
      ]
     },
     {
@@ -1603,8 +1657,8 @@
       "Tijuana": 12
      },
      "fuentes": {
-      "zeta": 5,
-      "imparcial": 2,
+      "zeta": 4,
+      "imparcial": 3,
       "jornadabc": 2,
       "soltij": 2,
       "afn": 1
@@ -1613,93 +1667,21 @@
      "notas": [
       "02650c989f28b249",
       "0ee0589824d32424",
+      "3da91f023c7f00aa",
       "48c7614b5b0951c4",
       "576b547dca51bba7",
       "69b4cb57bd3b69b1",
       "6f3bd7b47f6040cf",
       "803273cb825686dc",
-      "c01faf50b3ebb84e",
       "c13edcd17b5a6c92",
       "c4205ea8de689aef",
       "e5f2e5f8b5e05c86",
       "f31d3c1056d4fe39"
      ],
      "ejemplos": [
+      "Inundación deja tres vehículos varados y alcanza edificios en Zona Río",
       "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
-      "Inundación en bulevar Agua Caliente deja varadas a personas en Calete",
-      "Desplome de palmeras deja sin luz a viviendas en Playas de Tijuana"
-     ]
-    },
-    {
-     "termino": "bulevar",
-     "n": 10,
-     "n_previo": 2,
-     "momento": 8,
-     "zonas": {
-      "Tijuana": 10
-     },
-     "fuentes": {
-      "afn": 3,
-      "jornadabc": 3,
-      "gn-8b479637ed46": 1,
-      "imparcial": 1,
-      "soltij": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "048f49e25cea7a22",
-      "2ac8225cf1a0cbe5",
-      "3d7aca9b296e0e17",
-      "44d6a19211662b5f",
-      "4abdf7f4cb4afbc8",
-      "69b4cb57bd3b69b1",
-      "72aa86807667a065",
-      "803273cb825686dc",
-      "c4205ea8de689aef",
-      "e02d3bb562c9061d"
-     ],
-     "ejemplos": [
-      "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
-      "Inundación en bulevar Agua Caliente deja varadas a personas en Calete",
-      "Inundación deja a decenas de personas varadas en el bulevar Agua Caliente"
-     ]
-    },
-    {
-     "termino": "inundaciones",
-     "n": 9,
-     "n_previo": 1,
-     "momento": 8,
-     "zonas": {
-      "Tijuana": 9,
-      "Playas de Rosarito": 2,
-      "Ensenada": 1
-     },
-     "fuentes": {
-      "afn": 2,
-      "gn-31193328f8e2": 2,
-      "gn-18c343e23753": 1,
-      "imparcial": 1,
-      "soltij": 1,
-      "timessd": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "079f230d84fd0208",
-      "83df36c74361704a",
-      "976c0d87e448ed99",
-      "9d0003b5011785e3",
-      "bd4f947f5f4f739a",
-      "c499b84442c4a70c",
-      "daa130ef8f201b3d",
-      "e36d12398dbf2922",
-      "ee15ff6a44483c2b"
-     ],
-     "ejemplos": [
-      "Por inundaciones cierran vialidades en Tijuana, ¡Tome sus precauciones!",
-      "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales",
-      "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia"
+      "Inundación en bulevar Agua Caliente deja varadas a personas en Calete"
      ]
     },
     {
@@ -1735,76 +1717,33 @@
      ]
     },
     {
-     "termino": "colonia",
-     "n": 17,
-     "n_previo": 10,
+     "termino": "inundacion",
+     "n": 7,
+     "n_previo": 0,
      "momento": 7,
      "zonas": {
-      "Tijuana": 17
+      "Tijuana": 7
      },
      "fuentes": {
-      "imparcial": 6,
-      "zeta": 4,
-      "afn": 2,
-      "soltij": 2,
-      "uniradio": 2,
-      "jornadabc": 1
+      "imparcial": 4,
+      "afn": 1,
+      "jornadabc": 1,
+      "soltij": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "00d12769d5f7ea2f",
-      "0a2380f2363963f0",
-      "1025a36169043f82",
-      "2b5b24fbb807b7a8",
-      "5537b98632bba862",
-      "580e5f244c600ecc",
-      "5f59dc0d8fbab091",
-      "61af98d80c0c8f90",
-      "8829c195a59b4354",
-      "8b8f5cf746196ac7",
-      "915dec4f451a88ad",
-      "ca6c9bab297b6039",
-      "d4368e2984f23843",
-      "d621e011a4f71deb",
-      "e80eaf9eff6722a1",
-      "ef1898649a75d62f",
-      "f86a81c51728e178"
+      "3da91f023c7f00aa",
+      "69b4cb57bd3b69b1",
+      "803273cb825686dc",
+      "c4205ea8de689aef",
+      "cc78bef08ea24cea",
+      "e4c268d02d30b9e5",
+      "ef88239202efef6f"
      ],
      "ejemplos": [
-      "CFE restablece servicio eléctrico en colonia La Gloria tras choque contra poste en Tijuana",
-      "Rescatista pide reubicación urgente para 84 perros por deslaves en la colonia Divina Providencia",
-      "Asesinan a un hombre en la colonia Sánchez Taboada de Tijuana"
-     ]
-    },
-    {
-     "termino": "sera",
-     "n": 8,
-     "n_previo": 1,
-     "momento": 7,
-     "zonas": {
-      "Tijuana": 8
-     },
-     "fuentes": {
-      "afn": 3,
-      "jornadabc": 2,
-      "soltij": 2,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "0c140d66ca59e3f0",
-      "256f13a2bda506a2",
-      "3d6547f5477d01cc",
-      "79bc7fc41fe06bd5",
-      "8ac3b419c1e15557",
-      "b45a18f6a96c90d0",
-      "d597c32432a3ea94",
-      "d7d7d87d09a52802"
-     ],
-     "ejemplos": [
-      "Sheinbaum pacta renovación de Pacic con 43 empresas: canasta básica será de 910 pesos",
-      "Adrián Morejón no regresará con Padres y será compañero de Alejandro Kirk en Toronto",
-      "Tijuana será sede de la Asamblea Nacional de Arquitectos en 2027"
+      "Inundación deja tres vehículos varados y alcanza edificios en Zona Río",
+      "Adulto mayor muere atrapado por inundación en su vivienda de La Gloria, Tijuana",
+      "Entre pérdidas materiales e incertidumbre, ocho familias sufren inundación en Tijuana"
      ]
     },
     {
@@ -1840,7 +1779,7 @@
      ]
     },
     {
-     "termino": "entrega",
+     "termino": "camioneta",
      "n": 7,
      "n_previo": 1,
      "momento": 6,
@@ -1848,25 +1787,23 @@
       "Tijuana": 7
      },
      "fuentes": {
-      "jornadabc": 3,
-      "afn": 2,
-      "imparcial": 1,
-      "uniradio": 1
+      "imparcial": 4,
+      "soltij": 3
      },
      "un_solo_medio": false,
      "notas": [
-      "08ec21739bf8947d",
-      "5d3ee1d3c99edcec",
-      "8528568fe8fb39a4",
-      "95812a506e0e1772",
-      "95c67c32bf09260f",
-      "97ad61d80db66ede",
-      "bd3b695c6f070a80"
+      "02650c989f28b249",
+      "2d34c7a2c2031b58",
+      "48c7614b5b0951c4",
+      "5463bc86b583e0e3",
+      "7b0dfc0367d91202",
+      "d6ffe1a3d2e29361",
+      "e4642df9271d6000"
      ],
      "ejemplos": [
-      "Entrega UABC certificados de competencias laborales a 133 estudiantes",
-      "Caliente entrega obras a Escuela Rancho Tres Piedras con 200 mil pesos recaudados",
-      "Sánchez entrega apoyos a más de mil familias en Unidad Deportiva Salvatierra"
+      "Tras 17 horas y media, Gorgonio logra retirar su camioneta sin saber si podrá recuperarla",
+      "Vuelca camioneta en Natura y se registra choque entre taxi y auto particular en Tijuana",
+      "Choque entre motocicleta y camioneta deja dos muertos - El Sol de la Laguna"
      ]
     },
     {
@@ -1962,38 +1899,6 @@
      ]
     },
     {
-     "termino": "precauciones",
-     "n": 6,
-     "n_previo": 0,
-     "momento": 6,
-     "zonas": {
-      "Tijuana": 6,
-      "Ensenada": 1,
-      "Playas de Rosarito": 1
-     },
-     "fuentes": {
-      "zeta": 2,
-      "afn": 1,
-      "imparcial": 1,
-      "jornadabc": 1,
-      "soltij": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "2d9b3baf6091fa0d",
-      "4fb2c781d6bddcfd",
-      "797b02f444d4bcd7",
-      "8b01b9826c29854c",
-      "baf7df90dfd6b5f3",
-      "ee15ff6a44483c2b"
-     ],
-     "ejemplos": [
-      "Por inundaciones cierran vialidades en Tijuana, ¡Tome sus precauciones!",
-      "Pide alcalde de Tijuana tomar precauciones ante lluvias intensas",
-      "Reiteran llamado a extremar precauciones ante pronóstico de más lluvias"
-     ]
-    },
-    {
      "termino": "sspcm",
      "n": 6,
      "n_previo": 0,
@@ -2022,7 +1927,43 @@
      ]
     },
     {
-     "termino": "casa",
+     "termino": "muere",
+     "n": 10,
+     "n_previo": 5,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 10,
+      "Mexicali": 2
+     },
+     "fuentes": {
+      "imparcial": 4,
+      "afn": 2,
+      "gn-8b479637ed46": 1,
+      "lavoz": 1,
+      "timessd": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "44d6a19211662b5f",
+      "4abdf7f4cb4afbc8",
+      "6c27664de3b30e58",
+      "92b0a41b80148940",
+      "ada19a7f65456605",
+      "d0cf3719b130de19",
+      "daa130ef8f201b3d",
+      "e7843e7ad09ead57",
+      "ec9d8a87048bf2a3",
+      "ef88239202efef6f"
+     ],
+     "ejemplos": [
+      "Adulto mayor muere atrapado por inundación en su vivienda de La Gloria, Tijuana",
+      "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
+      "Muere mamá de niña fallecida en volcadura de carretera Mexicali-Tijuana"
+     ]
+    },
+    {
+     "termino": "bulevar",
      "n": 9,
      "n_previo": 4,
      "momento": 5,
@@ -2030,27 +1971,90 @@
       "Tijuana": 9
      },
      "fuentes": {
-      "afn": 5,
+      "afn": 3,
+      "imparcial": 2,
       "jornadabc": 2,
-      "imparcial": 1,
+      "gn-8b479637ed46": 1,
       "soltij": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "2d560a49ddd2ed3a",
-      "36845cb33f696f0a",
-      "440d1889a0837300",
-      "783dad2f7740b24a",
-      "7afacc5fd4c35965",
-      "83d96db70682c1ab",
-      "98b378fbfa36907a",
-      "e1662ca011aab1b1",
-      "fbcb0c1ccd9715a6"
+      "048f49e25cea7a22",
+      "306661b82872cfac",
+      "44d6a19211662b5f",
+      "4abdf7f4cb4afbc8",
+      "69b4cb57bd3b69b1",
+      "72aa86807667a065",
+      "803273cb825686dc",
+      "c4205ea8de689aef",
+      "e02d3bb562c9061d"
      ],
      "ejemplos": [
-      "Lluvias mantienen calles intransitables y provocan cierres viales en Tijuana; gobierno pide evitar salir de casa",
-      "Emiten recomendaciones por uso de calentadores en casa",
-      "Casa de los Pobres comparte comida de Acción de Gracias con mil personas"
+      "Inundación deja personas atrapadas en el bulevar Agua Caliente de Tijuana",
+      "Inundación en bulevar Agua Caliente deja varadas a personas en Calete",
+      "Socavones y deslaves dañan el bulevar Salvatierra rumbo a Playas de Tijuana"
+     ]
+    },
+    {
+     "termino": "cuatro",
+     "n": 9,
+     "n_previo": 4,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 9
+     },
+     "fuentes": {
+      "imparcial": 3,
+      "afn": 2,
+      "soltij": 2,
+      "zeta": 2
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "368d3d2180e6179f",
+      "7eeff210aa9a7b48",
+      "8007c6f6567305d6",
+      "9d5d69d8e132d10d",
+      "a31c7fc3b2a6beda",
+      "a3995331acc57135",
+      "e45d6ac093f27ebc",
+      "ea076d6bdaa6c185",
+      "f9d6ed08e4e18d0c"
+     ],
+     "ejemplos": [
+      "Cierran cuatro vialidades en Tijuana por lluvias; recomiendan utilizar rutas alternas",
+      "Confirman al menos un deceso por lluvias en Tijuana y sigue la búsqueda de cuatro hombres",
+      "Rescatan a cuatro personas en desnivel de la 20 de Noviembre"
+     ]
+    },
+    {
+     "termino": "deslaves",
+     "n": 7,
+     "n_previo": 2,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 7
+     },
+     "fuentes": {
+      "imparcial": 4,
+      "afn": 1,
+      "gn-18c343e23753": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "23118a9f7b142bfe",
+      "306661b82872cfac",
+      "b6a7a69f0c22b231",
+      "b717cfcaf93ac409",
+      "bd4f947f5f4f739a",
+      "c499b84442c4a70c",
+      "ef1898649a75d62f"
+     ],
+     "ejemplos": [
+      "Inundaciones y deslaves afectan a Tijuana por fuertes lluvias",
+      "Socavones y deslaves dañan el bulevar Salvatierra rumbo a Playas de Tijuana",
+      "Lluvias en Tijuana dejan inundaciones, deslaves y vehículos varados"
      ]
     },
     {
@@ -2084,61 +2088,34 @@
      ]
     },
     {
-     "termino": "alto oleaje",
+     "termino": "border",
      "n": 6,
      "n_previo": 1,
      "momento": 5,
      "zonas": {
       "Tijuana": 6,
-      "Playas de Rosarito": 2,
-      "Ensenada": 1
+      "San Diego": 3
      },
      "fuentes": {
-      "imparcial": 3,
-      "afn": 1,
-      "jornadabc": 1,
-      "zeta": 1
+      "gn-5bad11419dae": 2,
+      "gn-4b075bf74df6": 1,
+      "gn-a956e11d03ed": 1,
+      "gn-dc1580cd9943": 1,
+      "soltij": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "35c91e66394c5e05",
-      "654982403f63bdb4",
-      "6e5277f6daf1c4c5",
-      "8b01b9826c29854c",
-      "9dda6b2dea16e417",
-      "f31d3c1056d4fe39"
+      "31e5ba6694a35eeb",
+      "57edf79fd3ef25bf",
+      "5f4b615854430513",
+      "72c200834f28a132",
+      "ae07d7420c0da126",
+      "f14edcd290ceb1bb"
      ],
      "ejemplos": [
-      "Alto oleaje deja sin arena a playas de Tijuana y pone en riesgo a vendedores del malecón",
-      "Protección Civil BC mantiene vigilancia en playas de Tijuana y Rosarito por alto oleaje",
-      "Piden evitar ingresar al mar por alto oleaje en costa de Tijuana"
-     ]
-    },
-    {
-     "termino": "camioneta",
-     "n": 6,
-     "n_previo": 1,
-     "momento": 5,
-     "zonas": {
-      "Tijuana": 6
-     },
-     "fuentes": {
-      "imparcial": 4,
-      "soltij": 2
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "02650c989f28b249",
-      "2d34c7a2c2031b58",
-      "48c7614b5b0951c4",
-      "5463bc86b583e0e3",
-      "d6ffe1a3d2e29361",
-      "e4642df9271d6000"
-     ],
-     "ejemplos": [
-      "Vuelca camioneta en Natura y se registra choque entre taxi y auto particular en Tijuana",
-      "Choque entre motocicleta y camioneta deja dos muertos - El Sol de la Laguna",
-      "Choque entre motocicleta y camioneta deja dos muertos"
+      "Two bodies recovered from Tijuana River near border",
+      "Body found in Tijuana River Valley near U.S.-Mexico border",
+      "Record-breaking storm turns deadly in San Diego-Tijuana border region"
      ]
     },
     {
@@ -2171,35 +2148,98 @@
      ]
     },
     {
-     "termino": "brasil",
-     "n": 5,
-     "n_previo": 0,
+     "termino": "lluvia",
+     "n": 6,
+     "n_previo": 1,
      "momento": 5,
      "zonas": {
-      "Tijuana": 5
+      "Tijuana": 6,
+      "Playas de Rosarito": 1
      },
      "fuentes": {
-      "jornadabc": 2,
-      "gn-250e3d3bf1ff": 1,
+      "soltij": 2,
+      "afn": 1,
+      "gn-36bce513f849": 1,
       "imparcial": 1,
-      "zeta": 1
+      "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "02968b33f930d692",
-      "06e8daf3cdd67922",
-      "a31c7fc3b2a6beda",
-      "a8fc3a09f6a938d8",
-      "d6012bf4c07dfd95"
+      "486713bb2ba0665f",
+      "62118f7697d5e0fd",
+      "82fdee82d6f446c6",
+      "a3995331acc57135",
+      "d0fda0d9528b79f4",
+      "d3e2800fc9dafcae"
      ],
      "ejemplos": [
-      "Cae La Chefona y tres cómplices en Querétaro y Tijuana: traficaban migrantes de Brasil a EEUU",
-      "“Sabemos que podemos hacer historia”, en el Tri Femenil, dice Blanca Félix con la mirada hacia Brasil 2027",
-      "Detienen a cuatro en Querétaro y Tijuana por presuntamente traficar personas de Brasil hacia EE.UU."
+      "VIDEO.- Caen 2.05 pulgadas de lluvia (52 mm) en un día en Tijuana y Rosarito; hay 256 personas en refugios",
+      "Lluvia arrastró vehículos a la calle Guillermo Prieto e inundó viviendas",
+      "Hay tres personas desaparecidas a consecuencia de la lluvia en Tijuana"
      ]
     },
     {
-     "termino": "hombre colonia",
+     "termino": "lluvias dejan",
+     "n": 6,
+     "n_previo": 1,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 6,
+      "Playas de Rosarito": 1
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "soltij": 2,
+      "gn-208187d76ea7": 1,
+      "jornadabc": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0525ffaff4db0d2a",
+      "28d4b087ace9a02f",
+      "6b753af67f7e1a42",
+      "835b8228d4914028",
+      "87b3ffae7c43fb7a",
+      "bd4f947f5f4f739a"
+     ],
+     "ejemplos": [
+      "Lluvias dejan autos atrapados, estacionamientos inundados y daños en Tijuana",
+      "Lluvias dejan 555 reportes, 649 llamadas de emergencia y 131 servicios de Bomberos en Tijuana",
+      "Lluvias en Tijuana dejan inundaciones, deslaves y vehículos varados"
+     ]
+    },
+    {
+     "termino": "proteccion civil",
+     "n": 6,
+     "n_previo": 1,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 6,
+      "Playas de Rosarito": 2
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "jornadabc": 2,
+      "gn-24bb87bf33e2": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0525ffaff4db0d2a",
+      "32eda460eec539c2",
+      "4c232c756c37e772",
+      "56c630d8d42468a5",
+      "9dda6b2dea16e417",
+      "da3183d464d2ae62"
+     ],
+     "ejemplos": [
+      "Protección Civil intenta evacuar asentamiento en El Zorrillo; pobladores se resisten",
+      "Protección Civil recorre zonas de riesgo y canalización del río Tijuana por lluvias",
+      "Lluvias dejan 19 incidencias en Tijuana; Protección Civil prevé mayor intensidad este martes"
+     ]
+    },
+    {
+     "termino": "gloria",
      "n": 5,
      "n_previo": 0,
      "momento": 5,
@@ -2210,20 +2250,48 @@
       "imparcial": 2,
       "afn": 1,
       "jornadabc": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1fb761cc62ebffb8",
+      "27a4a0ec8b9954d1",
+      "580e5f244c600ecc",
+      "ae8aac491300c51c",
+      "ef88239202efef6f"
+     ],
+     "ejemplos": [
+      "Adulto mayor muere atrapado por inundación en su vivienda de La Gloria, Tijuana",
+      "Es 2 de diciembre, aniversario de cuando Tijuana tocó la gloria en la Liga MX",
+      "CFE restablece servicio eléctrico en colonia La Gloria tras choque contra poste en Tijuana"
+     ]
+    },
+    {
+     "termino": "lluvias nino",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Tijuana": 5,
+      "Playas de Rosarito": 1
+     },
+     "fuentes": {
+      "soltij": 3,
+      "afn": 1,
       "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "00d12769d5f7ea2f",
-      "61af98d80c0c8f90",
-      "8b8f5cf746196ac7",
-      "915dec4f451a88ad",
-      "e80eaf9eff6722a1"
+      "3e2e59ac1c4f3b65",
+      "438ebebab0c47ab2",
+      "647f4b3ddef7f777",
+      "777659931b7ed0ba",
+      "fbbf83cd2830db10"
      ],
      "ejemplos": [
-      "Asesinan a un hombre en la colonia Sánchez Taboada de Tijuana",
-      "Detienen a dos por asesinato de hombre en colonia Postal en Tijuana",
-      "Asesinan a tiros a un hombre en la colonia Postal de Tijuana; reportan detenidos"
+      "Tijuanenses comparan las lluvias de este martes con las de El Niño de 1993, ¿cómo lo viviste? Comenta",
+      "En Tijuana faltan 18 desarenadores; podría colapsar la red hidráulica ante lluvias del Niño",
+      "CESPT refuerza mantenimiento en Tijuana y Rosarito ante lluvias por El Niño"
      ]
     },
     {
@@ -2255,98 +2323,64 @@
      ]
     },
     {
-     "termino": "muere",
-     "n": 9,
-     "n_previo": 5,
-     "momento": 4,
+     "termino": "provocan",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
      "zonas": {
-      "Tijuana": 9,
-      "Mexicali": 2
+      "Tijuana": 5
      },
      "fuentes": {
-      "imparcial": 3,
-      "afn": 2,
-      "gn-8b479637ed46": 1,
-      "lavoz": 1,
-      "timessd": 1,
-      "zeta": 1
+      "gn-d1c81087beeb": 1,
+      "imparcial": 1,
+      "jornadabc": 1,
+      "soltij": 1,
+      "timessd": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "44d6a19211662b5f",
-      "4abdf7f4cb4afbc8",
-      "6c27664de3b30e58",
-      "92b0a41b80148940",
-      "ada19a7f65456605",
-      "d0cf3719b130de19",
+      "1001f33e7b553a58",
+      "93e69511b59ccbb9",
+      "ab9095462c7c75b4",
       "daa130ef8f201b3d",
-      "e7843e7ad09ead57",
-      "ec9d8a87048bf2a3"
+      "fbcb0c1ccd9715a6"
      ],
      "ejemplos": [
       "Una persona muere mientras fuertes lluvias provocan inundaciones en Baja California; Tijuana activa respuesta de emergencia",
-      "Muere mamá de niña fallecida en volcadura de carretera Mexicali-Tijuana",
-      "Muere Michael Caine a los 93 años; familia confirma que falleció en paz esta mañana"
-     ]
-    },
-    {
-     "termino": "cuatro",
-     "n": 8,
-     "n_previo": 4,
-     "momento": 4,
-     "zonas": {
-      "Tijuana": 8
-     },
-     "fuentes": {
-      "imparcial": 3,
-      "afn": 2,
-      "zeta": 2,
-      "soltij": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "368d3d2180e6179f",
-      "8007c6f6567305d6",
-      "9d5d69d8e132d10d",
-      "a31c7fc3b2a6beda",
-      "a3995331acc57135",
-      "e45d6ac093f27ebc",
-      "ea076d6bdaa6c185",
-      "f9d6ed08e4e18d0c"
-     ],
-     "ejemplos": [
-      "Cierran cuatro vialidades en Tijuana por lluvias; recomiendan utilizar rutas alternas",
-      "Rescatan a cuatro personas en desnivel de la 20 de Noviembre",
-      "Rescatan a cuatro personas atrapadas en vehículos en la 20 de Noviembre"
+      "Lluvias provocan fuertes corrientes de agua y cierran vialidad en Los Laureles, Tijuana",
+      "Lluvias provocan cierre de vialidades en Tijuana"
      ]
     }
    ]
   },
   "Mexicali": {
-   "notas_ventana": 213,
+   "notas_ventana": 208,
    "minimo": 3,
    "temas": [
     {
      "termino": "lluvias",
-     "n": 10,
+     "n": 13,
      "n_previo": 0,
-     "momento": 10,
+     "momento": 13,
      "zonas": {
-      "Mexicali": 10
+      "Mexicali": 13
      },
      "fuentes": {
+      "lavoz": 7,
       "imparcial": 5,
-      "lavoz": 4,
       "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
       "144ccae802a3c8dd",
+      "3ae5acbd0022f6c8",
+      "433b18eeb17203bb",
       "5565668ee4bd623b",
       "6148a546416df61a",
       "6c9bb965e61d5877",
       "7c4d10cd11be5022",
       "a6db0c0d9980ac2c",
+      "aa70ad3682f890f0",
       "bc2575de7b54bf07",
       "bc42828a3dd26cdc",
       "d2a1d30d7a0c15e1",
@@ -2354,25 +2388,24 @@
      ],
      "ejemplos": [
       "Comienzan las lluvias en Mexicali",
-      "Lluvias ocasionan cierre de Eje Central",
-      "Habilitan albergues temporales en Mexicali ante pronóstico de lluvias intensas"
+      "Reportan hasta 8% de ausentismo en empresas de sector manufacturero en Mexicali, tras lluvias",
+      "Secretaría de Salud activa plan preventivo ante fuertes lluvias"
      ]
     },
     {
      "termino": "uabc",
-     "n": 9,
-     "n_previo": 3,
+     "n": 8,
+     "n_previo": 2,
      "momento": 6,
      "zonas": {
-      "Mexicali": 9
+      "Mexicali": 8
      },
      "fuentes": {
-      "lavoz": 6,
+      "lavoz": 5,
       "imparcial": 3
      },
      "un_solo_medio": false,
      "notas": [
-      "14155b8743dfebb7",
       "1df61761b7b3501b",
       "393e57af6521184d",
       "3bf97820f6f478c3",
@@ -2386,94 +2419,6 @@
       "Junta de gobierno de UABC entrevistará a candidatos a rector para descartar uso de IA",
       "UABC entrega certificados laborales a 133 estudiantes",
       "UABC suspende clases presenciales en Mexicali este martes por pronóstico de lluvias"
-     ]
-    },
-    {
-     "termino": "detienen",
-     "n": 11,
-     "n_previo": 6,
-     "momento": 5,
-     "zonas": {
-      "Mexicali": 11
-     },
-     "fuentes": {
-      "lavoz": 5,
-      "imparcial": 4,
-      "afn": 1,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "14d439f1707b3067",
-      "3b0b388bc60ed5f8",
-      "4c3aadb19e2727ff",
-      "58fc12a9d613a943",
-      "7ed824af18ff55d8",
-      "80cfe0c68f132a30",
-      "99688d5c7f2c354b",
-      "a7a5319366e97983",
-      "c71d4e42a5653315",
-      "d7c50e4ac063da51",
-      "fa1f2a2893db556b"
-     ],
-     "ejemplos": [
-      "Detienen a hombre de 74 años armado y con aliento alcohólico en Mexicali",
-      "Detienen a hombre ligado a una célula delictiva en el fraccionamiento Condesa, en Mexicali",
-      "Detienen a tres hombres por allanamiento de morada y portar armas de utilería"
-     ]
-    },
-    {
-     "termino": "congreso",
-     "n": 7,
-     "n_previo": 2,
-     "momento": 5,
-     "zonas": {
-      "Mexicali": 7
-     },
-     "fuentes": {
-      "lavoz": 6,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "0368f37dba7f9827",
-      "2d4f9aeb6e7b9a00",
-      "8e28199cd4e06c2a",
-      "c49a5cc419c94135",
-      "d4c1601ac7c4cd8c",
-      "d8bb390dd44b3dc5",
-      "f891701dafb89134"
-     ],
-     "ejemplos": [
-      "Designan a Teresa Méndez como presidenta del Congreso de BC",
-      "Congreso aprueba jubilación a los 25 años de servicio y 50 de edad en policías",
-      "Invitan a congreso ambiental el próximo 5 de diciembre"
-     ]
-    },
-    {
-     "termino": "aprueba",
-     "n": 5,
-     "n_previo": 0,
-     "momento": 5,
-     "zonas": {
-      "Mexicali": 5
-     },
-     "fuentes": {
-      "lavoz": 4,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "151479458f5724ea",
-      "7f889b7d1afb093b",
-      "945b1af73043943e",
-      "c49a5cc419c94135",
-      "d8bb390dd44b3dc5"
-     ],
-     "ejemplos": [
-      "Congreso aprueba jubilación a los 25 años de servicio y 50 de edad en policías",
-      "Aprueba Cabildo de Mexicali solicitud de préstamo por 200 MDP del Ayuntamiento",
-      "Aprueba Cabildo concesión de panteón privado por 25 años en Mexicali"
      ]
     },
     {
@@ -2504,7 +2449,7 @@
      ]
     },
     {
-     "termino": "incendio",
+     "termino": "discapacidad",
      "n": 5,
      "n_previo": 0,
      "momento": 5,
@@ -2512,48 +2457,46 @@
       "Mexicali": 5
      },
      "fuentes": {
-      "lavoz": 4,
+      "lavoz": 3,
+      "imparcial": 2
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "24e2e39096546448",
+      "3cd453468c4cbca0",
+      "76eb02d63fae063a",
+      "88ecf117aa5a6d52",
+      "f051d09117e27a4e"
+     ],
+     "ejemplos": [
+      "Personas con discapacidad visual en Mexicali: moverse por una ciudad llena de obstáculos",
+      "Marcharán personas con discapacidad visual en Mexicali para exigir una ciudad más accesible",
+      "Realizarán marcha por derechos de personas con discapacidad este jueves"
+     ]
+    },
+    {
+     "termino": "arranca",
+     "n": 4,
+     "n_previo": 0,
+     "momento": 4,
+     "zonas": {
+      "Mexicali": 4
+     },
+     "fuentes": {
+      "lavoz": 3,
       "imparcial": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "052daa8f062c6b48",
-      "38a31fc05939d41e",
-      "3f078b8b6a5373ef",
-      "6a0284eb47d5594e",
-      "d7c50e4ac063da51"
+      "10bb697b84b9af0b",
+      "19eecd6f1f8c3839",
+      "5d50026f0515ae7d",
+      "b0cac705c7f48b20"
      ],
      "ejemplos": [
-      "Siete casas resultaron afectadas tras incendio de Maxifamily",
-      "Fallece persona calcinada en incendio de casa móvil en el ejido Villa Zapata",
-      "Detienen a pareja por presunto incendio intencional en el valle de Mexicali"
-     ]
-    },
-    {
-     "termino": "mantiene",
-     "n": 5,
-     "n_previo": 1,
-     "momento": 4,
-     "zonas": {
-      "Mexicali": 5
-     },
-     "fuentes": {
-      "imparcial": 3,
-      "jornadabc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "49f0577029b2962d",
-      "5bbf943155fe6667",
-      "8525be867b567997",
-      "a9993ccf451bdae6",
-      "d96c2505cf4f1aa4"
-     ],
-     "ejemplos": [
-      "Operativo mantiene cercada una cuadra y afecta a albergue migrante en Mexicali",
-      "Sedena mantiene sitiada la Posada del Migrante en Mexicali desde la madrugada",
-      "El dólar se mantiene en 19.30 pesos en casas de cambio locales de Mexicali"
+      "Arranca el 4 de enero registro para programas de compensación",
+      "Arranca SADER BC prueba piloto de cebada maltera para proveer a Heineken",
+      "Arranca construcción de la cineteca en Mexicali y reconstrucción eléctrica de la Biblioteca Pública Central"
      ]
     },
     {
@@ -2580,31 +2523,6 @@
       "Cuestiona diputado contratación de crédito por 200 mdp para el ayuntamiento de Mexicali",
       "Alcaldesa de Mexicali defiende contratación de crédito por 200 mdp",
       "Ayuntamiento de Mexicali propone contratar crédito por 200 millones de pesos"
-     ]
-    },
-    {
-     "termino": "discapacidad",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
-     "zonas": {
-      "Mexicali": 4
-     },
-     "fuentes": {
-      "lavoz": 3,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "24e2e39096546448",
-      "3cd453468c4cbca0",
-      "76eb02d63fae063a",
-      "f051d09117e27a4e"
-     ],
-     "ejemplos": [
-      "Marcharán personas con discapacidad visual en Mexicali para exigir una ciudad más accesible",
-      "Realizarán marcha por derechos de personas con discapacidad este jueves",
-      "Patricia desea contar con tarjetón de discapacidad"
      ]
     },
     {
@@ -2636,7 +2554,7 @@
      ]
     },
     {
-     "termino": "ambiental",
+     "termino": "contaminacion",
      "n": 4,
      "n_previo": 1,
      "momento": 3,
@@ -2644,20 +2562,71 @@
       "Mexicali": 4
      },
      "fuentes": {
-      "imparcial": 3,
-      "lavoz": 1
+      "lavoz": 3,
+      "imparcial": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "256388a5606d5af2",
-      "8e28199cd4e06c2a",
-      "c9c75c015b5dc920",
-      "f891701dafb89134"
+      "743ac8b3790951f3",
+      "79fcc40e832ccc11",
+      "a0defb2a0e2cfe93",
+      "f9031c2d086ef684"
      ],
      "ejemplos": [
-      "Regresa la buena calidad del aire a Mexicali tras contingencia ambiental",
-      "Invitan a congreso ambiental el próximo 5 de diciembre",
-      "Activan contingencia ambiental fase I por mala calidad del aire en Mexicali"
+      "Faltan estudios sobre afectaciones de la contaminación del aire en Imperial y Mexicali",
+      "Piden más severidad contra contaminación",
+      "Contaminación del aire en Mexicali: activan alerta por aumento de partículas"
+     ]
+    },
+    {
+     "termino": "incendio",
+     "n": 4,
+     "n_previo": 1,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 4
+     },
+     "fuentes": {
+      "lavoz": 3,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "38a31fc05939d41e",
+      "3f078b8b6a5373ef",
+      "6a0284eb47d5594e",
+      "d7c50e4ac063da51"
+     ],
+     "ejemplos": [
+      "Siete casas resultaron afectadas tras incendio de Maxifamily",
+      "Fallece persona calcinada en incendio de casa móvil en el ejido Villa Zapata",
+      "Detienen a pareja por presunto incendio intencional en el valle de Mexicali"
+     ]
+    },
+    {
+     "termino": "mantiene",
+     "n": 4,
+     "n_previo": 1,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 4
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "jornadabc": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "49f0577029b2962d",
+      "8525be867b567997",
+      "a9993ccf451bdae6",
+      "d96c2505cf4f1aa4"
+     ],
+     "ejemplos": [
+      "Operativo mantiene cercada una cuadra y afecta a albergue migrante en Mexicali",
+      "Sedena mantiene sitiada la Posada del Migrante en Mexicali desde la madrugada",
+      "El dólar se mantiene en 19.30 pesos en casas de cambio locales de Mexicali"
      ]
     },
     {
@@ -2713,30 +2682,6 @@
      ]
     },
     {
-     "termino": "tienda",
-     "n": 4,
-     "n_previo": 1,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 4
-     },
-     "fuentes": {
-      "imparcial": 4
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "6a0284eb47d5594e",
-      "7ed824af18ff55d8",
-      "c1553ece7d509b06",
-      "fa1f2a2893db556b"
-     ],
-     "ejemplos": [
-      "Amenazó con un cuchillo a empleadas para robar una tienda en Mexicali; queda en prisión preventiva",
-      "Detienen a dos tras asalto a tienda en Villas del Sol, Mexicali",
-      "Incendio consume tienda Maxi Family y genera caos vial en Mexicali"
-     ]
-    },
-    {
      "termino": "tres",
      "n": 4,
      "n_previo": 1,
@@ -2760,6 +2705,29 @@
       "Tres policías lesionados al detener a dos hombres por un asalto en Mexicali",
       "Detienen a tres hombres por allanamiento de morada y portar armas de utilería",
       "Un menor grave y tres lesionados tras choque y volcadura en carretera Mexicali-Tijuana"
+     ]
+    },
+    {
+     "termino": "accidente",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 3
+     },
+     "un_solo_medio": true,
+     "notas": [
+      "0aa78eaef2573c59",
+      "208184b45892d9b6",
+      "3563c915e46ee094"
+     ],
+     "ejemplos": [
+      "Una adulto mayor se autolesionó por accidente con un arma hechiza",
+      "Reportan un hombre sin vida, tras accidente en carretera Mexicali-San Luis Río Colorado",
+      "Muere motociclista en accidente de tránsito en Hacienda los Portales 3"
      ]
     },
     {
@@ -2836,7 +2804,7 @@
      ]
     },
     {
-     "termino": "arranca",
+     "termino": "casa",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -2849,86 +2817,14 @@
      },
      "un_solo_medio": false,
      "notas": [
-      "19eecd6f1f8c3839",
-      "5d50026f0515ae7d",
-      "b0cac705c7f48b20"
+      "053820a3ad42207a",
+      "38a31fc05939d41e",
+      "9ffdb657f5100b06"
      ],
      "ejemplos": [
-      "Arranca SADER BC prueba piloto de cebada maltera para proveer a Heineken",
-      "Arranca construcción de la cineteca en Mexicali y reconstrucción eléctrica de la Biblioteca Pública Central",
-      "Arranca con buenas expectativas la 12 edición de la Expo Dátil del ejido Jalapa"
-     ]
-    },
-    {
-     "termino": "cableado",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3
-     },
-     "fuentes": {
-      "imparcial": 2,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "02e376066ad387c4",
-      "84d5db0f3f5b5448",
-      "a31cb67810860a65"
-     ],
-     "ejemplos": [
-      "Cortaba cableado telefónico y lo sorprenden con 20 metros en la Nuevo Mexicali",
-      "Van contra cableado ilegal en Mexicali: aplican multas de hasta 100 mil pesos a empresas de telecomunicaciones",
-      "Multan a empresas de telecomunicaciones por instalar cableado, antenas y postes sin permisos: DAU"
-     ]
-    },
-    {
-     "termino": "canaco",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3
-     },
-     "fuentes": {
-      "lavoz": 2,
-      "afn": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3b7ce6f92b95acf5",
-      "9be1f19a64bf078b",
-      "db1e9a3c889cdd28"
-     ],
-     "ejemplos": [
-      "Comercios de Mexicali incrementaron sus ventas en el Buen Fin: Canaco",
-      "Pide CANACO apoyos fiscales ante el incremento del salario mínimo en 2027",
-      "CANACO espera igualar ventas del Buen Fin"
-     ]
-    },
-    {
-     "termino": "carreras",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Mexicali": 3
-     },
-     "fuentes": {
-      "lavoz": 2,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "1ca046db490a9e49",
-      "30287b0dd03d813b",
-      "eec0d2d4c3b11762"
-     ],
-     "ejemplos": [
-      "Les sacaron el jugo a batazos; Águilas castiga a Naranjeros con 11 carreras",
-      "Mexicali tendrá más de 80 carreras en su Calendario Pedestre 2027",
-      "Definen 80 carreras atléticas para 2027"
+      "Fallece persona calcinada en incendio de casa móvil en el ejido Villa Zapata",
+      "¿Tienes armas en casa o tus hijos tienen juguetes bélicos? Diócesis invita a cambiarlas por dinero frente a Catedral de Mexicali",
+      "Isaac del Toro alistará en casa su temporada 2027"
      ]
     },
     {
@@ -2956,6 +2852,79 @@
      ]
     },
     {
+     "termino": "cespm",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "49f0577029b2962d",
+      "ba26d4874d5eb4be",
+      "c2467f9502c7dc9c"
+     ],
+     "ejemplos": [
+      "Retira CESPM más de 2 mil 600 toneladas de material de vaso pluvial",
+      "Mantiene CESPM trabajos de desazolve y limpieza de infraestructura sanitaria y pluvial en Mexicali",
+      "¿Tienes adeudo de agua? CESPM ofrece condonación de hasta 100%"
+     ]
+    },
+    {
+     "termino": "clases",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3,
+      "San Felipe": 1
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "lavoz": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0d6590f53046231a",
+      "46250e684d0db5e2",
+      "6c9bb965e61d5877"
+     ],
+     "ejemplos": [
+      "Continúa suspensión de clases en cinco municipios de Baja California; Mexicali y San Felipe regresan a la normalidad",
+      "UABC suspende clases presenciales en Mexicali este martes por pronóstico de lluvias",
+      "Apoya joven con clases gratuitas a su comunidad"
+     ]
+    },
+    {
+     "termino": "concesion",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "afn": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "7f889b7d1afb093b",
+      "a59e69d5b12bbedb",
+      "c3d38621ca3e3e80"
+     ],
+     "ejemplos": [
+      "Cuestiona regidor concesión para nuevo panteón en Mexicali",
+      "Exhibe regidor presuntas irregularidades, documentos caducos y opacidad en concesión de cementerio a 25 años",
+      "Aprueba Cabildo concesión de panteón privado por 25 años en Mexicali"
+     ]
+    },
+    {
      "termino": "condesa",
      "n": 3,
      "n_previo": 0,
@@ -2978,6 +2947,54 @@
       "Detienen a sujeto ligado a célula delictiva en Condesa",
       "Proyectan inversión de 7.4 MDP para nuevo CDHI en Condesa: Obras Públicas"
      ]
+    },
+    {
+     "termino": "contingencia",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "lavoz": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "256388a5606d5af2",
+      "6b8331b693a54af9",
+      "c9c75c015b5dc920"
+     ],
+     "ejemplos": [
+      "Regresa la buena calidad del aire a Mexicali tras contingencia ambiental",
+      "Activan fase 1 de contingencia por mala calidad del aire en Mexicali; es la primera del otoño",
+      "Activan contingencia ambiental fase I por mala calidad del aire en Mexicali"
+     ]
+    },
+    {
+     "termino": "denuncia",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Mexicali": 3
+     },
+     "fuentes": {
+      "lavoz": 2,
+      "afn": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "077c5917e5da0372",
+      "bd23d70baa5170f8",
+      "f5b45226a8477de6"
+     ],
+     "ejemplos": [
+      "Joven denuncia pérdida de bebé tras esfuerzos obligados en su trabajo",
+      "Sindicatura de Mexicali pausa procedimiento patrimonial tras denuncia penal",
+      "Síndico de Mexicali se dice impedido de opinar sobre denuncia en su contra"
+     ]
     }
    ]
   },
@@ -2986,63 +3003,20 @@
    "minimo": 3,
    "temas": [
     {
-     "termino": "oleaje",
-     "n": 15,
-     "n_previo": 1,
-     "momento": 14,
-     "zonas": {
-      "Ensenada": 15,
-      "Playas de Rosarito": 3,
-      "Tijuana": 2
-     },
-     "fuentes": {
-      "uniradio": 4,
-      "imparcial": 3,
-      "afn": 2,
-      "zeta": 2,
-      "gn-208187d76ea7": 1,
-      "gn-da769adb9964": 1,
-      "jornadabc": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "12a66063a057f1e8",
-      "12f243b7c03361bf",
-      "14f4ffe5713e0b43",
-      "20098c102d78cb47",
-      "206eef9a1c4bf9ff",
-      "2d5b5ea1a54058ac",
-      "5fa6d81573190a31",
-      "8b01b9826c29854c",
-      "9b53108f1b1ebe8a",
-      "b1bd5dbdbbc2a30a",
-      "bcf3569eb632c28c",
-      "c2babf312fd8669d",
-      "c48e3acdc6d525b5",
-      "c52dd82883bf6ec2",
-      "ee95e07c1f4c80d2"
-     ],
-     "ejemplos": [
-      "Ensenada activa Centro de Operaciones de Emergencia ante pronóstico de lluvias intensas, vientos de hasta 83 km/h y oleaje elevado",
-      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
-      "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada"
-     ]
-    },
-    {
      "termino": "lluvias",
-     "n": 12,
-     "n_previo": 4,
-     "momento": 8,
+     "n": 14,
+     "n_previo": 3,
+     "momento": 11,
      "zonas": {
-      "Ensenada": 12,
+      "Ensenada": 14,
       "Playas de Rosarito": 1,
       "Tijuana": 1
      },
      "fuentes": {
-      "imparcial": 4,
+      "imparcial": 5,
       "uniradio": 2,
       "zeta": 2,
+      "elvigia": 1,
       "gn-31193328f8e2": 1,
       "jornadabc": 1,
       "lavoz": 1,
@@ -3053,6 +3027,7 @@
       "079f230d84fd0208",
       "14f4ffe5713e0b43",
       "2d5b5ea1a54058ac",
+      "367d82e876c9a8b3",
       "3688e384b057a3bb",
       "3c836a00b7d9c714",
       "3ecbd8e8fbc455b8",
@@ -3061,129 +3036,96 @@
       "b99ded5e54592410",
       "be091e529bf640ce",
       "c48e3acdc6d525b5",
-      "ca3798681b32382f"
+      "ca3798681b32382f",
+      "f08052d791f55c66"
      ],
      "ejemplos": [
-      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales",
-      "Lluvias dañan fachada de restaurante en Ensenada",
-      "Declaran estado de emergencia en Ensenada por lluvias intensas"
+      "Lluvias deterioran calles de Ensenada y ponen en riesgo avances del programa de bacheo",
+      "Coordinan acciones ante posibles lluvias",
+      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales"
      ]
     },
     {
-     "termino": "alto oleaje",
-     "n": 6,
+     "termino": "cuentas",
+     "n": 5,
      "n_previo": 0,
-     "momento": 6,
+     "momento": 5,
      "zonas": {
-      "Ensenada": 6,
-      "Playas de Rosarito": 2,
+      "Ensenada": 5,
       "Tijuana": 1
      },
      "fuentes": {
-      "afn": 2,
-      "uniradio": 2,
-      "gn-208187d76ea7": 1,
-      "zeta": 1
+      "jornadabc": 2,
+      "afn": 1,
+      "imparcial": 1,
+      "lavoz": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "12a66063a057f1e8",
-      "12f243b7c03361bf",
-      "206eef9a1c4bf9ff",
-      "8b01b9826c29854c",
-      "9b53108f1b1ebe8a",
-      "ee95e07c1f4c80d2"
+      "1107dbd95e3f0759",
+      "4a715648b9664880",
+      "58dc7878fbdca443",
+      "6feef3a5c7bb9806",
+      "7ed9386bd423b096"
      ],
      "ejemplos": [
-      "Advierte Protección Civil por fuertes vientos y alto oleaje durante el fin de semana en Ensenada",
-      "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
-      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada"
+      "Bloquean cuentas del Ayuntamiento de Ensenada por adeudos con el IMSS",
+      "En medio de la emergencia congelan cuentas al ayuntamiento de Ensenada; por adeudo al IMSS",
+      "Ensenada presenta Ley de Ingresos 2027 con cuentas congeladas por el IMSS"
      ]
     },
     {
-     "termino": "gobierno",
-     "n": 8,
-     "n_previo": 4,
+     "termino": "emergencia",
+     "n": 4,
+     "n_previo": 0,
      "momento": 4,
      "zonas": {
-      "Ensenada": 8
+      "Ensenada": 4
      },
      "fuentes": {
-      "uniradio": 5,
-      "imparcial": 2,
-      "jornadabc": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3ecbd8e8fbc455b8",
-      "5fa6d81573190a31",
-      "b1bd5dbdbbc2a30a",
-      "c48e3acdc6d525b5",
-      "c52dd82883bf6ec2",
-      "e3404f010d86b05e",
-      "f9c49f6702d41e5d",
-      "fa833dcc91930fa1"
-     ],
-     "ejemplos": [
-      "Habilita Gobierno de Ensenada refugios temporales en las delegaciones San Vicente y Real del Castillo",
-      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
-      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
-     ]
-    },
-    {
-     "termino": "oleaje metros",
-     "n": 5,
-     "n_previo": 1,
-     "momento": 4,
-     "zonas": {
-      "Ensenada": 5
-     },
-     "fuentes": {
-      "imparcial": 3,
-      "gn-da769adb9964": 1,
+      "afn": 1,
+      "jornadabc": 1,
+      "lavoz": 1,
       "uniradio": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "20098c102d78cb47",
-      "206eef9a1c4bf9ff",
-      "2d5b5ea1a54058ac",
-      "b1bd5dbdbbc2a30a",
-      "c2babf312fd8669d"
+      "14f4ffe5713e0b43",
+      "3ecbd8e8fbc455b8",
+      "6feef3a5c7bb9806",
+      "b99ded5e54592410"
      ],
      "ejemplos": [
-      "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada",
-      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
-      "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+      "En medio de la emergencia congelan cuentas al ayuntamiento de Ensenada; por adeudo al IMSS",
+      "Declaran estado de emergencia en Ensenada por lluvias intensas",
+      "Ensenada activa Centro de Operaciones de Emergencia ante pronóstico de lluvias intensas, vientos de hasta 83 km/h y oleaje elevado"
      ]
     },
     {
-     "termino": "playas",
-     "n": 5,
-     "n_previo": 1,
+     "termino": "inundaciones",
+     "n": 4,
+     "n_previo": 0,
      "momento": 4,
      "zonas": {
-      "Ensenada": 5,
-      "Playas de Rosarito": 1
+      "Ensenada": 4,
+      "Playas de Rosarito": 2,
+      "Tijuana": 2
      },
      "fuentes": {
-      "imparcial": 2,
-      "afn": 1,
-      "gn-208187d76ea7": 1,
-      "gn-da769adb9964": 1
+      "gn-31193328f8e2": 2,
+      "imparcial": 2
      },
      "un_solo_medio": false,
      "notas": [
-      "20098c102d78cb47",
-      "9b53108f1b1ebe8a",
-      "b1bd5dbdbbc2a30a",
-      "c2babf312fd8669d",
-      "ee95e07c1f4c80d2"
+      "079f230d84fd0208",
+      "28f03b372ded15fb",
+      "bb5495dc38424bfb",
+      "e644cc5d7f883569"
      ],
      "ejemplos": [
-      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
-      "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
-      "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+      "MILENIO. . 🚨 Las severas inundaciones causadas por el frente frío número 10 en Tijuana, Rosarito y Ensenada dejaron al menos tres fallecidos y la búsqueda de dos personas arrastradas por la corriente, en Baja California. 📺 #MILENIO22h con Alejandro Do",
+      "Evacúan 46 viviendas y rescatan a personas por inundaciones en Ensenada",
+      "Tormenta deja apagones, inundaciones y daños en infraestructura en Ensenada"
      ]
     },
     {
@@ -3213,34 +3155,7 @@
      ]
     },
     {
-     "termino": "estado",
-     "n": 4,
-     "n_previo": 1,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 4
-     },
-     "fuentes": {
-      "imparcial": 1,
-      "jornadabc": 1,
-      "radarbc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3ecbd8e8fbc455b8",
-      "7e2711be028463f1",
-      "b99ded5e54592410",
-      "e3404f010d86b05e"
-     ],
-     "ejemplos": [
-      "Declaran estado de emergencia en Ensenada por lluvias intensas",
-      "Suspenden clases ante pronóstico de lluvias en el Estado",
-      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
-     ]
-    },
-    {
-     "termino": "cerradas",
+     "termino": "ayuntamiento",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -3249,23 +3164,23 @@
      },
      "fuentes": {
       "afn": 1,
-      "gn-da769adb9964": 1,
-      "imparcial": 1
+      "imparcial": 1,
+      "jornadabc": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "20098c102d78cb47",
-      "c2babf312fd8669d",
-      "ee95e07c1f4c80d2"
+      "1107dbd95e3f0759",
+      "6feef3a5c7bb9806",
+      "7ed9386bd423b096"
      ],
      "ejemplos": [
-      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
-      "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
-      "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+      "Bloquean cuentas del Ayuntamiento de Ensenada por adeudos con el IMSS",
+      "En medio de la emergencia congelan cuentas al ayuntamiento de Ensenada; por adeudo al IMSS",
+      "Bloquea IMSS cuentas bancarias del Ayuntamiento de Ensenada por adeudo de 430 millones"
      ]
     },
     {
-     "termino": "comunidades",
+     "termino": "rescatan",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -3273,68 +3188,18 @@
       "Ensenada": 3
      },
      "fuentes": {
-      "elvigia": 3
+      "imparcial": 3
      },
      "un_solo_medio": true,
      "notas": [
-      "3e1081a40ceb0f75",
-      "b3cd3e220338ca5e",
-      "d3d7ac8432f657d6"
+      "4370e77130d59f1a",
+      "4ae69a612f7275d7",
+      "bb5495dc38424bfb"
      ],
      "ejemplos": [
-      "Llevan justicia a mujeres de comunidades alejadas",
-      "Acercan a comunidades estudios sobre el agua",
-      "Recorre Inzunza comunidades"
-     ]
-    },
-    {
-     "termino": "emergencia",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "jornadabc": 1,
-      "lavoz": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "14f4ffe5713e0b43",
-      "3ecbd8e8fbc455b8",
-      "b99ded5e54592410"
-     ],
-     "ejemplos": [
-      "Declaran estado de emergencia en Ensenada por lluvias intensas",
-      "Ensenada activa Centro de Operaciones de Emergencia ante pronóstico de lluvias intensas, vientos de hasta 83 km/h y oleaje elevado",
-      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
-     ]
-    },
-    {
-     "termino": "evacua",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "imparcial": 1,
-      "jornadabc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3688e384b057a3bb",
-      "5fa6d81573190a31",
-      "c52dd82883bf6ec2"
-     ],
-     "ejemplos": [
-      "Ensenada suspende actividades no esenciales y evacúa zonas de riesgo por lluvias",
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral",
-      "Evacúa Gobierno de Ensenada a 141 menores de guardería y preescolar por incremento de oleaje en El Salitral"
+      "Rescatan a mujer atrapada en su vehículo por inundación en Valle Dorado, Ensenada",
+      "Evacúan 46 viviendas y rescatan a personas por inundaciones en Ensenada",
+      "Rescatan a niño de 3 años por posible omisión de cuidados en Ensenada"
      ]
     },
     {
@@ -3363,22 +3228,288 @@
      ]
     },
     {
-     "termino": "danos",
+     "termino": "oleaje",
+     "n": 9,
+     "n_previo": 7,
+     "momento": 2,
+     "zonas": {
+      "Ensenada": 9,
+      "Playas de Rosarito": 2,
+      "Tijuana": 1
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "uniradio": 2,
+      "afn": 1,
+      "gn-208187d76ea7": 1,
+      "gn-da769adb9964": 1,
+      "lavoz": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "12f243b7c03361bf",
+      "14f4ffe5713e0b43",
+      "20098c102d78cb47",
+      "2d5b5ea1a54058ac",
+      "9b53108f1b1ebe8a",
+      "bcf3569eb632c28c",
+      "c2babf312fd8669d",
+      "c48e3acdc6d525b5",
+      "ee95e07c1f4c80d2"
+     ],
+     "ejemplos": [
+      "Ensenada activa Centro de Operaciones de Emergencia ante pronóstico de lluvias intensas, vientos de hasta 83 km/h y oleaje elevado",
+      "Gestiona Gobierno de Ensenada resguardo de embarcaciones ante pronóstico de lluvias y oleaje",
+      "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada"
+     ]
+    },
+    {
+     "termino": "playas",
      "n": 4,
-     "n_previo": 4,
-     "momento": 0,
+     "n_previo": 2,
+     "momento": 2,
      "zonas": {
       "Ensenada": 4,
       "Playas de Rosarito": 1
      },
      "fuentes": {
-      "afn": 2,
+      "afn": 1,
+      "gn-208187d76ea7": 1,
+      "gn-da769adb9964": 1,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "20098c102d78cb47",
+      "9b53108f1b1ebe8a",
+      "c2babf312fd8669d",
+      "ee95e07c1f4c80d2"
+     ],
+     "ejemplos": [
+      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
+      "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
+      "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+     ]
+    },
+    {
+     "termino": "congreso",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "Ensenada": 3,
+      "Tijuana": 1
+     },
+     "fuentes": {
+      "jornadabc": 2,
+      "radarbc": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "353564acfb768108",
+      "4a715648b9664880",
+      "d8cd4e5bc4cbf750"
+     ],
+     "ejemplos": [
+      "Congreso analiza Ley de Ingresos 2027 de Ensenada",
+      "Aprueba Congreso retiro de policías estatales tras 25 años de servicio",
+      "Congreso reprueba cuentas públicas de Imjuv Tijuana y DIF Ensenada"
+     ]
+    },
+    {
+     "termino": "policias",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "Ensenada": 3
+     },
+     "fuentes": {
+      "radarbc": 2,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "353564acfb768108",
+      "cc6f0963d375a0bf",
+      "dbfbf7e79cd83590"
+     ],
+     "ejemplos": [
+      "Aprueba Congreso retiro de policías estatales tras 25 años de servicio",
+      "Activará Sedena Plan DN-III-E en Maneadero; policías atenderán zonas de riesgo en Ensenada",
+      "Avanza en comisión reforma para garantizar retiro de policías tras 25 años de servicio"
+     ]
+    },
+    {
+     "termino": "riesgo",
+     "n": 5,
+     "n_previo": 4,
+     "momento": 1,
+     "zonas": {
+      "Ensenada": 5
+     },
+     "fuentes": {
+      "imparcial": 4,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0f27faae992b49e8",
+      "3688e384b057a3bb",
+      "dbfbf7e79cd83590",
+      "f08052d791f55c66",
+      "ffe027b240b2ca3f"
+     ],
+     "ejemplos": [
+      "En riesgo 40 viviendas por deslizamiento de cerro en El Zorrillo; Gobierno de Ensenada pide evacuar preventivamente",
+      "Lluvias deterioran calles de Ensenada y ponen en riesgo avances del programa de bacheo",
+      "Activará Sedena Plan DN-III-E en Maneadero; policías atenderán zonas de riesgo en Ensenada"
+     ]
+    },
+    {
+     "termino": "valle",
+     "n": 4,
+     "n_previo": 3,
+     "momento": 1,
+     "zonas": {
+      "Ensenada": 4
+     },
+     "fuentes": {
+      "imparcial": 3,
+      "elvigia": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "35b5c4be86120d3c",
+      "4370e77130d59f1a",
+      "5e06ca469708cf72",
+      "fa318055a19f9f96"
+     ],
+     "ejemplos": [
+      "Clausura Gobierno de Ensenada obras en Lomas de Valle Dorado",
+      "Rescatan a mujer atrapada en su vehículo por inundación en Valle Dorado, Ensenada",
+      "Realiza Arellano reuniones con residentes del Valle"
+     ]
+    },
+    {
+     "termino": "estado",
+     "n": 3,
+     "n_previo": 2,
+     "momento": 1,
+     "zonas": {
+      "Ensenada": 3
+     },
+     "fuentes": {
+      "jornadabc": 1,
+      "radarbc": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "3ecbd8e8fbc455b8",
+      "7e2711be028463f1",
+      "b99ded5e54592410"
+     ],
+     "ejemplos": [
+      "Declaran estado de emergencia en Ensenada por lluvias intensas",
+      "Suspenden clases ante pronóstico de lluvias en el Estado",
+      "Declara Gobierno de Ensenada estado de emergencia ante pronóstico de lluvias"
+     ]
+    },
+    {
+     "termino": "alto oleaje",
+     "n": 3,
+     "n_previo": 3,
+     "momento": 0,
+     "zonas": {
+      "Ensenada": 3,
+      "Playas de Rosarito": 1
+     },
+     "fuentes": {
+      "afn": 1,
+      "gn-208187d76ea7": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "12f243b7c03361bf",
+      "9b53108f1b1ebe8a",
+      "ee95e07c1f4c80d2"
+     ],
+     "ejemplos": [
+      "Advierte Protección Civil por fuertes vientos y alto oleaje durante el fin de semana en Ensenada",
+      "Prohíben ingresar a playas en Ensenada; están cerradas por alto oleaje",
+      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada"
+     ]
+    },
+    {
+     "termino": "oleaje metros",
+     "n": 3,
+     "n_previo": 3,
+     "momento": 0,
+     "zonas": {
+      "Ensenada": 3
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "gn-da769adb9964": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "20098c102d78cb47",
+      "2d5b5ea1a54058ac",
+      "c2babf312fd8669d"
+     ],
+     "ejemplos": [
+      "Alertan por lluvias de más de 60 milímetros y oleaje de hasta 5 metros en Ensenada",
+      "Vientos de hasta 50 km/h y oleaje de 3 metros mantienen cerradas las playas de Ensenada",
+      "Oleaje de hasta 3 metros mantiene cerradas playas de Ensenada; turistas acuden a observarlo"
+     ]
+    },
+    {
+     "termino": "gobierno",
+     "n": 6,
+     "n_previo": 7,
+     "momento": -1,
+     "zonas": {
+      "Ensenada": 6
+     },
+     "fuentes": {
+      "uniradio": 5,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "3ecbd8e8fbc455b8",
+      "5e06ca469708cf72",
+      "c48e3acdc6d525b5",
+      "f9c49f6702d41e5d",
+      "fa833dcc91930fa1",
+      "ffe027b240b2ca3f"
+     ],
+     "ejemplos": [
+      "Clausura Gobierno de Ensenada obras en Lomas de Valle Dorado",
+      "En riesgo 40 viviendas por deslizamiento de cerro en El Zorrillo; Gobierno de Ensenada pide evacuar preventivamente",
+      "Habilita Gobierno de Ensenada refugios temporales en las delegaciones San Vicente y Real del Castillo"
+     ]
+    },
+    {
+     "termino": "danos",
+     "n": 3,
+     "n_previo": 5,
+     "momento": -2,
+     "zonas": {
+      "Ensenada": 3,
+      "Playas de Rosarito": 1
+     },
+     "fuentes": {
+      "afn": 1,
       "gn-208187d76ea7": 1,
       "imparcial": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "12a66063a057f1e8",
       "28f03b372ded15fb",
       "3dca26a94ab76623",
       "9b53108f1b1ebe8a"
@@ -3388,79 +3519,80 @@
       "Daños en infraestructura urbana y fallas en servicios, saldo preliminar de la tormenta en Ensenada",
       "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada"
      ]
-    },
-    {
-     "termino": "nino",
-     "n": 3,
-     "n_previo": 3,
-     "momento": 0,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "imparcial": 2,
-      "zeta": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "4ae69a612f7275d7",
-      "be091e529bf640ce",
-      "e3404f010d86b05e"
-     ],
-     "ejemplos": [
-      "El Niño elevará el nivel del mar y traerá más lluvias a Ensenada",
-      "Rescatan a niño de 3 años por posible omisión de cuidados en Ensenada",
-      "Eleva Gobierno de Ensenada a estado de alerta permanente ante la intensidad del fenómeno de El Niño"
-     ]
-    },
-    {
-     "termino": "riesgo",
-     "n": 3,
-     "n_previo": 4,
-     "momento": -1,
-     "zonas": {
-      "Ensenada": 3
-     },
-     "fuentes": {
-      "imparcial": 3
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "0f27faae992b49e8",
-      "3688e384b057a3bb",
-      "dbfbf7e79cd83590"
-     ],
-     "ejemplos": [
-      "Activará Sedena Plan DN-III-E en Maneadero; policías atenderán zonas de riesgo en Ensenada",
-      "Ensenada suspende actividades no esenciales y evacúa zonas de riesgo por lluvias",
-      "Rescatista pide reubicar albergue con 84 perros por riesgo de deslaves en Ensenada"
-     ]
     }
    ]
   },
   "Playas de Rosarito": {
-   "notas_ventana": 75,
+   "notas_ventana": 82,
    "minimo": 3,
    "temas": [
     {
-     "termino": "oleaje",
+     "termino": "lluvias",
      "n": 21,
-     "n_previo": 1,
-     "momento": 20,
+     "n_previo": 0,
+     "momento": 21,
      "zonas": {
       "Playas de Rosarito": 21,
       "Tijuana": 5,
-      "Ensenada": 3
+      "Ensenada": 1
      },
      "fuentes": {
-      "rosarito": 4,
-      "zeta": 4,
-      "imparcial": 2,
-      "afn": 1,
+      "rosarito": 12,
+      "afn": 2,
+      "soltij": 2,
       "gn-208187d76ea7": 1,
+      "gn-31193328f8e2": 1,
+      "gn-df1d301d141c": 1,
+      "jornadabc": 1,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "06f67f1502da9df6",
+      "079f230d84fd0208",
+      "0879647189733aae",
+      "178c71a7174cf961",
+      "337f104564ade042",
+      "3e88b1eb1536c5f6",
+      "5963680fd65cac45",
+      "777659931b7ed0ba",
+      "789898f0a84b1a25",
+      "80e0c0ddf94e162c",
+      "87b3ffae7c43fb7a",
+      "974fa36b57bfc88d",
+      "a2e692f4c81f502e",
+      "aa4c1affec8c4725",
+      "b02f2bfcd8341ca6",
+      "d1ee12f6fbb8a658",
+      "d8952c14757a0efe",
+      "ec6d4c1a337f8dac",
+      "eedcb676588443a0",
+      "f08ab7d295eb8976",
+      "fd92c4357a029f9f"
+     ],
+     "ejemplos": [
+      "Evaluación de daños por lluvias en Playas de Rosarito reúne a autoridades federales y estatales",
+      "Supervisan zonas de alto riesgo y limpieza vial tras lluvias en Rosarito",
+      "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito"
+     ]
+    },
+    {
+     "termino": "oleaje",
+     "n": 18,
+     "n_previo": 4,
+     "momento": 14,
+     "zonas": {
+      "Playas de Rosarito": 18,
+      "Tijuana": 4,
+      "Ensenada": 2
+     },
+     "fuentes": {
+      "rosarito": 3,
+      "zeta": 3,
+      "gn-208187d76ea7": 2,
+      "imparcial": 2,
       "gn-24bb87bf33e2": 1,
       "gn-36bce513f849": 1,
-      "gn-3c0307ff8bbc": 1,
       "gn-697535cb0694": 1,
       "gn-b19603df3d29": 1,
       "gn-cf84c1e7e819": 1,
@@ -3471,9 +3603,8 @@
      "un_solo_medio": false,
      "notas": [
       "0328d21260a5028e",
-      "062e724dc1d8f9af",
-      "077878b091ae70b0",
       "2933353ce6f48280",
+      "39a24bb5078ae189",
       "474ad4f0e5062633",
       "5305f057bdcf231b",
       "53236224e299c17a",
@@ -3481,98 +3612,108 @@
       "56c630d8d42468a5",
       "5cb2caf93a1b38d3",
       "6888c70ec2beed73",
-      "8b01b9826c29854c",
       "9b53108f1b1ebe8a",
       "9dda6b2dea16e417",
       "a597e403df570f6c",
       "bcf3569eb632c28c",
       "bd33d31bda840e97",
-      "d48c68b869f6072f",
       "eedcb676588443a0",
       "f08ab7d295eb8976",
       "f09f77edf9ac4b9a"
      ],
      "ejemplos": [
+      "Emergencia continúa en Playas de Rosarito: alertan por escurrimientos y alto oleaje",
       "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
-      "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
-      "Impacto de mareas altas y alto oleaje en Rosarito"
-     ]
-    },
-    {
-     "termino": "lluvias",
-     "n": 14,
-     "n_previo": 1,
-     "momento": 13,
-     "zonas": {
-      "Playas de Rosarito": 14,
-      "Tijuana": 4,
-      "Ensenada": 1
-     },
-     "fuentes": {
-      "rosarito": 7,
-      "soltij": 2,
-      "afn": 1,
-      "gn-208187d76ea7": 1,
-      "gn-31193328f8e2": 1,
-      "jornadabc": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "079f230d84fd0208",
-      "178c71a7174cf961",
-      "337f104564ade042",
-      "5963680fd65cac45",
-      "777659931b7ed0ba",
-      "80e0c0ddf94e162c",
-      "87b3ffae7c43fb7a",
-      "974fa36b57bfc88d",
-      "aa4c1affec8c4725",
-      "d1ee12f6fbb8a658",
-      "ec6d4c1a337f8dac",
-      "eedcb676588443a0",
-      "f08ab7d295eb8976",
-      "fd92c4357a029f9f"
-     ],
-     "ejemplos": [
-      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales",
-      "Limpian coladeras y arroyos en Rosarito ante pronóstico de lluvias",
-      "Cierran playas de Rosarito por oleaje y lluvias de El Niño"
+      "Alerta en Rosarito por lluvias de 50 mm y alto oleaje"
      ]
     },
     {
      "termino": "alto oleaje",
      "n": 7,
-     "n_previo": 0,
-     "momento": 7,
+     "n_previo": 1,
+     "momento": 6,
      "zonas": {
       "Playas de Rosarito": 7,
-      "Ensenada": 2,
-      "Tijuana": 2
+      "Ensenada": 1,
+      "Tijuana": 1
      },
      "fuentes": {
-      "gn-208187d76ea7": 1,
+      "gn-208187d76ea7": 2,
       "gn-697535cb0694": 1,
       "gn-df1d301d141c": 1,
       "imparcial": 1,
       "rosarito": 1,
-      "soltij": 1,
-      "zeta": 1
+      "soltij": 1
      },
      "un_solo_medio": false,
      "notas": [
       "2933353ce6f48280",
+      "39a24bb5078ae189",
       "5305f057bdcf231b",
       "53236224e299c17a",
-      "8b01b9826c29854c",
       "9b53108f1b1ebe8a",
       "9dda6b2dea16e417",
       "eedcb676588443a0"
      ],
      "ejemplos": [
+      "Emergencia continúa en Playas de Rosarito: alertan por escurrimientos y alto oleaje",
       "Alerta en Rosarito por lluvias de 50 mm y alto oleaje",
-      "Impacto de mareas altas y alto oleaje en Rosarito",
-      "Protección Civil BC mantiene vigilancia en playas de Tijuana y Rosarito por alto oleaje"
+      "Impacto de mareas altas y alto oleaje en Rosarito"
+     ]
+    },
+    {
+     "termino": "danos",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Playas de Rosarito": 5,
+      "Ensenada": 1
+     },
+     "fuentes": {
+      "gn-df1d301d141c": 2,
+      "gn-208187d76ea7": 1,
+      "rosarito": 1,
+      "zeta": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2933353ce6f48280",
+      "474ad4f0e5062633",
+      "789898f0a84b1a25",
+      "9b53108f1b1ebe8a",
+      "d8952c14757a0efe"
+     ],
+     "ejemplos": [
+      "Evaluación de daños por lluvias en Playas de Rosarito reúne a autoridades federales y estatales",
+      "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito",
+      "Hotel Rosarito demolerá 75% de su muelle por daños del oleaje"
+     ]
+    },
+    {
+     "termino": "lluvias playas",
+     "n": 5,
+     "n_previo": 0,
+     "momento": 5,
+     "zonas": {
+      "Playas de Rosarito": 5
+     },
+     "fuentes": {
+      "rosarito": 4,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "3e88b1eb1536c5f6",
+      "80e0c0ddf94e162c",
+      "974fa36b57bfc88d",
+      "aa4c1affec8c4725",
+      "d8952c14757a0efe"
+     ],
+     "ejemplos": [
+      "Evaluación de daños por lluvias en Playas de Rosarito reúne a autoridades federales y estatales",
+      "Lluvias en Playas de Rosarito dejan 138 rescatados y cierres viales",
+      "Piden no salir de casa tras cinco días de alerta por lluvias en Playas de Rosarito"
      ]
     },
     {
@@ -3636,30 +3777,87 @@
      ]
     },
     {
-     "termino": "inundaciones",
-     "n": 4,
+     "termino": "refugios",
+     "n": 5,
      "n_previo": 0,
-     "momento": 4,
+     "momento": 5,
      "zonas": {
-      "Playas de Rosarito": 4,
-      "Tijuana": 2,
-      "Ensenada": 1
+      "Playas de Rosarito": 5,
+      "Tijuana": 2
      },
      "fuentes": {
-      "gn-31193328f8e2": 2,
-      "rosarito": 2
+      "rosarito": 3,
+      "gn-36bce513f849": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "049bf1a6c3fe2970",
+      "178c71a7174cf961",
+      "5963680fd65cac45",
+      "80e0c0ddf94e162c",
+      "d0fda0d9528b79f4"
+     ],
+     "ejemplos": [
+      "Refugios en Rosarito ofrecen médicos, vacunas y actas a damnificados",
+      "VIDEO.- Caen 2.05 pulgadas de lluvia (52 mm) en un día en Tijuana y Rosarito; hay 256 personas en refugios",
+      "Habilitan cinco refugios y despliegan operativo por lluvias en Playas de Rosarito"
+     ]
+    },
+    {
+     "termino": "inundaciones",
+     "n": 5,
+     "n_previo": 1,
+     "momento": 4,
+     "zonas": {
+      "Playas de Rosarito": 5,
+      "Tijuana": 3,
+      "Ensenada": 2
+     },
+     "fuentes": {
+      "gn-31193328f8e2": 3,
+      "gn-df1d301d141c": 1,
+      "rosarito": 1
      },
      "un_solo_medio": false,
      "notas": [
       "079f230d84fd0208",
       "53c3a1c60056c0a3",
-      "d48c68b869f6072f",
-      "e36d12398dbf2922"
+      "789898f0a84b1a25",
+      "e36d12398dbf2922",
+      "e644cc5d7f883569"
      ],
      "ejemplos": [
-      "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales",
-      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales",
-      "Cabildo de Rosarito aprueba préstamo de 30 mdp prevenir inundaciones"
+      "MILENIO. . 🚨 Las severas inundaciones causadas por el frente frío número 10 en Tijuana, Rosarito y Ensenada dejaron al menos tres fallecidos y la búsqueda de dos personas arrastradas por la corriente, en Baja California. 📺 #MILENIO22h con Alejandro Do",
+      "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito",
+      "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales"
+     ]
+    },
+    {
+     "termino": "dejan",
+     "n": 4,
+     "n_previo": 0,
+     "momento": 4,
+     "zonas": {
+      "Playas de Rosarito": 4,
+      "Tijuana": 1
+     },
+     "fuentes": {
+      "rosarito": 2,
+      "gn-208187d76ea7": 1,
+      "gn-df1d301d141c": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "3e88b1eb1536c5f6",
+      "789898f0a84b1a25",
+      "87b3ffae7c43fb7a",
+      "b02f2bfcd8341ca6"
+     ],
+     "ejemplos": [
+      "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito",
+      "Lluvias dejan 31 casas dañadas y 138 evacuados en Rosarito",
+      "Lluvias en Playas de Rosarito dejan 138 rescatados y cierres viales"
      ]
     },
     {
@@ -3690,34 +3888,6 @@
      ]
     },
     {
-     "termino": "redes",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
-     "zonas": {
-      "Playas de Rosarito": 4,
-      "Tijuana": 2,
-      "Ensenada": 1
-     },
-     "fuentes": {
-      "gn-31193328f8e2": 2,
-      "rosarito": 1,
-      "soltij": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "079f230d84fd0208",
-      "4311b27147a088eb",
-      "b1133a0f9b54ba7b",
-      "e36d12398dbf2922"
-     ],
-     "ejemplos": [
-      "🔴 Un hombre murió ahogado y varios automovilistas quedaron atrapados tras las severas inundaciones en Baja California. En Rosarito y Tijuana se registraron caídas de postes, derribo de estructuras y el rescate de personas atrapadas en vialidades inundadas. 📹 Redes Sociales",
-      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales",
-      "Denuncian en redes presunto uso político de Tarjeta Violeta en Playas de Rosarito"
-     ]
-    },
-    {
      "termino": "alerta",
      "n": 3,
      "n_previo": 0,
@@ -3742,177 +3912,30 @@
      ]
     },
     {
-     "termino": "alta",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "gn-3c0307ff8bbc": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "062e724dc1d8f9af",
-      "4cc17bbd5b8ddf11",
-      "97e7596a369d846d"
-     ],
-     "ejemplos": [
-      "Tráiler derriba cables de alta tensión y cierra bulevar Benito Juárez",
-      "Marea alta eleva el nivel del mar en Playas de Rosarito",
-      "Marea alta en Playas de Rosarito: video muestra el impresionante oleaje en la costa de Baja California"
-     ]
-    },
-    {
-     "termino": "cierran playas",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "gn-df1d301d141c": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "2933353ce6f48280",
-      "d48c68b869f6072f",
-      "f08ab7d295eb8976"
-     ],
-     "ejemplos": [
-      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
-      "Cierran Playas en Rosarito por Alto Oleaje; Reportan Daños a Comercios",
-      "Cierran playas en Rosarito tras inundaciones y caída de bardas por oleaje"
-     ]
-    },
-    {
-     "termino": "danos",
+     "termino": "muerto",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
      "zonas": {
       "Playas de Rosarito": 3,
+      "Tijuana": 2,
       "Ensenada": 1
      },
      "fuentes": {
       "gn-208187d76ea7": 1,
-      "gn-df1d301d141c": 1,
-      "zeta": 1
+      "gn-31193328f8e2": 1,
+      "gn-df1d301d141c": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "2933353ce6f48280",
-      "474ad4f0e5062633",
-      "9b53108f1b1ebe8a"
+      "079f230d84fd0208",
+      "789898f0a84b1a25",
+      "87b3ffae7c43fb7a"
      ],
      "ejemplos": [
-      "Hotel Rosarito demolerá 75% de su muelle por daños del oleaje",
-      "Alto oleaje deja daños estructurales y evacuaciones en Playas de Rosarito y Ensenada",
-      "Cierran Playas en Rosarito por Alto Oleaje; Reportan Daños a Comercios"
-     ]
-    },
-    {
-     "termino": "fuerte",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3,
-      "Tijuana": 1
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-cf84c1e7e819": 1,
-      "rosarito": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "077878b091ae70b0",
-      "9cf17d21e3e13fa2",
-      "a597e403df570f6c"
-     ],
-     "ejemplos": [
-      "¿Cómo estará el clima hoy en Playas de Rosarito y cuándo llueve fuerte?",
-      "Vigilan playas de Tijuana y Rosarito por fuerte oleaje",
-      "Fuerte oleaje arrastró arena a una vivienda en Rosarito"
-     ]
-    },
-    {
-     "termino": "lluvias playas",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "soltij": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "80e0c0ddf94e162c",
-      "974fa36b57bfc88d",
-      "aa4c1affec8c4725"
-     ],
-     "ejemplos": [
-      "Piden no salir de casa tras cinco días de alerta por lluvias en Playas de Rosarito",
-      "Muere hombre ahogado durante las lluvias en Playas de Rosarito",
-      "Habilitan cinco refugios y despliegan operativo por lluvias en Playas de Rosarito"
-     ]
-    },
-    {
-     "termino": "marea",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "gn-3c0307ff8bbc": 1,
-      "gn-8c7449ec9af7": 1,
-      "rosarito": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "062e724dc1d8f9af",
-      "4cc17bbd5b8ddf11",
-      "cc0d0d9fa41b4daa"
-     ],
-     "ejemplos": [
-      "¡El mar retrocedió! Reportan disminución en el nivel de la marea en playas de Rosarito hoy sábado",
-      "Marea alta eleva el nivel del mar en Playas de Rosarito",
-      "Marea alta en Playas de Rosarito: video muestra el impresionante oleaje en la costa de Baja California"
-     ]
-    },
-    {
-     "termino": "nivel",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3
-     },
-     "fuentes": {
-      "gn-8c7449ec9af7": 1,
-      "jornadabc": 1,
-      "rosarito": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "4cc17bbd5b8ddf11",
-      "cc0d0d9fa41b4daa",
-      "ec6d4c1a337f8dac"
-     ],
-     "ejemplos": [
-      "Rosarito eleva al máximo nivel de alertamiento por lluvias de El Niño",
-      "¡El mar retrocedió! Reportan disminución en el nivel de la marea en playas de Rosarito hoy sábado",
-      "Marea alta eleva el nivel del mar en Playas de Rosarito"
+      "Lluvias e Inundaciones en Baja California Dejan Deslaves, Daños y un Muerto en Rosarito",
+      "🚨 Fuertes lluvias dejaron un muerto, inundaciones y vehículos arrastrados por la corriente en Tijuana, Rosarito y Ensenada. Autoridades suspendieron clases presenciales en varios municipios de Baja California. 📹 Redes Sociales",
+      "Fuertes lluvias dejan un muerto en Rosarito y caos en Tijuana"
      ]
     },
     {
@@ -3969,31 +3992,6 @@
      ]
     },
     {
-     "termino": "refugios",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Playas de Rosarito": 3,
-      "Tijuana": 1
-     },
-     "fuentes": {
-      "rosarito": 2,
-      "soltij": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "178c71a7174cf961",
-      "5963680fd65cac45",
-      "80e0c0ddf94e162c"
-     ],
-     "ejemplos": [
-      "Habilitan cinco refugios y despliegan operativo por lluvias en Playas de Rosarito",
-      "Ubica los 5 refugios temporales en Rosarito ante lluvias",
-      "¿Dónde resguardarte de las lluvias? Consulta los refugios disponibles en Tijuana y Rosarito"
-     ]
-    },
-    {
      "termino": "retiran",
      "n": 3,
      "n_previo": 0,
@@ -4015,6 +4013,79 @@
       "Retiran basura acumulada en predio de colonia Lucio Blanco",
       "Oleaje elevado devuelve desechos en playas de Rosarito; retiran cuatro toneladas",
       "Retiran más de cien llantas de playa en Rosarito"
+     ]
+    },
+    {
+     "termino": "viviendas",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Playas de Rosarito": 3
+     },
+     "fuentes": {
+      "gn-208187d76ea7": 1,
+      "imparcial": 1,
+      "soltij": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "5cb2caf93a1b38d3",
+      "82333b88a3b66310",
+      "a799af997ba73739"
+     ],
+     "ejemplos": [
+      "Afecta marea alta a viviendas y negocios en costas de Rosarito",
+      "El mar invade restaurantes y viviendas en Popotla, Rosarito; Protección Civil activa alerta",
+      "Oleaje de hasta cinco metros atrae a curiosos en Rosarito; agua se aproxima a viviendas"
+     ]
+    },
+    {
+     "termino": "zonas",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "Playas de Rosarito": 3
+     },
+     "fuentes": {
+      "rosarito": 2,
+      "gn-71bdf47d1e88": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "0fe53b6760153abb",
+      "a2e692f4c81f502e",
+      "f1a59dbc388becc2"
+     ],
+     "ejemplos": [
+      "Supervisan zonas de alto riesgo y limpieza vial tras lluvias en Rosarito",
+      "Impuesto Predial 2027 Playas de Rosarito: reducen cobro en 74 zonas",
+      "Ayuntamiento de Rosarito contempla reducción de predial en 74 zonas"
+     ]
+    },
+    {
+     "termino": "casa",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "Playas de Rosarito": 3
+     },
+     "fuentes": {
+      "rosarito": 2,
+      "uniradio": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "337f104564ade042",
+      "9bc6b4713e853278",
+      "aa4c1affec8c4725"
+     ],
+     "ejemplos": [
+      "Deslave sepulta casa en Colinas del Sol; familia vive en su auto",
+      "Piden no salir de casa tras cinco días de alerta por lluvias en Playas de Rosarito",
+      "Gobierno de Rosarito exhorta a NO salir de casa ante las lluvias"
      ]
     },
     {
@@ -4044,8 +4115,8 @@
     {
      "termino": "playas",
      "n": 22,
-     "n_previo": 23,
-     "momento": -1,
+     "n_previo": 24,
+     "momento": -2,
      "zonas": {
       "Playas de Rosarito": 22,
       "Tijuana": 2,
@@ -4053,25 +4124,26 @@
      },
      "fuentes": {
       "rosarito": 10,
-      "soltij": 2,
-      "gn-208187d76ea7": 1,
-      "gn-3c0307ff8bbc": 1,
+      "gn-208187d76ea7": 2,
       "gn-8c7449ec9af7": 1,
       "gn-c1d6f8717505": 1,
       "gn-cf84c1e7e819": 1,
       "gn-da769adb9964": 1,
       "gn-df1d301d141c": 1,
+      "gn-f8497491006c": 1,
       "imparcial": 1,
+      "soltij": 1,
       "uniradio": 1,
       "zeta": 1
      },
      "un_solo_medio": false,
      "notas": [
       "0328d21260a5028e",
-      "062e724dc1d8f9af",
+      "06f67f1502da9df6",
       "2933353ce6f48280",
-      "4311b27147a088eb",
-      "4cc17bbd5b8ddf11",
+      "39a24bb5078ae189",
+      "3e88b1eb1536c5f6",
+      "6551238dc2b9fa27",
       "6e3a569c7a7fd9d5",
       "80e0c0ddf94e162c",
       "951985070f1cdcde",
@@ -4081,19 +4153,18 @@
       "9dda6b2dea16e417",
       "a597e403df570f6c",
       "aa4c1affec8c4725",
-      "b1133a0f9b54ba7b",
       "bd33d31bda840e97",
       "cc0d0d9fa41b4daa",
-      "d48c68b869f6072f",
+      "d8952c14757a0efe",
       "e1e5d105dd5a9dcb",
       "f08ab7d295eb8976",
       "f09f77edf9ac4b9a",
       "f1a59dbc388becc2"
      ],
      "ejemplos": [
-      "Cierran playas de Rosarito por oleaje y lluvias de El Niño",
-      "Piden no salir de casa tras cinco días de alerta por lluvias en Playas de Rosarito",
-      "Muere hombre ahogado durante las lluvias en Playas de Rosarito"
+      "Evaluación de daños por lluvias en Playas de Rosarito reúne a autoridades federales y estatales",
+      "Destaca Miguel Moreno Ávila en encuestas de Morena en Playas de Rosarito, el mejor evaluado en aspectos positivos",
+      "Lluvias en Playas de Rosarito dejan 138 rescatados y cierres viales"
      ]
     },
     {
@@ -4124,7 +4195,7 @@
    ]
   },
   "Tecate": {
-   "notas_ventana": 53,
+   "notas_ventana": 48,
    "minimo": 3,
    "temas": [
     {
@@ -4158,93 +4229,6 @@
       "Identifican zona de huachicol en Tecate donde se registró la agresión contra militares.",
       "Qué sabemos del choque del ejército con pobladores en Tecate que dejó 4 militares heridos",
       "Presuntos \"huachicoleros\" agredieron a militares en Tecate; un hombre murió en el lugar"
-     ]
-    },
-    {
-     "termino": "mujeres",
-     "n": 7,
-     "n_previo": 0,
-     "momento": 7,
-     "zonas": {
-      "Tecate": 7
-     },
-     "fuentes": {
-      "imparcial": 2,
-      "afn": 1,
-      "gn-208187d76ea7": 1,
-      "gn-291a95aaf8ce": 1,
-      "gn-dabf30bb2bce": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "15aea60e8323bfd0",
-      "18b88db6281a4b65",
-      "2f39518b8b864a77",
-      "515f29f50f37509b",
-      "6d299357c74c1bae",
-      "c1a1fbcdf388bd11",
-      "e13f9a34a1ff911c"
-     ],
-     "ejemplos": [
-      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
-      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate"
-     ]
-    },
-    {
-     "termino": "homicidios",
-     "n": 5,
-     "n_previo": 0,
-     "momento": 5,
-     "zonas": {
-      "Tecate": 5
-     },
-     "fuentes": {
-      "afn": 2,
-      "gn-250e3d3bf1ff": 1,
-      "gn-da769adb9964": 1,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "12a9ed59eb559f24",
-      "226ae62e57d765e3",
-      "515f29f50f37509b",
-      "613ea4fa9107824e",
-      "ff02f46915786450"
-     ],
-     "ejemplos": [
-      "Desarticulan célula del CJNG en Tecate; la relacionan con al menos 10 homicidios",
-      "Cae célula del CJNG en Tecate: detienen a presunto líder relacionado con 10 homicidios",
-      "Desarticulan célula del CJNG en Tecate; la ligan a 10 homicidios"
-     ]
-    },
-    {
-     "termino": "militar",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
-     "zonas": {
-      "Tecate": 4
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-dabf30bb2bce": 1,
-      "imparcial": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "515f29f50f37509b",
-      "6d299357c74c1bae",
-      "c1a1fbcdf388bd11",
-      "e13f9a34a1ff911c"
-     ],
-     "ejemplos": [
-      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de ex militar y un agente de AEI en Tecate",
-      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate"
      ]
     },
     {
@@ -4323,31 +4307,6 @@
      ]
     },
     {
-     "termino": "fase",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "Tecate": 3
-     },
-     "fuentes": {
-      "gn-36bce513f849": 1,
-      "gn-6327d1dd772f": 1,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "16b6e87564fba004",
-      "2e941e2890921368",
-      "723cea6a9623d1f0"
-     ],
-     "ejemplos": [
-      "Tecate Seguro reúne en su segunda fase a mandos de seguridad, Fiscalía, alcalde y regidores",
-      "Activan segunda fase del operativo Tecate Seguro",
-      "Tecate Pa’l Norte 2027 revela precios y fecha de venta para sus abonos en Fase 1"
-     ]
-    },
-    {
      "termino": "huachicoleros",
      "n": 3,
      "n_previo": 0,
@@ -4373,114 +4332,36 @@
      ]
     },
     {
-     "termino": "vinculan proceso mujeres",
+     "termino": "hombre",
      "n": 3,
-     "n_previo": 0,
-     "momento": 3,
+     "n_previo": 1,
+     "momento": 2,
      "zonas": {
-      "Tecate": 3
+      "Tecate": 3,
+      "Mexicali": 1
      },
      "fuentes": {
-      "gn-208187d76ea7": 1,
+      "afn": 1,
       "imparcial": 1,
       "lavoz": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "15aea60e8323bfd0",
-      "c1a1fbcdf388bd11",
-      "e13f9a34a1ff911c"
+      "9642cb081623d9cf",
+      "bd6f963c909a612f",
+      "cf241edc9b838450"
      ],
      "ejemplos": [
-      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de ex militar y un agente de AEI en Tecate"
-     ]
-    },
-    {
-     "termino": "homicidio",
-     "n": 4,
-     "n_previo": 2,
-     "momento": 2,
-     "zonas": {
-      "Tecate": 4
-     },
-     "fuentes": {
-      "gn-208187d76ea7": 1,
-      "gn-291a95aaf8ce": 1,
-      "gn-dabf30bb2bce": 1,
-      "lavoz": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "15aea60e8323bfd0",
-      "2f39518b8b864a77",
-      "6d299357c74c1bae",
-      "e13f9a34a1ff911c"
-     ],
-     "ejemplos": [
-      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de ex militar y un agente de AEI en Tecate",
-      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate"
-     ]
-    },
-    {
-     "termino": "prision",
-     "n": 3,
-     "n_previo": 2,
-     "momento": 1,
-     "zonas": {
-      "Tecate": 3
-     },
-     "fuentes": {
-      "gn-291a95aaf8ce": 1,
-      "gn-dabf30bb2bce": 1,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "18b88db6281a4b65",
-      "2f39518b8b864a77",
-      "6d299357c74c1bae"
-     ],
-     "ejemplos": [
-      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate",
-      "Dos mujeres en prisión por homicidio de ex militar y un policía estatal en Tecate",
-      "Dos mujeres en prisión por homicidio de exmilitar y un agente AEI, y privación ilegal de la libertad de tres personas en Tecate"
-     ]
-    },
-    {
-     "termino": "exmilitar",
-     "n": 4,
-     "n_previo": 4,
-     "momento": 0,
-     "zonas": {
-      "Tecate": 4
-     },
-     "fuentes": {
-      "gn-168efcf455f8": 1,
-      "gn-208187d76ea7": 1,
-      "gn-291a95aaf8ce": 1,
-      "imparcial": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "15aea60e8323bfd0",
-      "18b88db6281a4b65",
-      "2f39518b8b864a77",
-      "b5b92f57f988ea91"
-     ],
-     "ejemplos": [
-      "Madre e hija ordenaron asesinar a ministerial y exmilitar por rancho en Tecate",
-      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate",
-      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate"
+      "Detienen en Tecate a hombre buscado por feminicidio agravado",
+      "Presuntos \"huachicoleros\" agredieron a militares en Tecate; un hombre murió en el lugar",
+      "Muere hombre baleado tras presunto enfrentamiento con militares en la autopista Tecate-Mexicali; reportan agresión a soldados y ponchallantas"
      ]
     },
     {
      "termino": "presunto",
      "n": 3,
-     "n_previo": 3,
-     "momento": 0,
+     "n_previo": 1,
+     "momento": 2,
      "zonas": {
       "Tecate": 3,
       "Mexicali": 1
@@ -4505,8 +4386,8 @@
     {
      "termino": "asesinato",
      "n": 3,
-     "n_previo": 4,
-     "momento": -1,
+     "n_previo": 2,
+     "momento": 1,
      "zonas": {
       "Tecate": 3
      },
@@ -4525,11 +4406,60 @@
       "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
       "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate"
      ]
+    },
+    {
+     "termino": "exmilitar",
+     "n": 3,
+     "n_previo": 4,
+     "momento": -1,
+     "zonas": {
+      "Tecate": 3
+     },
+     "fuentes": {
+      "gn-168efcf455f8": 1,
+      "gn-208187d76ea7": 1,
+      "imparcial": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "15aea60e8323bfd0",
+      "18b88db6281a4b65",
+      "b5b92f57f988ea91"
+     ],
+     "ejemplos": [
+      "Madre e hija ordenaron asesinar a ministerial y exmilitar por rancho en Tecate",
+      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate",
+      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate"
+     ]
+    },
+    {
+     "termino": "agente",
+     "n": 3,
+     "n_previo": 8,
+     "momento": -5,
+     "zonas": {
+      "Tecate": 3
+     },
+     "fuentes": {
+      "imparcial": 2,
+      "gn-208187d76ea7": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "15aea60e8323bfd0",
+      "18b88db6281a4b65",
+      "c1a1fbcdf388bd11"
+     ],
+     "ejemplos": [
+      "Vinculan a proceso a dos mujeres por asesinato de agente y militar en Tecate",
+      "Envían a prisión preventiva a dos mujeres relacionadas con el asesinato de agente de la FGE y exmilitar en Tecate",
+      "Vinculan a proceso a dos mujeres por homicidio de exmilitar y agente de la AEI en Tecate"
+     ]
     }
    ]
   },
   "San Quintín": {
-   "notas_ventana": 31,
+   "notas_ventana": 29,
    "minimo": 3,
    "temas": [
     {
@@ -4560,39 +4490,6 @@
       "Revisan avances del Plan de Justicia para San Quintín; gestionan 28 transformadores para Monte Carmelo",
       "Productores agrícolas exigen ser incluidos en Plan de Justicia de San Quintín - La Voz de la Frontera",
       "Productores agrícolas exigen ser incluidos en Plan de Justicia de San Quintín"
-     ]
-    },
-    {
-     "termino": "vicente guerrero",
-     "n": 7,
-     "n_previo": 4,
-     "momento": 3,
-     "zonas": {
-      "San Quintín": 7
-     },
-     "fuentes": {
-      "elvigia": 1,
-      "gn-21162f094f51": 1,
-      "gn-2aaf697f6b1b": 1,
-      "gn-6b5a816b25da": 1,
-      "gn-84a2b69c8f15": 1,
-      "gn-8ee09012c4d0": 1,
-      "gn-ad785a88ce44": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "24dcdbb9007f161b",
-      "2ed238527f4857df",
-      "81a692760b077608",
-      "9d78e1c7872331de",
-      "a57e7121a8c69153",
-      "b5afd7081536e247",
-      "f7ea636eb4cf47a7"
-     ],
-     "ejemplos": [
-      "Reconoce Armando Martínez a primaria Vicente Guerrero en su 50 aniversario",
-      "Reconoce Armando Martínez a primaria Vicente Guerrero en su 50 aniversario",
-      "Roban otra vez Oxxo en Vicente Guerrero"
      ]
     },
     {
@@ -4695,6 +4592,31 @@
      ]
     },
     {
+     "termino": "clases",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
+     "zonas": {
+      "San Quintín": 3
+     },
+     "fuentes": {
+      "afn": 1,
+      "gn-6b7d3783657b": 1,
+      "gn-df1d301d141c": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "04f47984b11ee480",
+      "3f03371d51b6a509",
+      "54e3f15ddaafd2e4"
+     ],
+     "ejemplos": [
+      "Baja California reporta fallecidos y personas en búsqueda por lluvias; San Quintín suspende clases",
+      "Suspenden Clases para Mañana 3 de Diciembre en San Quintín por Lluvias",
+      "Suspenden clases presenciales en San Quintín, por pronóstico de lluvia el jueves"
+     ]
+    },
+    {
      "termino": "exigen",
      "n": 3,
      "n_previo": 0,
@@ -4718,40 +4640,62 @@
       "Productores agrícolas exigen ser incluidos en Plan de Justicia de San Quintín - La Voz de la Frontera",
       "Productores agrícolas exigen ser incluidos en Plan de Justicia de San Quintín"
      ]
+    },
+    {
+     "termino": "vicente guerrero",
+     "n": 5,
+     "n_previo": 6,
+     "momento": -1,
+     "zonas": {
+      "San Quintín": 5
+     },
+     "fuentes": {
+      "elvigia": 1,
+      "gn-21162f094f51": 1,
+      "gn-2aaf697f6b1b": 1,
+      "gn-6b5a816b25da": 1,
+      "gn-84a2b69c8f15": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "24dcdbb9007f161b",
+      "9d78e1c7872331de",
+      "a57e7121a8c69153",
+      "b5afd7081536e247",
+      "f7ea636eb4cf47a7"
+     ],
+     "ejemplos": [
+      "Reconoce Armando Martínez a primaria Vicente Guerrero en su 50 aniversario",
+      "Reconoce Armando Martínez a primaria Vicente Guerrero en su 50 aniversario",
+      "Roban otra vez Oxxo en Vicente Guerrero"
+     ]
     }
    ]
   },
   "San Felipe": {
-   "notas_ventana": 26,
+   "notas_ventana": 22,
    "minimo": 3,
    "temas": [
     {
      "termino": "malecon felipe",
-     "n": 9,
-     "n_previo": 0,
-     "momento": 9,
+     "n": 5,
+     "n_previo": 4,
+     "momento": 1,
      "zonas": {
-      "San Felipe": 9
+      "San Felipe": 5
      },
      "fuentes": {
-      "afn": 2,
-      "gn-53fe2da95fac": 1,
-      "gn-6327d1dd772f": 1,
+      "afn": 1,
       "gn-71bdf47d1e88": 1,
       "gn-c1d6f8717505": 1,
       "gn-da769adb9964": 1,
-      "gn-dc5a4d87b215": 1,
-      "imparcial": 1
+      "gn-dc5a4d87b215": 1
      },
      "un_solo_medio": false,
      "notas": [
       "04535b7648348b14",
-      "161ebeedf68c4431",
       "4a7efdfc65025457",
-      "65fbc71463cf7280",
-      "9e864b2fea6b3362",
       "adcff9aed0552763",
-      "d66c915eb9752ae5",
       "df1cd05ccee95323",
       "f5d7445f1e60b1b5"
      ],
@@ -4759,83 +4703,6 @@
       "Invertirán 60 millones en renovar el malecón de San Felipe",
       "Renovarán malecón de San Felipe con inversión de 60 millones de pesos",
       "Destinarán 60 millones de pesos a renovar el malecón de San Felipe"
-     ]
-    },
-    {
-     "termino": "renovar malecon felipe",
-     "n": 4,
-     "n_previo": 0,
-     "momento": 4,
-     "zonas": {
-      "San Felipe": 4
-     },
-     "fuentes": {
-      "afn": 1,
-      "gn-53fe2da95fac": 1,
-      "gn-da769adb9964": 1,
-      "gn-dc5a4d87b215": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "65fbc71463cf7280",
-      "9e864b2fea6b3362",
-      "adcff9aed0552763",
-      "f5d7445f1e60b1b5"
-     ],
-     "ejemplos": [
-      "Invertirán 60 millones en renovar el malecón de San Felipe",
-      "Destinarán 60 millones de pesos a renovar el malecón de San Felipe",
-      "Marina del Pilar invertirá 60 millones de pesos para renovar el malecón de San Felipe"
-     ]
-    },
-    {
-     "termino": "senderos turisticos felipe",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Felipe": 3
-     },
-     "fuentes": {
-      "gn-01e4fd06574f": 1,
-      "gn-c1d6f8717505": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "36be3096784aff16",
-      "82205ab5e6bc1d1c",
-      "95ef5ed4bd08ea36"
-     ],
-     "ejemplos": [
-      "Impulsan creación de una red de senderos turísticos en San Felipe",
-      "SECRETARÍA DE TURISMO DE BC IMPULSA EL DISEÑO DE LA RED DE SENDEROS TURÍSTICOS EN SAN FELIPE",
-      "Impulsa Secretaría de Turismo de Baja California el diseño de una red de senderos turísticos en San Felipe"
-     ]
-    },
-    {
-     "termino": "turismo",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Felipe": 3
-     },
-     "fuentes": {
-      "gn-01e4fd06574f": 1,
-      "gn-6327d1dd772f": 1,
-      "uniradio": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "161ebeedf68c4431",
-      "36be3096784aff16",
-      "82205ab5e6bc1d1c"
-     ],
-     "ejemplos": [
-      "SECRETARÍA DE TURISMO DE BC IMPULSA EL DISEÑO DE LA RED DE SENDEROS TURÍSTICOS EN SAN FELIPE",
-      "Impulsa Secretaría de Turismo de Baja California el diseño de una red de senderos turísticos en San Felipe",
-      "Renovarán el malecón de San Felipe para impulsar el turismo y el comercio"
      ]
     },
     {
@@ -4959,54 +4826,47 @@
     },
     {
      "termino": "felipe",
-     "n": 26,
-     "n_previo": 41,
-     "momento": -15,
+     "n": 22,
+     "n_previo": 45,
+     "momento": -23,
      "zonas": {
-      "San Felipe": 26,
-      "Mexicali": 1
+      "San Felipe": 22,
+      "Mexicali": 2
      },
      "fuentes": {
       "gn-13afd86dbb5f": 5,
-      "imparcial": 3,
-      "afn": 2,
       "gn-507c32aa93b3": 2,
       "gn-c1d6f8717505": 2,
       "gn-da769adb9964": 2,
+      "imparcial": 2,
+      "lavoz": 2,
+      "afn": 1,
       "bajanews": 1,
       "gn-01e4fd06574f": 1,
-      "gn-53fe2da95fac": 1,
-      "gn-6327d1dd772f": 1,
       "gn-71bdf47d1e88": 1,
       "gn-8c7449ec9af7": 1,
       "gn-dc5a4d87b215": 1,
-      "gn-df1d301d141c": 1,
-      "lavoz": 1,
-      "uniradio": 1
+      "gn-df1d301d141c": 1
      },
      "un_solo_medio": false,
      "notas": [
       "04535b7648348b14",
       "07ac990d992653aa",
-      "161ebeedf68c4431",
       "1a0d0d4da1d35b21",
       "3170328a463c6c30",
-      "36be3096784aff16",
       "44517767a1c9ca68",
       "46250e684d0db5e2",
       "4a7efdfc65025457",
       "59bfd029fea20b8b",
-      "65fbc71463cf7280",
       "77acdec8689c70d0",
       "82205ab5e6bc1d1c",
       "85af80dd429f23e7",
       "88f2aac92e9cfcb1",
       "95ef5ed4bd08ea36",
-      "9e864b2fea6b3362",
       "adcff9aed0552763",
       "b319b06a48efcec3",
+      "c2518bcc74f42f6f",
       "c8f63a356f92b263",
-      "d66c915eb9752ae5",
       "dbadfee1e85fe08e",
       "df1cd05ccee95323",
       "e57342aaefc9d666",
@@ -5014,64 +4874,34 @@
       "fd212e359564a0df"
      ],
      "ejemplos": [
+      "Pide alcalde de San Felipe que Mexicali se haga cargo de jubilados",
       "Muere Hombre en Ataque Armado en San Felipe, Guanajuato; Hay Otro Lesionado",
-      "Continúa suspensión de clases en cinco municipios de Baja California; Mexicali y San Felipe regresan a la normalidad",
-      "Registran sismo de magnitud 3.5 al noroeste de San Felipe, Baja California"
+      "Continúa suspensión de clases en cinco municipios de Baja California; Mexicali y San Felipe regresan a la normalidad"
      ]
     }
    ]
   },
   "San Diego": {
-   "notas_ventana": 178,
+   "notas_ventana": 177,
    "minimo": 3,
    "temas": [
     {
-     "termino": "beach",
+     "termino": "inundaciones",
      "n": 7,
-     "n_previo": 2,
-     "momento": 5,
+     "n_previo": 1,
+     "momento": 6,
      "zonas": {
       "San Diego": 7
      },
      "fuentes": {
-      "kpbs": 2,
+      "uniradio": 3,
       "timessd": 2,
-      "gn-4b075bf74df6": 1,
-      "gn-5bad11419dae": 1,
-      "inewsource": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "11ca2cbf9964a0af",
-      "265c9e0c565aa439",
-      "32fe77f428d69f36",
-      "74b6de38a4d4018a",
-      "b39a4074ca1924d3",
-      "bdeca361f2ff34ed",
-      "c49866ba2d41d03a"
-     ],
-     "ejemplos": [
-      "El Niño-charged tides washed away San Diego County beach access. A massive storm is next.",
-      "City releases new Ocean Beach Library designs ahead of 2027 construction",
-      "Beach Boys co-founder Mike Love dies aged 85"
-     ]
-    },
-    {
-     "termino": "inundaciones",
-     "n": 6,
-     "n_previo": 1,
-     "momento": 5,
-     "zonas": {
-      "San Diego": 6
-     },
-     "fuentes": {
-      "timessd": 2,
-      "uniradio": 2,
       "imparcial": 1,
       "kpbs": 1
      },
      "un_solo_medio": false,
      "notas": [
+      "097461335106112a",
       "15616be53b6eae8e",
       "42f9b41feeb71c8b",
       "66573d7f0921f0cc",
@@ -5081,33 +4911,8 @@
      ],
      "ejemplos": [
       "Lluvias provocan inundaciones y accidentes en carreteras de San Diego",
-      "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta",
-      "El condado de San Diego se encuentra en alerta por inundaciones debido a las fuertes lluvias y vientos intensos"
-     ]
-    },
-    {
-     "termino": "dies",
-     "n": 5,
-     "n_previo": 0,
-     "momento": 5,
-     "zonas": {
-      "San Diego": 5
-     },
-     "fuentes": {
-      "kpbs": 5
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "265c9e0c565aa439",
-      "2ca82a835a7a94a8",
-      "bdeca361f2ff34ed",
-      "d2093aad460fa807",
-      "f28aeedd1298140f"
-     ],
-     "ejemplos": [
-      "Legendary investor Warren Buffett dies",
-      "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-      "Beach Boys co-founder Mike Love dies aged 85"
+      "Evacúan a 44 caballos por inundaciones en el condado de San Diego",
+      "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta"
      ]
     },
     {
@@ -5137,44 +4942,46 @@
      ]
     },
     {
-     "termino": "black",
+     "termino": "park",
      "n": 5,
-     "n_previo": 2,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 5
-     },
-     "fuentes": {
-      "kpbs": 2,
-      "imparcial": 1,
-      "jornadabc": 1,
-      "timessd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "65a346a181eee8b0",
-      "9d353133be2158ed",
-      "b58309fb3460918d",
-      "f05adcab49078ead",
-      "fc90bc052190d133"
-     ],
-     "ejemplos": [
-      "Miles de compradores aprovechan el Black Friday en Las Americas de San Diego",
-      "Black Friday 2026: horarios y ofertas en tiendas de San Diego este viernes",
-      "Vatrer Power celebrates Black Friday with battery giveaways to power your next adventure"
-     ]
-    },
-    {
-     "termino": "border",
-     "n": 5,
-     "n_previo": 2,
-     "momento": 3,
+     "n_previo": 0,
+     "momento": 5,
      "zonas": {
       "San Diego": 5,
       "Tijuana": 2
      },
      "fuentes": {
-      "gn-5bad11419dae": 2,
+      "imparcial": 1,
+      "kpbs": 1,
+      "soltij": 1,
+      "timessd": 1,
+      "voiceofsd": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1beef9257a17db85",
+      "27bbdbddcc0189b9",
+      "339dea8f9631329a",
+      "558adf0e7324249d",
+      "bf6fe99e90a51434"
+     ],
+     "ejemplos": [
+      "Why Escondido’s Kit Carson Park Is Always So Fiercely Protected",
+      "El Museo de Arte de San Diego ofrecerá entrada gratuita durante December Nights en Balboa Park",
+      "Airbnb donates $250K to San Diego Park Foundation to keep Mission Bay bathrooms open"
+     ]
+    },
+    {
+     "termino": "border",
+     "n": 6,
+     "n_previo": 2,
+     "momento": 4,
+     "zonas": {
+      "San Diego": 6,
+      "Tijuana": 3
+     },
+     "fuentes": {
+      "gn-5bad11419dae": 3,
       "gn-152f8be9ac05": 1,
       "gn-24c820b4644d": 1,
       "gn-dc1580cd9943": 1
@@ -5183,26 +4990,27 @@
      "notas": [
       "1652dc99bc9da82d",
       "3b46545cb2744cd9",
+      "57edf79fd3ef25bf",
       "72c200834f28a132",
       "ae07d7420c0da126",
       "ebf7e043cf968493"
      ],
      "ejemplos": [
+      "Record-breaking storm turns deadly in San Diego-Tijuana border region",
       "CBP expands hours of operation for motorcycle entrance at the San Ysidro border crossing",
-      "Drone Incursions Fall to 493 on San Diego Border",
-      "Cartels increasingly using drones to surveil agents at San Diego-Tijuana border"
+      "Drone Incursions Fall to 493 on San Diego Border"
      ]
     },
     {
      "termino": "bill",
-     "n": 4,
+     "n": 5,
      "n_previo": 1,
-     "momento": 3,
+     "momento": 4,
      "zonas": {
-      "San Diego": 4
+      "San Diego": 5
      },
      "fuentes": {
-      "kpbs": 2,
+      "kpbs": 3,
       "inewsource": 1,
       "timessd": 1
      },
@@ -5210,17 +5018,74 @@
      "notas": [
       "1b42f3065ca4f395",
       "2210c48ae56e27fb",
+      "a4e16840ec44ddcd",
       "b0c86ba0ad4dd1d7",
       "d4386691524eeaab"
      ],
      "ejemplos": [
       "Peters, Issa vote to ease environmental restrictions, send bill to Trump's desk",
-      "San Diego delegation divided as House passes sweeping energy permitting bill",
-      "Bill allowing Epstein survivors to sue the Justice Department passes in the House"
+      "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "San Diego delegation divided as House passes sweeping energy permitting bill"
      ]
     },
     {
-     "termino": "flooding",
+     "termino": "storm",
+     "n": 4,
+     "n_previo": 0,
+     "momento": 4,
+     "zonas": {
+      "San Diego": 4,
+      "Tijuana": 1
+     },
+     "fuentes": {
+      "kpbs": 2,
+      "gn-5bad11419dae": 1,
+      "inewsource": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "2a1fd4cfbd809f1f",
+      "32fe77f428d69f36",
+      "57edf79fd3ef25bf",
+      "d94a0183b740b2d2"
+     ],
+     "ejemplos": [
+      "Steps taken to protect people experiencing homelessness in San Diego during big storm",
+      "Record-breaking storm turns deadly in San Diego-Tijuana border region",
+      "San Diego emergency crews made 11 water rescues from storm flooding"
+     ]
+    },
+    {
+     "termino": "beach",
+     "n": 6,
+     "n_previo": 3,
+     "momento": 3,
+     "zonas": {
+      "San Diego": 6
+     },
+     "fuentes": {
+      "kpbs": 2,
+      "timessd": 2,
+      "gn-4b075bf74df6": 1,
+      "inewsource": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "11ca2cbf9964a0af",
+      "265c9e0c565aa439",
+      "32fe77f428d69f36",
+      "74b6de38a4d4018a",
+      "b39a4074ca1924d3",
+      "bdeca361f2ff34ed"
+     ],
+     "ejemplos": [
+      "El Niño-charged tides washed away San Diego County beach access. A massive storm is next.",
+      "City releases new Ocean Beach Library designs ahead of 2027 construction",
+      "Beach Boys co-founder Mike Love dies aged 85"
+     ]
+    },
+    {
+     "termino": "dies",
      "n": 4,
      "n_previo": 1,
      "momento": 3,
@@ -5228,20 +5093,19 @@
       "San Diego": 4
      },
      "fuentes": {
-      "kpbs": 3,
-      "timessd": 1
+      "kpbs": 4
      },
-     "un_solo_medio": false,
+     "un_solo_medio": true,
      "notas": [
-      "a339ad2ffac48751",
-      "b24b9323d5b1f6ae",
-      "df6bb480b2a6ff54",
-      "f5a01a3d7fc58f17"
+      "265c9e0c565aa439",
+      "bdeca361f2ff34ed",
+      "d2093aad460fa807",
+      "f28aeedd1298140f"
      ],
      "ejemplos": [
-      "San Diego’s North County hit by heavy rains and winds, faces flooding",
-      "Southern California endures historic coastal flooding and devastating waves over Thanksgiving",
-      "Thanksgiving king tide paired with big waves produce limited flooding in San Diego"
+      "Legendary investor Warren Buffett dies",
+      "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+      "Beach Boys co-founder Mike Love dies aged 85"
      ]
     },
     {
@@ -5344,30 +5208,6 @@
      ]
     },
     {
-     "termino": "democratic",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "kpbs": 2,
-      "timessd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "00c15da8dfc51fd4",
-      "7d1f3c5e88b3045e",
-      "9d7684aea3c2f752"
-     ],
-     "ejemplos": [
-      "The San Diego County Democratic Party’s Central Committee voted, opposed the recall of Mayor Todd Gloria",
-      "New wave of Democratic attorneys general may reshape the justice system",
-      "San Diego Democratic Party formally opposes effort to recall Mayor Todd Gloria"
-     ]
-    },
-    {
      "termino": "diablos rojos",
      "n": 3,
      "n_previo": 0,
@@ -5391,30 +5231,6 @@
       "Diablos Rojos y Toros de Tijuana disputarán histórica serie en San Diego en 2027",
       "Toros de Tijuana regresan a San Diego: fechas y detalles de la “Serie Fiesta Mexicana” ante Diablos Rojos en Petco Park",
       "Toros de Tijuana y Diablos Rojos del México se enfrentarán en el Petco Park de San Diego en 2027"
-     ]
-    },
-    {
-     "termino": "earthquake",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "gn-13afd86dbb5f": 2,
-      "gn-4b075bf74df6": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "9cb1acfd499376d0",
-      "a40b75b78382e138",
-      "b39a4074ca1924d3"
-     ],
-     "ejemplos": [
-      "Was the magnitude 5.0 earthquake near Manhattan Beach felt in San Diego?",
-      "Light mag. 3.5 earthquake - San Diego County, California, on Wednesday, Nov 25, 2026, at 11:20 pm (GMT -8)",
-      "Weak mag. 2.8 earthquake - San Diego County, California, on Wednesday, Nov 25, 2026, at 11:23 pm (GMT -8)"
      ]
     },
     {
@@ -5490,29 +5306,6 @@
      ]
     },
     {
-     "termino": "mike",
-     "n": 3,
-     "n_previo": 0,
-     "momento": 3,
-     "zonas": {
-      "San Diego": 3
-     },
-     "fuentes": {
-      "kpbs": 3
-     },
-     "un_solo_medio": true,
-     "notas": [
-      "265c9e0c565aa439",
-      "bdeca361f2ff34ed",
-      "f220ebf9a5bac3cf"
-     ],
-     "ejemplos": [
-      "Beach Boys co-founder Mike Love dies aged 85",
-      "Beach Boys co-founder Mike Love dies",
-      "Steelers cut Aaron Rodgers after the QB rips coach Mike McCarthy on TV"
-     ]
-    },
-    {
      "termino": "republicans",
      "n": 3,
      "n_previo": 0,
@@ -5536,7 +5329,7 @@
      ]
     },
     {
-     "termino": "shop",
+     "termino": "supreme court",
      "n": 3,
      "n_previo": 0,
      "momento": 3,
@@ -5544,101 +5337,66 @@
       "San Diego": 3
      },
      "fuentes": {
-      "timessd": 3
+      "kpbs": 3
      },
      "un_solo_medio": true,
      "notas": [
-      "11ca2cbf9964a0af",
-      "1606f4db92c020bf",
-      "cb43170a90206365"
+      "1acc517497a40a04",
+      "41cdafab36713fc0",
+      "b3079bd2c49b5fc7"
      ],
      "ejemplos": [
-      "Want to avoid holiday cyberscams? This city website can help you shop safely",
-      "Shop Small Saturday and play OBeachy Bingo through December in Ocean Beach",
-      "Think big, shop small: San Diego County guide to Small Business Saturday and Museum Store Sunday"
+      "In Supreme Court gun case arguments, no slam dunk for either side",
+      "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+      "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it"
      ]
     },
     {
-     "termino": "holiday",
-     "n": 7,
-     "n_previo": 5,
-     "momento": 2,
+     "termino": "vientos",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
      "zonas": {
-      "San Diego": 7
+      "San Diego": 3
      },
      "fuentes": {
-      "timessd": 4,
-      "kpbs": 3
+      "timessd": 2,
+      "uniradio": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "1606f4db92c020bf",
-      "39c0a01ce818faaf",
-      "506cc2fe821543b6",
-      "65a346a181eee8b0",
-      "66ded1a971bbc1c2",
-      "684ea23d2900fae5",
-      "81b24bba23cbb770"
+      "15616be53b6eae8e",
+      "42f9b41feeb71c8b",
+      "a83793c0d344037d"
      ],
      "ejemplos": [
-      "Holiday cybersecurity tips offered by city of San Diego",
-      "Want to avoid holiday cyberscams? This city website can help you shop safely",
-      "Grossmont Center open for holiday shoppers while owner plans new dining options"
+      "Condado de San Diego sufre inundaciones y fuertes vientos. Sigue el estado de alerta",
+      "El condado de San Diego se encuentra en alerta por inundaciones debido a las fuertes lluvias y vientos intensos",
+      "Pronostican fuertes lluvias, vientos y riesgo de inundaciones en San Diego"
      ]
     },
     {
-     "termino": "padres",
-     "n": 6,
-     "n_previo": 4,
-     "momento": 2,
+     "termino": "vote",
+     "n": 3,
+     "n_previo": 0,
+     "momento": 3,
      "zonas": {
-      "San Diego": 6
+      "San Diego": 3
      },
      "fuentes": {
-      "imparcial": 2,
-      "soltij": 2,
-      "timessd": 2
+      "kpbs": 2,
+      "inewsource": 1
      },
      "un_solo_medio": false,
      "notas": [
-      "0ab252fd9622a314",
-      "668547299f9a398d",
-      "88045ec7b1d7a036",
-      "8818de487c807170",
-      "9910788f187cc51d",
-      "bd73b67ed02b64f2"
+      "a4e16840ec44ddcd",
+      "ce0da60c28805dad",
+      "d4386691524eeaab"
      ],
      "ejemplos": [
-      "With lockout pending, Padres new owners put financial stamp on team with flurry of moves",
-      "Los Padres de San Diego presentaron a Seiya Suzuki como juego jugador de la organización",
-      "Los Padres de San Diego invirtieron, en una sola noche, más de 300 millones de dólares en jugadores libres"
-     ]
-    },
-    {
-     "termino": "says",
-     "n": 5,
-     "n_previo": 3,
-     "momento": 2,
-     "zonas": {
-      "San Diego": 5
-     },
-     "fuentes": {
-      "kpbs": 3,
-      "gn-261bc6de605e": 1,
-      "voiceofsd": 1
-     },
-     "un_solo_medio": false,
-     "notas": [
-      "3faea6971a92f6b1",
-      "40270cd368185c03",
-      "6703eb66d149ce61",
-      "8ae465a65a978f71",
-      "c7e76b64ef2b7b86"
-     ],
-     "ejemplos": [
-      "Is it safe to go in the ocean in San Diego after the rain? Not for 72 hours, the county says",
-      "Chula Vista Mayor Says Union Leader Bragged City Officials Were ‘In His Pocket’",
-      "College Board says hackers likely used AI to access student accounts"
+      "Peters, Issa vote to ease environmental restrictions, send bill to Trump's desk",
+      "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "Spaniards vote in contentious election that could see far-right gains"
      ]
     },
     {
@@ -5664,6 +5422,101 @@
       "A library door broke and the community hoped for a quick fix. They’re still waiting six months later",
       "It’s No Longer DeMaio vs. Republicans; DeMaio Is the SD GOP But Still They Beef",
       "Beef Week: Republicans Are Still Fighting Carl DeMaio"
+     ]
+    },
+    {
+     "termino": "following",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "kpbs": 3
+     },
+     "un_solo_medio": true,
+     "notas": [
+      "1555ad862f0f0971",
+      "6703eb66d149ce61",
+      "733bcd994eafb047"
+     ],
+     "ejemplos": [
+      "Aftershocks expected to continue following California's earthquakes, authorities say",
+      "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "EPA says initial tests show no toxic lead contamination in Iowa following detonation"
+     ]
+    },
+    {
+     "termino": "house",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "kpbs": 2,
+      "timessd": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "1b42f3065ca4f395",
+      "2210c48ae56e27fb",
+      "b0c86ba0ad4dd1d7"
+     ],
+     "ejemplos": [
+      "San Diego delegation divided as House passes sweeping energy permitting bill",
+      "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+      "House sends sweeping permitting bill that's split environmentalists to Trump's desk"
+     ]
+    },
+    {
+     "termino": "making",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "kpbs": 2,
+      "timessd": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "ab82545b69166eb0",
+      "da6d56626e02be34",
+      "f2ac578f6c463673"
+     ],
+     "ejemplos": [
+      "San Diego planners are making way for nearly 500 new homes at the Midway post office site",
+      "These identical twins are making history, with one replacing the other in Congress",
+      "The jewels of Route 66: Neon signs are making a comeback"
+     ]
+    },
+    {
+     "termino": "ocean",
+     "n": 3,
+     "n_previo": 1,
+     "momento": 2,
+     "zonas": {
+      "San Diego": 3
+     },
+     "fuentes": {
+      "timessd": 2,
+      "gn-261bc6de605e": 1
+     },
+     "un_solo_medio": false,
+     "notas": [
+      "11ca2cbf9964a0af",
+      "74b6de38a4d4018a",
+      "8ae465a65a978f71"
+     ],
+     "ejemplos": [
+      "Is it safe to go in the ocean in San Diego after the rain? Not for 72 hours, the county says",
+      "City releases new Ocean Beach Library designs ahead of 2027 construction",
+      "Shop Small Saturday and play OBeachy Bingo through December in Ocean Beach"
      ]
     }
    ]
