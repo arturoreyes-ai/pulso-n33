@@ -1,83 +1,78 @@
 {
  "esquema": 1,
- "generado": "2026-12-03T07:34:24+00:00",
+ "generado": "2026-12-04T08:23:20+00:00",
  "plataforma": "tiktok",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 13599,
- "posts_vigentes": 2351,
- "opinion": 11920,
- "repetidos": 1029,
- "reacciones": 1134,
+ "comentarios_vigentes": 11705,
+ "posts_vigentes": 2017,
+ "opinion": 10296,
+ "repetidos": 827,
+ "reacciones": 974,
  "por_zona": {
-  "Ensenada": 189,
-  "Mexicali": 539,
-  "Playas de Rosarito": 65,
-  "San Diego": 923,
-  "San Felipe": 25,
+  "Ensenada": 154,
+  "Mexicali": 468,
+  "Playas de Rosarito": 58,
+  "San Diego": 803,
+  "San Felipe": 15,
   "Tecate": 2,
-  "Tijuana": 1650,
-  "estatal": 30,
-  "internacional": 4579,
-  "nacional": 5597
+  "Tijuana": 1483,
+  "estatal": 29,
+  "internacional": 4013,
+  "nacional": 4680
  },
  "por_cuenta": {
-  "tk_aztecanoticias": 1168,
-  "tk_bbcmundo": 240,
-  "tk_cnnee": 305,
-  "tk_dwespanol": 578,
-  "tk_ensenada_noticias": 373,
-  "tk_heraldo": 983,
-  "tk_latinus": 1443,
-  "tk_mexicali_noticias": 651,
-  "tk_mexico_noticias": 2094,
-  "tk_mundo_noticias": 898,
-  "tk_nmas": 1044,
-  "tk_rosarito_noticias": 231,
-  "tk_rubro_clima": 73,
-  "tk_rubro_deportes": 42,
-  "tk_rubro_espectaculos": 72,
-  "tk_rubro_seguridad": 38,
-  "tk_rubro_turismo": 57,
-  "tk_sandiego_news": 499,
-  "tk_sandiego_noticias": 450,
-  "tk_telemundo": 1126,
-  "tk_tijuana_noticias": 1234
+  "tk_aztecanoticias": 989,
+  "tk_bbcmundo": 196,
+  "tk_cnnee": 259,
+  "tk_dwespanol": 510,
+  "tk_ensenada_noticias": 350,
+  "tk_heraldo": 853,
+  "tk_latinus": 1216,
+  "tk_mexicali_noticias": 567,
+  "tk_mexico_noticias": 1745,
+  "tk_mundo_noticias": 768,
+  "tk_nmas": 909,
+  "tk_rosarito_noticias": 220,
+  "tk_rubro_clima": 63,
+  "tk_rubro_deportes": 38,
+  "tk_rubro_espectaculos": 63,
+  "tk_rubro_seguridad": 37,
+  "tk_rubro_turismo": 45,
+  "tk_sandiego_news": 409,
+  "tk_sandiego_noticias": 403,
+  "tk_telemundo": 982,
+  "tk_tijuana_noticias": 1083
  },
  "por_idioma": {
-  "en": 499,
-  "es": 13100
+  "en": 409,
+  "es": 11296
  },
  "por_tema": [
   {
-   "tema": "agua",
-   "comentarios": 80,
-   "posts": 64
+   "tema": "lluvia",
+   "comentarios": 18,
+   "posts": 15
   },
   {
    "tema": "clases",
-   "comentarios": 19,
-   "posts": 16
+   "comentarios": 17,
+   "posts": 14
   },
   {
    "tema": "deja",
-   "comentarios": 16,
-   "posts": 16
+   "comentarios": 14,
+   "posts": 14
+  },
+  {
+   "tema": "sanchez",
+   "comentarios": 11,
+   "posts": 9
   },
   {
    "tema": "emergencia",
-   "comentarios": 16,
-   "posts": 12
-  },
-  {
-   "tema": "evitar",
-   "comentarios": 12,
-   "posts": 12
-  },
-  {
-   "tema": "tormenta",
-   "comentarios": 11,
-   "posts": 8
+   "comentarios": 10,
+   "posts": 7
   },
   {
    "tema": "lluvias",
@@ -90,19 +85,19 @@
    "posts": 6
   },
   {
-   "tema": "congreso",
-   "comentarios": 6,
-   "posts": 6
-  },
-  {
-   "tema": "proteccion civil",
-   "comentarios": 5,
-   "posts": 4
-  },
-  {
    "tema": "exigen",
    "comentarios": 4,
    "posts": 4
+  },
+  {
+   "tema": "viviendas",
+   "comentarios": 4,
+   "posts": 3
+  },
+  {
+   "tema": "bulevar",
+   "comentarios": 3,
+   "posts": 3
   },
   {
    "tema": "casetas",
@@ -120,22 +115,32 @@
    "posts": 3
   },
   {
-   "tema": "pagos",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
    "tema": "vientos",
    "comentarios": 3,
    "posts": 2
+  },
+  {
+   "tema": "discapacidad",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "ingresos",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "retiran",
+   "comentarios": 1,
+   "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 1281,
-  "negativo": 5325,
-  "neutral": 4842,
+  "positivo": 1104,
+  "negativo": 4649,
+  "neutral": 4157,
   "sin_clasificar": 0,
-  "sin_modelo_idioma": 472,
+  "sin_modelo_idioma": 386,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
   "metodo": "modelo"
  },

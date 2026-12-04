@@ -1,50 +1,45 @@
 {
  "esquema": 1,
- "generado": "2026-12-03T07:34:29+00:00",
+ "generado": "2026-12-04T08:23:24+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2293,
- "posts_vigentes": 345,
- "opinion": 2035,
- "repetidos": 160,
- "reacciones": 229,
+ "comentarios_vigentes": 2016,
+ "posts_vigentes": 297,
+ "opinion": 1799,
+ "repetidos": 124,
+ "reacciones": 192,
  "por_zona": {
-  "Ensenada": 4,
+  "Ensenada": 3,
   "Mexicali": 35,
   "Playas de Rosarito": 7,
   "San Diego": 25,
-  "Tecate": 32,
-  "Tijuana": 792,
-  "estatal": 1108,
-  "internacional": 84,
-  "nacional": 206
+  "Tecate": 29,
+  "Tijuana": 698,
+  "estatal": 978,
+  "internacional": 68,
+  "nacional": 173
  },
  "por_cuenta": {
-  "aztecabc_fb": 106,
-  "blanconegro_fb": 880,
-  "blancorojo_fb": 665,
-  "ndtijuana_fb": 617,
-  "psn_fb": 25
+  "aztecabc_fb": 90,
+  "blanconegro_fb": 758,
+  "blancorojo_fb": 619,
+  "ndtijuana_fb": 529,
+  "psn_fb": 20
  },
  "por_idioma": {
-  "es": 2293
+  "es": 2016
  },
  "por_tema": [
   {
-   "tema": "agua",
-   "comentarios": 12,
-   "posts": 10
+   "tema": "sanchez",
+   "comentarios": 16,
+   "posts": 8
   },
   {
-   "tema": "deja",
-   "comentarios": 5,
-   "posts": 5
-  },
-  {
-   "tema": "emergencia",
-   "comentarios": 5,
-   "posts": 5
+   "tema": "lluvia",
+   "comentarios": 7,
+   "posts": 6
   },
   {
    "tema": "fuertes",
@@ -52,8 +47,13 @@
    "posts": 4
   },
   {
-   "tema": "tormenta",
-   "comentarios": 4,
+   "tema": "bulevar",
+   "comentarios": 3,
+   "posts": 3
+  },
+  {
+   "tema": "deja",
+   "comentarios": 3,
    "posts": 3
   },
   {
@@ -67,12 +67,7 @@
    "posts": 2
   },
   {
-   "tema": "congreso",
-   "comentarios": 2,
-   "posts": 1
-  },
-  {
-   "tema": "pagos",
+   "tema": "emergencia",
    "comentarios": 2,
    "posts": 2
   },
@@ -82,7 +77,7 @@
    "posts": 1
   },
   {
-   "tema": "evitar",
+   "tema": "discapacidad",
    "comentarios": 1,
    "posts": 1
   },
@@ -93,9 +88,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 258,
-  "negativo": 978,
-  "neutral": 799,
+  "positivo": 227,
+  "negativo": 879,
+  "neutral": 693,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
