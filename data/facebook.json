@@ -1,40 +1,49 @@
 {
  "esquema": 1,
- "generado": "2026-12-04T21:14:37+00:00",
+ "generado": "2026-12-05T08:24:44+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2016,
- "posts_vigentes": 297,
- "opinion": 1799,
- "repetidos": 124,
- "reacciones": 192,
+ "comentarios_vigentes": 1832,
+ "posts_vigentes": 269,
+ "opinion": 1632,
+ "repetidos": 107,
+ "reacciones": 177,
  "por_zona": {
   "Ensenada": 3,
-  "Mexicali": 35,
-  "Playas de Rosarito": 7,
+  "Mexicali": 17,
   "San Diego": 25,
   "Tecate": 29,
-  "Tijuana": 698,
-  "estatal": 978,
-  "internacional": 68,
-  "nacional": 173
+  "Tijuana": 666,
+  "estatal": 897,
+  "internacional": 50,
+  "nacional": 145
  },
  "por_cuenta": {
-  "aztecabc_fb": 90,
-  "blanconegro_fb": 758,
-  "blancorojo_fb": 619,
-  "ndtijuana_fb": 529,
+  "aztecabc_fb": 85,
+  "blanconegro_fb": 686,
+  "blancorojo_fb": 567,
+  "ndtijuana_fb": 474,
   "psn_fb": 20
  },
  "por_idioma": {
-  "es": 2016
+  "es": 1832
  },
  "por_tema": [
+  {
+   "tema": "familia",
+   "comentarios": 22,
+   "posts": 20
+  },
   {
    "tema": "sanchez",
    "comentarios": 16,
    "posts": 8
+  },
+  {
+   "tema": "padres",
+   "comentarios": 13,
+   "posts": 10
   },
   {
    "tema": "agua",
@@ -47,17 +56,22 @@
    "posts": 6
   },
   {
-   "tema": "fuertes",
-   "comentarios": 5,
+   "tema": "zona",
+   "comentarios": 6,
+   "posts": 6
+  },
+  {
+   "tema": "muertos",
+   "comentarios": 4,
    "posts": 4
   },
   {
-   "tema": "bulevar",
+   "tema": "deja",
    "comentarios": 3,
    "posts": 3
   },
   {
-   "tema": "deja",
+   "tema": "fuertes",
    "comentarios": 3,
    "posts": 3
   },
@@ -67,9 +81,19 @@
    "posts": 3
   },
   {
+   "tema": "tres",
+   "comentarios": 3,
+   "posts": 3
+  },
+  {
    "tema": "clases",
    "comentarios": 2,
    "posts": 2
+  },
+  {
+   "tema": "congreso",
+   "comentarios": 2,
+   "posts": 1
   },
   {
    "tema": "emergencia",
@@ -77,7 +101,7 @@
    "posts": 2
   },
   {
-   "tema": "discapacidad",
+   "tema": "frio",
    "comentarios": 1,
    "posts": 1
   },
@@ -88,9 +112,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 227,
-  "negativo": 879,
-  "neutral": 693,
+  "positivo": 205,
+  "negativo": 792,
+  "neutral": 635,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",

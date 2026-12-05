@@ -1,79 +1,104 @@
 {
  "esquema": 1,
- "generado": "2026-12-04T21:14:29+00:00",
+ "generado": "2026-12-05T08:24:35+00:00",
  "plataforma": "instagram",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 13004,
- "posts_vigentes": 1106,
- "opinion": 10684,
- "repetidos": 906,
- "reacciones": 2300,
+ "comentarios_vigentes": 12031,
+ "posts_vigentes": 1020,
+ "opinion": 9946,
+ "repetidos": 796,
+ "reacciones": 2069,
  "por_zona": {
-  "Ensenada": 140,
-  "Mexicali": 325,
-  "San Diego": 497,
-  "Tijuana": 1778,
+  "Ensenada": 132,
+  "Mexicali": 281,
+  "San Diego": 466,
+  "Tijuana": 1655,
   "estatal": 19,
-  "internacional": 7593,
-  "nacional": 2652
+  "internacional": 6900,
+  "nacional": 2578
  },
  "por_cuenta": {
   "afn_ig": 42,
-  "aztecanoticias_ig": 677,
-  "bbcmundo_ig": 1845,
-  "canal66_ig": 180,
-  "cnnee_ig": 1826,
-  "dwespanol_ig": 1330,
+  "aztecanoticias_ig": 647,
+  "bbcmundo_ig": 1703,
+  "canal66_ig": 140,
+  "cnnee_ig": 1687,
+  "dwespanol_ig": 1169,
   "elensenadense_ig": 2,
-  "elmexicano_ig": 51,
-  "eltijuanense_ig": 184,
+  "elmexicano_ig": 41,
+  "eltijuanense_ig": 180,
   "elvigia_ig": 4,
   "ensenadadigna_ig": 126,
-  "frontera_ig": 110,
-  "ksdy50_ig": 21,
+  "frontera_ig": 104,
+  "ksdy50_ig": 18,
   "lacronica_ig": 46,
-  "latinus_ig": 1694,
-  "lavoz_ig": 43,
+  "latinus_ig": 1632,
+  "lavoz_ig": 39,
   "mexicali686_ig": 50,
-  "nmas_ig": 1100,
+  "nmas_ig": 1017,
   "noticiasmxl_ig": 41,
-  "sd619_ig": 351,
-  "siempre_ig": 365,
+  "sd619_ig": 329,
+  "siempre_ig": 325,
   "sintesis_ig": 31,
   "soltij_ig": 24,
-  "telemundo_ig": 1869,
+  "telemundo_ig": 1717,
   "tijuanainforma_ig": 72,
-  "tjnoticias_ig": 570,
-  "tjpublica_ig": 94,
+  "tjnoticias_ig": 507,
+  "tjpublica_ig": 88,
   "uniradio_ig": 7,
-  "univisionsd_ig": 125,
+  "univisionsd_ig": 119,
   "zeta_ig": 124
  },
  "por_idioma": {
-  "en": 351,
-  "es": 12653
+  "en": 329,
+  "es": 11702
  },
  "por_tema": [
   {
+   "tema": "familia",
+   "comentarios": 76,
+   "posts": 66
+  },
+  {
    "tema": "agua",
-   "comentarios": 67,
-   "posts": 54
+   "comentarios": 63,
+   "posts": 50
   },
   {
    "tema": "deja",
-   "comentarios": 33,
-   "posts": 29
+   "comentarios": 32,
+   "posts": 28
+  },
+  {
+   "tema": "padres",
+   "comentarios": 24,
+   "posts": 19
+  },
+  {
+   "tema": "zona",
+   "comentarios": 22,
+   "posts": 19
+  },
+  {
+   "tema": "tres",
+   "comentarios": 17,
+   "posts": 17
   },
   {
    "tema": "lluvia",
-   "comentarios": 17,
-   "posts": 11
+   "comentarios": 16,
+   "posts": 10
   },
   {
-   "tema": "discapacidad",
-   "comentarios": 11,
-   "posts": 7
+   "tema": "muertos",
+   "comentarios": 10,
+   "posts": 9
+  },
+  {
+   "tema": "congreso",
+   "comentarios": 9,
+   "posts": 9
   },
   {
    "tema": "fuertes",
@@ -96,22 +121,17 @@
    "posts": 7
   },
   {
+   "tema": "frio",
+   "comentarios": 4,
+   "posts": 3
+  },
+  {
    "tema": "inundaciones",
    "comentarios": 4,
    "posts": 4
   },
   {
-   "tema": "casetas",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
    "tema": "clases",
-   "comentarios": 3,
-   "posts": 2
-  },
-  {
-   "tema": "exigen",
    "comentarios": 3,
    "posts": 2
   },
@@ -129,19 +149,14 @@
    "tema": "viviendas",
    "comentarios": 2,
    "posts": 2
-  },
-  {
-   "tema": "retiran",
-   "comentarios": 1,
-   "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 1268,
-  "negativo": 5324,
-  "neutral": 3764,
+  "positivo": 1154,
+  "negativo": 4997,
+  "neutral": 3487,
   "sin_clasificar": 0,
-  "sin_modelo_idioma": 328,
+  "sin_modelo_idioma": 308,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
   "metodo": "modelo"
  },
