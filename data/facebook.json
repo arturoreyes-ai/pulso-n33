@@ -1,54 +1,44 @@
 {
  "esquema": 1,
- "generado": "2026-12-05T20:49:12+00:00",
+ "generado": "2026-12-06T07:54:47+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 1832,
- "posts_vigentes": 269,
- "opinion": 1632,
- "repetidos": 107,
- "reacciones": 177,
+ "comentarios_vigentes": 1582,
+ "posts_vigentes": 231,
+ "opinion": 1407,
+ "repetidos": 91,
+ "reacciones": 158,
  "por_zona": {
   "Ensenada": 3,
   "Mexicali": 17,
-  "San Diego": 25,
-  "Tecate": 29,
-  "Tijuana": 666,
-  "estatal": 897,
-  "internacional": 50,
+  "San Diego": 6,
+  "Tecate": 16,
+  "Tijuana": 552,
+  "estatal": 825,
+  "internacional": 18,
   "nacional": 145
  },
  "por_cuenta": {
-  "aztecabc_fb": 85,
-  "blanconegro_fb": 686,
-  "blancorojo_fb": 567,
-  "ndtijuana_fb": 474,
-  "psn_fb": 20
+  "aztecabc_fb": 70,
+  "blanconegro_fb": 574,
+  "blancorojo_fb": 540,
+  "ndtijuana_fb": 382,
+  "psn_fb": 16
  },
  "por_idioma": {
-  "es": 1832
+  "es": 1582
  },
  "por_tema": [
   {
-   "tema": "familia",
-   "comentarios": 22,
-   "posts": 20
-  },
-  {
-   "tema": "sanchez",
-   "comentarios": 16,
-   "posts": 8
-  },
-  {
-   "tema": "padres",
-   "comentarios": 13,
-   "posts": 10
-  },
-  {
    "tema": "agua",
-   "comentarios": 10,
-   "posts": 8
+   "comentarios": 8,
+   "posts": 6
+  },
+  {
+   "tema": "servicio",
+   "comentarios": 8,
+   "posts": 6
   },
   {
    "tema": "lluvia",
@@ -56,13 +46,18 @@
    "posts": 6
   },
   {
-   "tema": "zona",
+   "tema": "colonias",
    "comentarios": 6,
-   "posts": 6
+   "posts": 5
   },
   {
-   "tema": "deja",
-   "comentarios": 3,
+   "tema": "zona",
+   "comentarios": 5,
+   "posts": 5
+  },
+  {
+   "tema": "alcaldesa",
+   "comentarios": 4,
    "posts": 3
   },
   {
@@ -76,7 +71,7 @@
    "posts": 3
   },
   {
-   "tema": "tres",
+   "tema": "muertos",
    "comentarios": 3,
    "posts": 3
   },
@@ -86,17 +81,12 @@
    "posts": 2
   },
   {
-   "tema": "congreso",
-   "comentarios": 2,
-   "posts": 1
-  },
-  {
    "tema": "emergencia",
    "comentarios": 2,
    "posts": 2
   },
   {
-   "tema": "frio",
+   "tema": "inundacion",
    "comentarios": 1,
    "posts": 1
   },
@@ -106,15 +96,20 @@
    "posts": 1
   },
   {
-   "tema": "riesgo",
+   "tema": "medicos",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "nunez",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 205,
-  "negativo": 792,
-  "neutral": 635,
+  "positivo": 182,
+  "negativo": 677,
+  "neutral": 548,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
