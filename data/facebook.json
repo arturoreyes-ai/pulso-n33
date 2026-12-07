@@ -1,39 +1,43 @@
 {
  "esquema": 1,
- "generado": "2026-12-06T21:07:27+00:00",
+ "generado": "2026-12-07T08:28:33+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 1582,
- "posts_vigentes": 231,
- "opinion": 1407,
- "repetidos": 91,
- "reacciones": 158,
+ "comentarios_vigentes": 1427,
+ "posts_vigentes": 205,
+ "opinion": 1263,
+ "repetidos": 84,
+ "reacciones": 147,
  "por_zona": {
-  "Ensenada": 3,
   "Mexicali": 17,
   "San Diego": 6,
   "Tecate": 16,
-  "Tijuana": 552,
-  "estatal": 825,
-  "internacional": 18,
-  "nacional": 145
+  "Tijuana": 501,
+  "estatal": 737,
+  "internacional": 15,
+  "nacional": 135
  },
  "por_cuenta": {
-  "aztecabc_fb": 70,
-  "blanconegro_fb": 574,
-  "blancorojo_fb": 540,
-  "ndtijuana_fb": 382,
-  "psn_fb": 16
+  "aztecabc_fb": 60,
+  "blanconegro_fb": 509,
+  "blancorojo_fb": 513,
+  "ndtijuana_fb": 335,
+  "psn_fb": 10
  },
  "por_idioma": {
-  "es": 1582
+  "es": 1427
  },
  "por_tema": [
   {
-   "tema": "agua",
+   "tema": "colonia",
+   "comentarios": 16,
+   "posts": 12
+  },
+  {
+   "tema": "publico",
    "comentarios": 8,
-   "posts": 6
+   "posts": 7
   },
   {
    "tema": "servicio",
@@ -41,19 +45,14 @@
    "posts": 6
   },
   {
-   "tema": "lluvia",
-   "comentarios": 7,
-   "posts": 6
-  },
-  {
-   "tema": "zona",
+   "tema": "colonias",
    "comentarios": 5,
-   "posts": 5
+   "posts": 4
   },
   {
-   "tema": "fuertes",
-   "comentarios": 3,
-   "posts": 3
+   "tema": "familias",
+   "comentarios": 4,
+   "posts": 4
   },
   {
    "tema": "lluvias",
@@ -66,12 +65,12 @@
    "posts": 3
   },
   {
-   "tema": "clases",
-   "comentarios": 2,
+   "tema": "reparacion",
+   "comentarios": 3,
    "posts": 2
   },
   {
-   "tema": "deja",
+   "tema": "alcalde",
    "comentarios": 2,
    "posts": 2
   },
@@ -81,22 +80,17 @@
    "posts": 2
   },
   {
-   "tema": "tres",
+   "tema": "esperan",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "fuertes",
    "comentarios": 2,
    "posts": 2
   },
   {
    "tema": "danos",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "frente",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "imss",
    "comentarios": 1,
    "posts": 1
   },
@@ -117,9 +111,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 182,
-  "negativo": 677,
-  "neutral": 548,
+  "positivo": 170,
+  "negativo": 595,
+  "neutral": 498,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
