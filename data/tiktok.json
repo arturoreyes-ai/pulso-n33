@@ -1,88 +1,78 @@
 {
  "esquema": 1,
- "generado": "2026-12-07T08:28:30+00:00",
+ "generado": "2026-12-08T02:25:16+00:00",
  "plataforma": "tiktok",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 8145,
- "posts_vigentes": 1367,
- "opinion": 7246,
- "repetidos": 464,
- "reacciones": 671,
+ "comentarios_vigentes": 7847,
+ "posts_vigentes": 1316,
+ "opinion": 6989,
+ "repetidos": 445,
+ "reacciones": 638,
  "por_zona": {
-  "Ensenada": 124,
-  "Mexicali": 329,
-  "Playas de Rosarito": 45,
-  "San Diego": 603,
+  "Ensenada": 122,
+  "Mexicali": 313,
+  "Playas de Rosarito": 44,
+  "San Diego": 555,
   "San Felipe": 14,
   "Tecate": 2,
-  "Tijuana": 1079,
+  "Tijuana": 1007,
   "estatal": 11,
-  "internacional": 2659,
-  "nacional": 3279
+  "internacional": 2578,
+  "nacional": 3201
  },
  "por_cuenta": {
   "tk_aztecanoticias": 674,
   "tk_bbcmundo": 111,
   "tk_cnnee": 152,
   "tk_dwespanol": 328,
-  "tk_ensenada_noticias": 316,
+  "tk_ensenada_noticias": 267,
   "tk_heraldo": 597,
   "tk_latinus": 832,
-  "tk_mexicali_noticias": 437,
-  "tk_mexico_noticias": 1179,
-  "tk_mundo_noticias": 521,
+  "tk_mexicali_noticias": 402,
+  "tk_mexico_noticias": 1102,
+  "tk_mundo_noticias": 498,
   "tk_nmas": 616,
-  "tk_rosarito_noticias": 149,
-  "tk_rubro_clima": 57,
-  "tk_rubro_deportes": 36,
-  "tk_rubro_espectaculos": 55,
-  "tk_rubro_seguridad": 8,
-  "tk_rubro_turismo": 31,
-  "tk_sandiego_news": 283,
-  "tk_sandiego_noticias": 298,
+  "tk_rosarito_noticias": 141,
+  "tk_rubro_clima": 52,
+  "tk_rubro_deportes": 29,
+  "tk_rubro_espectaculos": 52,
+  "tk_rubro_seguridad": 5,
+  "tk_rubro_turismo": 29,
+  "tk_sandiego_news": 260,
+  "tk_sandiego_noticias": 273,
   "tk_telemundo": 651,
-  "tk_tijuana_noticias": 814
+  "tk_tijuana_noticias": 776
  },
  "por_idioma": {
-  "en": 283,
-  "es": 7862
+  "en": 260,
+  "es": 7587
  },
  "por_tema": [
   {
-   "tema": "publico",
-   "comentarios": 22,
-   "posts": 19
+   "tema": "agua",
+   "comentarios": 47,
+   "posts": 40
   },
   {
-   "tema": "alcalde",
+   "tema": "dejan",
    "comentarios": 15,
-   "posts": 9
+   "posts": 14
   },
   {
    "tema": "colonia",
-   "comentarios": 14,
-   "posts": 11
-  },
-  {
-   "tema": "servicio",
-   "comentarios": 12,
+   "comentarios": 13,
    "posts": 10
   },
   {
    "tema": "familias",
-   "comentarios": 11,
-   "posts": 11
+   "comentarios": 10,
+   "posts": 10
   },
   {
-   "tema": "lluvias",
-   "comentarios": 7,
-   "posts": 7
-  },
-  {
-   "tema": "emergencia",
+   "tema": "fiscal",
    "comentarios": 6,
-   "posts": 5
+   "posts": 6
   },
   {
    "tema": "muertos",
@@ -95,9 +85,9 @@
    "posts": 4
   },
   {
-   "tema": "bill",
+   "tema": "aumento",
    "comentarios": 5,
-   "posts": 3
+   "posts": 4
   },
   {
    "tema": "danos",
@@ -105,37 +95,32 @@
    "posts": 5
   },
   {
-   "tema": "esperan",
+   "tema": "garcia",
    "comentarios": 5,
    "posts": 5
+  },
+  {
+   "tema": "esperan",
+   "comentarios": 4,
+   "posts": 4
   },
   {
    "tema": "inundacion",
-   "comentarios": 5,
-   "posts": 5
-  },
-  {
-   "tema": "border",
    "comentarios": 4,
    "posts": 4
   },
   {
-   "tema": "fuertes",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "medicos",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "inundaciones",
-   "comentarios": 2,
-   "posts": 2
+   "tema": "detencion",
+   "comentarios": 3,
+   "posts": 3
   },
   {
    "tema": "ingresos",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "inundaciones",
    "comentarios": 1,
    "posts": 1
   },
@@ -146,11 +131,11 @@
   }
  ],
  "sentimiento": {
-  "positivo": 785,
-  "negativo": 3298,
-  "neutral": 2894,
+  "positivo": 762,
+  "negativo": 3164,
+  "neutral": 2815,
   "sin_clasificar": 0,
-  "sin_modelo_idioma": 269,
+  "sin_modelo_idioma": 248,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
   "metodo": "modelo"
  },
