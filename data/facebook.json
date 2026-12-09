@@ -1,38 +1,38 @@
 {
  "esquema": 1,
- "generado": "2026-12-08T18:38:55+00:00",
+ "generado": "2026-12-09T04:16:05+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 1427,
- "posts_vigentes": 205,
- "opinion": 1263,
- "repetidos": 84,
- "reacciones": 147,
+ "comentarios_vigentes": 1130,
+ "posts_vigentes": 169,
+ "opinion": 984,
+ "repetidos": 70,
+ "reacciones": 133,
  "por_zona": {
-  "Mexicali": 17,
+  "Mexicali": 8,
   "San Diego": 6,
   "Tecate": 16,
-  "Tijuana": 501,
-  "estatal": 737,
-  "internacional": 15,
-  "nacional": 135
+  "Tijuana": 435,
+  "estatal": 555,
+  "internacional": 14,
+  "nacional": 96
  },
  "por_cuenta": {
-  "aztecabc_fb": 60,
-  "blanconegro_fb": 509,
-  "blancorojo_fb": 513,
-  "ndtijuana_fb": 335,
-  "psn_fb": 10
+  "aztecabc_fb": 54,
+  "blanconegro_fb": 414,
+  "blancorojo_fb": 402,
+  "ndtijuana_fb": 251,
+  "psn_fb": 9
  },
  "por_idioma": {
-  "es": 1427
+  "es": 1130
  },
  "por_tema": [
   {
    "tema": "colonia",
-   "comentarios": 16,
-   "posts": 12
+   "comentarios": 15,
+   "posts": 11
   },
   {
    "tema": "agua",
@@ -40,65 +40,50 @@
    "posts": 6
   },
   {
-   "tema": "familias",
-   "comentarios": 4,
+   "tema": "colonias",
+   "comentarios": 5,
    "posts": 4
   },
   {
-   "tema": "dejan",
-   "comentarios": 3,
-   "posts": 3
+   "tema": "mujer",
+   "comentarios": 5,
+   "posts": 4
   },
   {
-   "tema": "lluvias",
+   "tema": "alcaldesa",
    "comentarios": 3,
-   "posts": 3
+   "posts": 2
   },
   {
-   "tema": "aumento",
+   "tema": "esperan",
    "comentarios": 2,
    "posts": 2
   },
   {
-   "tema": "ayuntamiento",
+   "tema": "prision",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "aumento",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "cespt",
+   "tema": "tres",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "danos",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "fiscal",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "inundacion",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "inundaciones",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "medicos",
+   "tema": "valle",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 170,
-  "negativo": 595,
-  "neutral": 498,
+  "positivo": 139,
+  "negativo": 460,
+  "neutral": 385,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",

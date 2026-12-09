@@ -1,64 +1,69 @@
 {
  "esquema": 1,
- "generado": "2026-12-08T18:38:49+00:00",
+ "generado": "2026-12-09T04:15:58+00:00",
  "plataforma": "instagram",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 8236,
- "posts_vigentes": 686,
- "opinion": 6838,
- "repetidos": 441,
- "reacciones": 1389,
+ "comentarios_vigentes": 6813,
+ "posts_vigentes": 571,
+ "opinion": 5719,
+ "repetidos": 292,
+ "reacciones": 1091,
  "por_zona": {
-  "Ensenada": 132,
-  "Mexicali": 159,
-  "San Diego": 294,
-  "Tijuana": 1127,
-  "estatal": 16,
-  "internacional": 4625,
-  "nacional": 1883
+  "Ensenada": 131,
+  "Mexicali": 115,
+  "San Diego": 265,
+  "Tijuana": 967,
+  "estatal": 10,
+  "internacional": 3588,
+  "nacional": 1737
  },
  "por_cuenta": {
   "afn_ig": 42,
-  "aztecanoticias_ig": 490,
-  "bbcmundo_ig": 1090,
-  "canal66_ig": 80,
-  "cnnee_ig": 1149,
-  "dwespanol_ig": 815,
+  "aztecanoticias_ig": 376,
+  "bbcmundo_ig": 949,
+  "canal66_ig": 50,
+  "cnnee_ig": 923,
+  "dwespanol_ig": 632,
   "elensenadense_ig": 2,
-  "elmexicano_ig": 29,
-  "eltijuanense_ig": 119,
-  "elvigia_ig": 4,
+  "elmexicano_ig": 20,
+  "eltijuanense_ig": 112,
+  "elvigia_ig": 3,
   "ensenadadigna_ig": 126,
-  "frontera_ig": 68,
+  "frontera_ig": 61,
   "ksdy50_ig": 10,
-  "lacronica_ig": 38,
-  "latinus_ig": 1147,
-  "lavoz_ig": 9,
-  "mexicali686_ig": 21,
-  "nmas_ig": 699,
+  "lacronica_ig": 28,
+  "latinus_ig": 991,
+  "lavoz_ig": 3,
+  "mexicali686_ig": 17,
+  "nmas_ig": 598,
   "noticiasmxl_ig": 41,
   "sd619_ig": 201,
-  "siempre_ig": 250,
-  "sintesis_ig": 18,
-  "soltij_ig": 14,
-  "telemundo_ig": 1171,
+  "siempre_ig": 200,
+  "sintesis_ig": 12,
+  "soltij_ig": 6,
+  "telemundo_ig": 919,
   "tijuanainforma_ig": 42,
-  "tjnoticias_ig": 337,
+  "tjnoticias_ig": 268,
   "tjpublica_ig": 44,
-  "uniradio_ig": 4,
-  "univisionsd_ig": 83,
-  "zeta_ig": 93
+  "uniradio_ig": 3,
+  "univisionsd_ig": 54,
+  "zeta_ig": 80
  },
  "por_idioma": {
   "en": 201,
-  "es": 8035
+  "es": 6612
  },
  "por_tema": [
   {
-   "tema": "agua",
+   "tema": "mujer",
    "comentarios": 53,
-   "posts": 41
+   "posts": 39
+  },
+  {
+   "tema": "agua",
+   "comentarios": 47,
+   "posts": 38
   },
   {
    "tema": "border",
@@ -66,57 +71,32 @@
    "posts": 5
   },
   {
-   "tema": "dejan",
-   "comentarios": 15,
-   "posts": 15
-  },
-  {
-   "tema": "familias",
-   "comentarios": 13,
-   "posts": 13
-  },
-  {
-   "tema": "fiscal",
-   "comentarios": 10,
-   "posts": 10
-  },
-  {
-   "tema": "medicos",
-   "comentarios": 9,
+   "tema": "tres",
+   "comentarios": 8,
    "posts": 8
   },
   {
-   "tema": "pedro",
-   "comentarios": 7,
+   "tema": "prision",
+   "comentarios": 5,
    "posts": 5
   },
   {
    "tema": "colonia",
-   "comentarios": 5,
-   "posts": 5
+   "comentarios": 4,
+   "posts": 4
   },
   {
-   "tema": "lluvias",
-   "comentarios": 5,
-   "posts": 5
-  },
-  {
-   "tema": "inundacion",
+   "tema": "director",
    "comentarios": 4,
    "posts": 3
   },
   {
+   "tema": "esperan",
+   "comentarios": 4,
+   "posts": 4
+  },
+  {
    "tema": "aumento",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
-   "tema": "inundaciones",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
-   "tema": "danos",
    "comentarios": 2,
    "posts": 2
   },
@@ -126,12 +106,17 @@
    "posts": 2
   },
   {
-   "tema": "cespt",
+   "tema": "colonias",
    "comentarios": 1,
    "posts": 1
   },
   {
    "tema": "detencion",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "navidena",
    "comentarios": 1,
    "posts": 1
   },
@@ -142,9 +127,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 808,
-  "negativo": 3440,
-  "neutral": 2403,
+  "positivo": 652,
+  "negativo": 2914,
+  "neutral": 1966,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 187,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
