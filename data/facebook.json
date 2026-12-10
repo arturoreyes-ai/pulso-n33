@@ -1,43 +1,43 @@
 {
  "esquema": 1,
- "generado": "2026-12-09T21:35:46+00:00",
+ "generado": "2026-12-10T14:49:37+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 1130,
- "posts_vigentes": 169,
- "opinion": 984,
- "repetidos": 70,
- "reacciones": 133,
+ "comentarios_vigentes": 994,
+ "posts_vigentes": 152,
+ "opinion": 871,
+ "repetidos": 55,
+ "reacciones": 113,
  "por_zona": {
   "Mexicali": 8,
   "San Diego": 6,
   "Tecate": 16,
-  "Tijuana": 435,
-  "estatal": 555,
+  "Tijuana": 366,
+  "estatal": 498,
   "internacional": 14,
-  "nacional": 96
+  "nacional": 86
  },
  "por_cuenta": {
-  "aztecabc_fb": 54,
-  "blanconegro_fb": 414,
-  "blancorojo_fb": 402,
-  "ndtijuana_fb": 251,
+  "aztecabc_fb": 46,
+  "blanconegro_fb": 390,
+  "blancorojo_fb": 327,
+  "ndtijuana_fb": 222,
   "psn_fb": 9
  },
  "por_idioma": {
-  "es": 1130
+  "es": 994
  },
  "por_tema": [
   {
    "tema": "colonia",
-   "comentarios": 15,
-   "posts": 11
+   "comentarios": 13,
+   "posts": 9
   },
   {
    "tema": "vida",
-   "comentarios": 12,
-   "posts": 11
+   "comentarios": 11,
+   "posts": 10
   },
   {
    "tema": "agua",
@@ -45,14 +45,19 @@
    "posts": 6
   },
   {
+   "tema": "hombre",
+   "comentarios": 7,
+   "posts": 7
+  },
+  {
    "tema": "colonias",
    "comentarios": 5,
    "posts": 4
   },
   {
-   "tema": "alcaldesa",
-   "comentarios": 3,
-   "posts": 2
+   "tema": "incendio",
+   "comentarios": 4,
+   "posts": 4
   },
   {
    "tema": "reparacion",
@@ -60,12 +65,27 @@
    "posts": 2
   },
   {
-   "tema": "aumento",
+   "tema": "prision",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "centro",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "tres",
+   "tema": "cespt",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "municipal",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "seis",
    "comentarios": 1,
    "posts": 1
   },
@@ -76,9 +96,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 139,
-  "negativo": 460,
-  "neutral": 385,
+  "positivo": 128,
+  "negativo": 412,
+  "neutral": 331,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
