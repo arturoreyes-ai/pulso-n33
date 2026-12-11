@@ -1,113 +1,112 @@
 {
  "esquema": 1,
- "generado": "2026-12-10T14:49:35+00:00",
+ "generado": "2026-12-11T09:54:38+00:00",
  "plataforma": "tiktok",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 5654,
- "posts_vigentes": 956,
- "opinion": 5065,
- "repetidos": 263,
- "reacciones": 444,
+ "comentarios_vigentes": 3717,
+ "posts_vigentes": 644,
+ "opinion": 3337,
+ "repetidos": 147,
+ "reacciones": 308,
  "por_zona": {
-  "Ensenada": 107,
-  "Mexicali": 225,
-  "Playas de Rosarito": 44,
-  "San Diego": 364,
-  "San Felipe": 14,
+  "Ensenada": 93,
+  "Mexicali": 122,
+  "Playas de Rosarito": 23,
+  "San Diego": 222,
   "Tecate": 2,
-  "Tijuana": 740,
+  "Tijuana": 548,
   "estatal": 11,
-  "internacional": 1812,
-  "nacional": 2335
+  "internacional": 1215,
+  "nacional": 1481
  },
  "por_cuenta": {
-  "tk_aztecanoticias": 491,
-  "tk_bbcmundo": 93,
-  "tk_cnnee": 116,
-  "tk_dwespanol": 239,
-  "tk_ensenada_noticias": 179,
-  "tk_heraldo": 430,
-  "tk_latinus": 591,
-  "tk_mexicali_noticias": 270,
-  "tk_mexico_noticias": 816,
-  "tk_mundo_noticias": 316,
-  "tk_nmas": 466,
-  "tk_rosarito_noticias": 113,
-  "tk_rubro_clima": 45,
-  "tk_rubro_deportes": 27,
-  "tk_rubro_espectaculos": 23,
+  "tk_aztecanoticias": 326,
+  "tk_bbcmundo": 60,
+  "tk_cnnee": 91,
+  "tk_dwespanol": 163,
+  "tk_ensenada_noticias": 132,
+  "tk_heraldo": 272,
+  "tk_latinus": 375,
+  "tk_mexicali_noticias": 151,
+  "tk_mexico_noticias": 526,
+  "tk_mundo_noticias": 193,
+  "tk_nmas": 324,
+  "tk_rosarito_noticias": 69,
+  "tk_rubro_clima": 36,
+  "tk_rubro_deportes": 14,
+  "tk_rubro_espectaculos": 1,
   "tk_rubro_seguridad": 5,
-  "tk_rubro_turismo": 18,
-  "tk_sandiego_news": 201,
-  "tk_sandiego_noticias": 161,
-  "tk_telemundo": 494,
-  "tk_tijuana_noticias": 560
+  "tk_rubro_turismo": 9,
+  "tk_sandiego_news": 126,
+  "tk_sandiego_noticias": 90,
+  "tk_telemundo": 339,
+  "tk_tijuana_noticias": 415
  },
  "por_idioma": {
-  "en": 201,
-  "es": 5453
+  "en": 126,
+  "es": 3591
  },
  "por_tema": [
   {
    "tema": "vida",
-   "comentarios": 52,
-   "posts": 43
-  },
-  {
-   "tema": "hombre",
-   "comentarios": 35,
+   "comentarios": 37,
    "posts": 31
   },
   {
+   "tema": "mujer",
+   "comentarios": 26,
+   "posts": 23
+  },
+  {
    "tema": "agua",
-   "comentarios": 28,
-   "posts": 24
+   "comentarios": 25,
+   "posts": 21
+  },
+  {
+   "tema": "hombre",
+   "comentarios": 24,
+   "posts": 22
+  },
+  {
+   "tema": "joven",
+   "comentarios": 14,
+   "posts": 11
   },
   {
    "tema": "seguridad",
-   "comentarios": 22,
-   "posts": 19
+   "comentarios": 13,
+   "posts": 13
   },
   {
    "tema": "colonia",
-   "comentarios": 13,
-   "posts": 10
+   "comentarios": 10,
+   "posts": 7
   },
   {
-   "tema": "prision",
+   "tema": "presupuesto",
    "comentarios": 6,
    "posts": 6
   },
   {
    "tema": "reparacion",
-   "comentarios": 6,
-   "posts": 4
-  },
-  {
-   "tema": "incendio",
    "comentarios": 5,
    "posts": 3
   },
   {
-   "tema": "busqueda",
+   "tema": "incendio",
    "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "centro",
-   "comentarios": 4,
-   "posts": 4
+   "posts": 2
   },
   {
    "tema": "garcia",
-   "comentarios": 4,
-   "posts": 4
+   "comentarios": 3,
+   "posts": 3
   },
   {
-   "tema": "valle",
-   "comentarios": 4,
-   "posts": 3
+   "tema": "centro",
+   "comentarios": 2,
+   "posts": 2
   },
   {
    "tema": "cespt",
@@ -115,9 +114,14 @@
    "posts": 2
   },
   {
-   "tema": "municipal",
-   "comentarios": 2,
-   "posts": 2
+   "tema": "cruz",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "medicos",
+   "comentarios": 1,
+   "posts": 1
   },
   {
    "tema": "seis",
@@ -126,11 +130,11 @@
   }
  ],
  "sentimiento": {
-  "positivo": 550,
-  "negativo": 2308,
-  "neutral": 2017,
+  "positivo": 384,
+  "negativo": 1498,
+  "neutral": 1338,
   "sin_clasificar": 0,
-  "sin_modelo_idioma": 190,
+  "sin_modelo_idioma": 117,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
   "metodo": "modelo"
  },

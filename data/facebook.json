@@ -1,57 +1,56 @@
 {
  "esquema": 1,
- "generado": "2026-12-10T14:49:37+00:00",
+ "generado": "2026-12-11T09:54:40+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 994,
- "posts_vigentes": 152,
- "opinion": 871,
- "repetidos": 55,
- "reacciones": 113,
+ "comentarios_vigentes": 642,
+ "posts_vigentes": 97,
+ "opinion": 567,
+ "repetidos": 17,
+ "reacciones": 72,
  "por_zona": {
   "Mexicali": 8,
-  "San Diego": 6,
   "Tecate": 16,
-  "Tijuana": 366,
-  "estatal": 498,
+  "Tijuana": 265,
+  "estatal": 283,
   "internacional": 14,
-  "nacional": 86
+  "nacional": 56
  },
  "por_cuenta": {
-  "aztecabc_fb": 46,
-  "blanconegro_fb": 390,
-  "blancorojo_fb": 327,
-  "ndtijuana_fb": 222,
-  "psn_fb": 9
+  "aztecabc_fb": 24,
+  "blanconegro_fb": 248,
+  "blancorojo_fb": 223,
+  "ndtijuana_fb": 141,
+  "psn_fb": 6
  },
  "por_idioma": {
-  "es": 994
+  "es": 642
  },
  "por_tema": [
   {
-   "tema": "colonia",
-   "comentarios": 13,
-   "posts": 9
-  },
-  {
    "tema": "vida",
-   "comentarios": 11,
-   "posts": 10
-  },
-  {
-   "tema": "agua",
-   "comentarios": 8,
+   "comentarios": 7,
    "posts": 6
   },
   {
-   "tema": "hombre",
-   "comentarios": 7,
-   "posts": 7
+   "tema": "agua",
+   "comentarios": 5,
+   "posts": 3
   },
   {
-   "tema": "colonias",
+   "tema": "colonia",
    "comentarios": 5,
+   "posts": 3
+  },
+  {
+   "tema": "mujer",
+   "comentarios": 5,
+   "posts": 4
+  },
+  {
+   "tema": "hombre",
+   "comentarios": 4,
    "posts": 4
   },
   {
@@ -60,12 +59,7 @@
    "posts": 4
   },
   {
-   "tema": "reparacion",
-   "comentarios": 3,
-   "posts": 2
-  },
-  {
-   "tema": "prision",
+   "tema": "joven",
    "comentarios": 2,
    "posts": 2
   },
@@ -73,32 +67,12 @@
    "tema": "centro",
    "comentarios": 1,
    "posts": 1
-  },
-  {
-   "tema": "cespt",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "municipal",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "seis",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "valle",
-   "comentarios": 1,
-   "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 128,
-  "negativo": 412,
-  "neutral": 331,
+  "positivo": 76,
+  "negativo": 273,
+  "neutral": 218,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
