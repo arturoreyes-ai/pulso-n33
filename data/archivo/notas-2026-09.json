@@ -19820,7 +19820,13 @@
    "publicado": "2026-09-29T14:06:08+00:00",
    "capturado": "2026-09-30T12:32:58+00:00",
    "figuras": [],
-   "postura": null,
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4657,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
    "origen": "busqueda_web",
    "descubierta_por": "bq_frontera_en",
    "rubros": []
