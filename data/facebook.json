@@ -1,42 +1,46 @@
 {
  "esquema": 1,
- "generado": "2026-12-11T09:54:40+00:00",
+ "generado": "2026-12-12T06:15:48+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 642,
- "posts_vigentes": 97,
- "opinion": 567,
- "repetidos": 17,
- "reacciones": 72,
+ "comentarios_vigentes": 452,
+ "posts_vigentes": 70,
+ "opinion": 408,
+ "repetidos": 0,
+ "reacciones": 44,
  "por_zona": {
   "Mexicali": 8,
-  "Tecate": 16,
-  "Tijuana": 265,
-  "estatal": 283,
+  "Tijuana": 181,
+  "estatal": 222,
   "internacional": 14,
-  "nacional": 56
+  "nacional": 27
  },
  "por_cuenta": {
-  "aztecabc_fb": 24,
-  "blanconegro_fb": 248,
-  "blancorojo_fb": 223,
-  "ndtijuana_fb": 141,
-  "psn_fb": 6
+  "aztecabc_fb": 19,
+  "blanconegro_fb": 181,
+  "blancorojo_fb": 147,
+  "ndtijuana_fb": 100,
+  "psn_fb": 5
  },
  "por_idioma": {
-  "es": 642
+  "es": 452
  },
  "por_tema": [
   {
-   "tema": "vida",
-   "comentarios": 7,
+   "tema": "paso",
+   "comentarios": 8,
    "posts": 6
   },
   {
-   "tema": "agua",
-   "comentarios": 5,
-   "posts": 3
+   "tema": "hombre",
+   "comentarios": 6,
+   "posts": 6
+  },
+  {
+   "tema": "vida",
+   "comentarios": 6,
+   "posts": 5
   },
   {
    "tema": "colonia",
@@ -44,22 +48,17 @@
    "posts": 3
   },
   {
-   "tema": "mujer",
+   "tema": "despues",
    "comentarios": 5,
-   "posts": 4
+   "posts": 5
   },
   {
-   "tema": "hombre",
-   "comentarios": 4,
-   "posts": 4
+   "tema": "secundaria",
+   "comentarios": 3,
+   "posts": 3
   },
   {
    "tema": "incendio",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "joven",
    "comentarios": 2,
    "posts": 2
   },
@@ -70,9 +69,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 76,
-  "negativo": 273,
-  "neutral": 218,
+  "positivo": 62,
+  "negativo": 197,
+  "neutral": 149,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
