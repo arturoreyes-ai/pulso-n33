@@ -1,132 +1,105 @@
 {
  "esquema": 1,
- "generado": "2026-12-12T22:45:53+00:00",
+ "generado": "2026-12-13T14:09:17+00:00",
  "plataforma": "instagram",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 2950,
- "posts_vigentes": 262,
- "opinion": 2446,
- "repetidos": 88,
- "reacciones": 504,
+ "comentarios_vigentes": 1579,
+ "posts_vigentes": 142,
+ "opinion": 1307,
+ "repetidos": 19,
+ "reacciones": 272,
  "por_zona": {
   "Ensenada": 57,
-  "Mexicali": 87,
-  "San Diego": 37,
-  "Tijuana": 511,
-  "estatal": 3,
-  "internacional": 1624,
-  "nacional": 631
+  "Mexicali": 14,
+  "San Diego": 7,
+  "Tijuana": 264,
+  "internacional": 914,
+  "nacional": 323
  },
  "por_cuenta": {
-  "afn_ig": 42,
-  "aztecanoticias_ig": 58,
-  "bbcmundo_ig": 437,
-  "canal66_ig": 29,
-  "cnnee_ig": 404,
-  "dwespanol_ig": 316,
+  "aztecanoticias_ig": 37,
+  "bbcmundo_ig": 249,
+  "canal66_ig": 10,
+  "cnnee_ig": 180,
+  "dwespanol_ig": 165,
   "elensenadense_ig": 2,
-  "elmexicano_ig": 6,
-  "eltijuanense_ig": 99,
+  "elmexicano_ig": 3,
+  "eltijuanense_ig": 30,
   "ensenadadigna_ig": 55,
-  "frontera_ig": 28,
-  "ksdy50_ig": 4,
-  "lacronica_ig": 2,
-  "latinus_ig": 481,
-  "lavoz_ig": 3,
-  "mexicali686_ig": 12,
-  "nmas_ig": 219,
-  "noticiasmxl_ig": 41,
-  "siempre_ig": 126,
-  "sintesis_ig": 5,
-  "soltij_ig": 3,
-  "telemundo_ig": 347,
-  "tijuanainforma_ig": 11,
-  "tjnoticias_ig": 131,
-  "tjpublica_ig": 7,
-  "uniradio_ig": 3,
-  "univisionsd_ig": 33,
-  "zeta_ig": 46
+  "frontera_ig": 14,
+  "ksdy50_ig": 3,
+  "lacronica_ig": 1,
+  "latinus_ig": 289,
+  "mexicali686_ig": 3,
+  "nmas_ig": 140,
+  "siempre_ig": 105,
+  "sintesis_ig": 3,
+  "telemundo_ig": 180,
+  "tijuanainforma_ig": 4,
+  "tjnoticias_ig": 57,
+  "univisionsd_ig": 4,
+  "zeta_ig": 45
  },
  "por_idioma": {
-  "es": 2950
+  "es": 1579
  },
  "por_tema": [
   {
    "tema": "vida",
-   "comentarios": 47,
-   "posts": 35
+   "comentarios": 19,
+   "posts": 17
   },
   {
-   "tema": "hombre",
-   "comentarios": 22,
-   "posts": 16
-  },
-  {
-   "tema": "despues",
-   "comentarios": 20,
-   "posts": 15
+   "tema": "agua",
+   "comentarios": 14,
+   "posts": 9
   },
   {
    "tema": "paso",
-   "comentarios": 19,
-   "posts": 16
-  },
-  {
-   "tema": "seguridad",
-   "comentarios": 11,
+   "comentarios": 9,
    "posts": 7
   },
   {
-   "tema": "caso",
-   "comentarios": 6,
-   "posts": 4
-  },
-  {
-   "tema": "centro",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "detienen",
-   "comentarios": 4,
-   "posts": 4
-  },
-  {
-   "tema": "colonia",
-   "comentarios": 3,
+   "tema": "seguridad",
+   "comentarios": 5,
    "posts": 3
   },
   {
+   "tema": "caso",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "secundaria",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "empresas",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "moreno",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
    "tema": "presupuesto",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
-   "tema": "seis",
-   "comentarios": 2,
-   "posts": 2
-  },
-  {
-   "tema": "advierten",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "celebra",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "million",
+   "tema": "rocha moya",
    "comentarios": 1,
    "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 286,
-  "negativo": 1302,
-  "neutral": 858,
+  "positivo": 145,
+  "negativo": 685,
+  "neutral": 477,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
