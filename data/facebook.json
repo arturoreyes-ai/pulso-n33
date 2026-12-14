@@ -1,69 +1,26 @@
 {
  "esquema": 1,
- "generado": "2026-12-13T14:09:19+00:00",
+ "generado": "2026-12-14T08:37:45+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 294,
- "posts_vigentes": 44,
- "opinion": 273,
+ "comentarios_vigentes": 0,
+ "posts_vigentes": 0,
+ "opinion": 0,
  "repetidos": 0,
- "reacciones": 21,
- "por_zona": {
-  "Tijuana": 143,
-  "estatal": 141,
-  "nacional": 10
- },
- "por_cuenta": {
-  "aztecabc_fb": 9,
-  "blanconegro_fb": 111,
-  "blancorojo_fb": 93,
-  "ndtijuana_fb": 76,
-  "psn_fb": 5
- },
- "por_idioma": {
-  "es": 294
- },
- "por_tema": [
-  {
-   "tema": "paso",
-   "comentarios": 7,
-   "posts": 5
-  },
-  {
-   "tema": "agua",
-   "comentarios": 3,
-   "posts": 2
-  },
-  {
-   "tema": "vida",
-   "comentarios": 3,
-   "posts": 3
-  },
-  {
-   "tema": "empresas",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "secundaria",
-   "comentarios": 1,
-   "posts": 1
-  },
-  {
-   "tema": "valle",
-   "comentarios": 1,
-   "posts": 1
-  }
- ],
+ "reacciones": 0,
+ "por_zona": {},
+ "por_cuenta": {},
+ "por_idioma": {},
+ "por_tema": [],
  "sentimiento": {
-  "positivo": 43,
-  "negativo": 120,
-  "neutral": 110,
+  "positivo": 0,
+  "negativo": 0,
+  "neutral": 0,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
-  "modelo": "pysentimiento/robertuito-sentiment-analysis",
-  "metodo": "modelo"
+  "modelo": null,
+  "metodo": "ninguno"
  },
  "ventana_horas": 24,
  "destacados_maximo": 15,
