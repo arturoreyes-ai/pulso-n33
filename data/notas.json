@@ -1,8 +1,661 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 11033,
+ "total": 11073,
  "notas": [
+  {
+   "id": "f09eb0c1d5506951",
+   "titulo": "“¿Que Estados Unidos se meta?”: Omar Chávez abre encuesta sobre la intervención estadounidense contra los cárteles en México tras compartir una imagen de Claudia Sheinbaum",
+   "url": "https://www.elimparcial.com/deporte/2026/12/19/que-estados-unidos-se-meta-omar-chavez-abre-encuesta-sobre-la-intervencion-estadounidense-contra-los-carteles-en-mexico-tras-compartir-una-imagen-de-claudia-sheinbaum/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T11:24:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7004,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/T5PKHSWTRJDJTCPPE3JC4M2QSQ.jpg?auth=732c329381517e42639b06e5fae7eeb16572fbaf84071fd2ff2343f01532ee6d&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "7ba91b4e54809583",
+   "titulo": "Fresh Air Weekend: Filmmaker Jesse Eisenberg; 'Misty Green' actor Rosalind Eleazar",
+   "url": "https://www.kpbs.org/news/2026/12/19/fresh-air-weekend-filmmaker-jesse-eisenberg-misty-green-actor-rosalind-eleazar",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T10:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/32c7920/2147483647/strip/false/crop/2677x2677+0+662/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2Fd7%2Ff7c0bb9e4ca6951ba3394a1a4819%2Fgettyimages-2201423047.jpg",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "50dc911504dbc83c",
+   "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.kpbs.org/news/science-technology/2026/12/19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T10:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/026d832/2147483647/strip/false/crop/1350x1350+525+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+   "rubros": [
+    "ia"
+   ]
+  },
+  {
+   "id": "d68ecd87b33f2199",
+   "titulo": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+   "url": "https://www.kpbs.org/news/2026/12/18/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T07:29:05+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/b7187e2/2147483647/strip/false/crop/2793x2793+698+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg",
+   "rubros": []
+  },
+  {
+   "id": "1fe5b41bb23290df",
+   "titulo": "TSA suspends program allowing non-ticketed visitors through airport security",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFBBelFaWk81TGxybi1ZbWJ1N01iZFV6ek1iWDdhOWIxVFJwRzZVdWxKcUdNenlISGlTZVZvSjZxQVFyUzkydHdabTg0dUdtRkhGRlpMY2R4ekw4czNZZkFDeTFWWktpSE5HcWxNeVlqREo2WE1zZzdpN1JMRm9nUGhjaDd5R1d0V1hkMXBFa3JidWNiWnhLRy1DLVhheldKamozN2ozNTRzV3ZuZDViZNIBtgFBVV95cUxQcjFzTFhPMW5HSnRRVDR5aFpXeHFhSWY2ejNWNklRN2NyQUd0andVU2JST21kMnV4bEUwQ3o5Mk1PVm1DZzB0SUUxQ3ZBaWtGV0JIYXNOZDJLTlhYdnVZZ0Jmbmx6N1l3RzkxNTNEUzJpbnBjdUFBdFZzLUlNRElLNDNOSTJZNXVOdVBxX1FyaXJCX3lsbWR3VUJkcFF0clVZcjdON2NzNndrMXFzb2NiWWlmZDlsUQ?oc=5",
+   "dominio": "borderreport.com",
+   "fuente": "gn-53857f5b3bdc",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T07:17:26+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_aguasnegras",
+   "rubros": []
+  },
+  {
+   "id": "957204df0d613868",
+   "titulo": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRF9DOUVkV3ZPRDhRaTNOVG1GeW81b1oxV0ZtTURTd2hxMkhvMWJiNll0RXBkM0NDTHo1SXdQd3NCSExFdDVmM19TX1dObUpWZThBeEFlZGRXR19rQ01CbjZQWjlINUtBdFdPQ2ZadGVtUkNleVB5QThodFJRXy1rbXFkQVFacFBjejctcHlQdlBnTHFBNEtBZE5HQkc1QmVwRVY4WHloRdIBrAFBVV95cUxQeWVVR00wQWRXaUlwcWgyM21wTWlabEstSkRYN0RidFdYSVVCM3lhaUFqNXFlYVBLbE12YTRuUlgxSVBCaFJVZHJlSkNiU0xmTE9zREdia24xODNWODFBYnI0WDROdmJSN3MzZ3FwRWRraXZHdldtVEczQmNaTEVsTjFtdEIxR3ZUMnNpOTh2TG9sOUtlaTU4ZUMya0ZYZWN2eTNyaVRobUdEQkxy?oc=5",
+   "dominio": "borderreport.com",
+   "fuente": "gn-53857f5b3bdc",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T07:16:07+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_aguasnegras",
+   "rubros": []
+  },
+  {
+   "id": "86738a7a3846d3f4",
+   "titulo": "2 Mexican nationals with past criminal records arrested, face immigration charges",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ0s4UjRBLVB2QXhZUmxRUXdDeVg4M0J3WHRsSTQzLXRETnFVNm1obkNhVHFFSXdqSGdDMnVyU2QyWjNLNE9IcmNfODlUT1JHQ2IwSnV2ZURkWnJSd3R2WktmRTd6SDBIdmNYaGJyZmhZUmZKMExienZQdDlCQ1k0dnpjVVQxVy1jS2thN0dfSUdSZHdiczFaVmU2RERjbEt6WlAtXzlGSlB1RnBqNmlpWHYycjVKRHdIbDJwbHBTRURqSm81ZDdJZVdIcUEwYmQ5SHA0dHB1UTZRQdIB3wFBVV95cUxPZUtkZ3V3a1lnT0FlaHFCRWloLUFGUGJ1YU8tSmJKazlLY1FiM09uLW1KdDdIT1pLanA3Yy1VdXF1ekxJZ293YzYyZFVtcGx4QVFQRjFhaDFsNUFPUFdsT0dwM3h3ZnFEVklnckRQZGpHOGE4M2MwX0l0YUMwLU1wcUplN3c1eFdOdGFDSWlua19LM3FWcmg0V0N1NmlxUmZrTjRIZE1BWFlHN0xmREZZdXh1cHZ0MUJWQjdkUGpTQ0ZYa2w4b2xLbko4Sy0tenYtTnB0dTdDb05PaEhZX0c0?oc=5",
+   "dominio": "borderreport.com",
+   "fuente": "gn-53857f5b3bdc",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T07:15:10+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_aguasnegras",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "8bda87c70dfe9be3",
+   "titulo": "Detienen en Rosarito a hombre con orden de aprehensión por feminicidio y otros delitos",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2ltSDY0UkduU1B3YWo5MWVMeUUzWTVYeDlGOTdkYWdJYkxMRWVGRXA3aU4wcWlQbTRSOHRqTTZOYVJHVWVoNUYtUGhVX3FOQVpPRGhsWXhXYVFuZWpKdUJxeHBrb2NJNG9nWUlmODctSzFCM3RydmJIOVZjRklJZ1pjT0k2T2xha3prMWN0MnVsUFRLbnBVeEJxWTA4NWhiVzdxd2dEbVpTUTFiT1BIdnJZVEthMjRyRG9jSFRR?oc=5",
+   "dominio": "elportavoznoticias.com.mx",
+   "fuente": "gn-c1d6f8717505",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T07:00:14+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6072,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "c3ab24d8a87b9208",
+   "titulo": "“Estamos matando niños”, escribió un militar estadounidense a su padre durante la guerra contra Irán, semanas antes de morir por suicidio tras regresar a casa",
+   "url": "https://www.elimparcial.com/mundo/2026/12/18/estamos-matando-ninos-escribio-un-militar-estadounidense-a-su-padre-durante-la-guerra-contra-iran-semanas-antes-de-morir-por-suicidio-tras-regresar-a-casa/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:51:27+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7759,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NDFNPX7TDBDMVF56CJWS5CSVLU.png?auth=82024ff13afeedc29be08d5a084065ed659d5cc86c6df7f66074a43d48acaeea&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "6bc0d764f88a92e5",
+   "titulo": "Quién es Joaquín Caso Niebla, el nuevo rector de la UABC",
+   "url": "https://jornadabc.com.mx/bajacalifornia/quien-es-joaquin-caso-niebla-el-nuevo-rector-de-la-uabc/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:39:41+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6468,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "4f84d06733def33b",
+   "titulo": "Italia aprueba prohibir las redes sociales a menores de 13 años y exigirá autorización de los padres para que adolescentes de hasta 16 puedan tener una cuenta",
+   "url": "https://www.elimparcial.com/mundo/2026/12/18/italia-aprueba-prohibir-las-redes-sociales-a-menores-de-13-anos-y-exigira-autorizacion-de-los-padres-para-que-adolescentes-de-hasta-16-puedan-tener-una-cuenta/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:39:15+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7931,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/Z5GLO5PRXNGO5CH7UVSJ2YWV6M.jpg?auth=887ccfeed87eae55a67d30321e63ecb7be9c09e10ecd17eb4adeb10498db4fc8&smart=true&width=1920&height=1152",
+   "rubros": []
+  },
+  {
+   "id": "da673bac130c3fdc",
+   "titulo": "Summit targets screwworm threat to New Mexico agriculture",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk9Dam13WXB5RHhDUFBUWFFfcnRKdThXWURGMDlBTG1xMDdwbEY2S2hOVUptTl9sekFLWkFHX2NvZmxGMUlIY1lxTU5oTEMwVW95U1VHTl9nb29TemRfVGZYZzFGd3pGdUtUUWpBeWYzVGlIZUU0ZjlFWEItN3ZUS1diLXdCZGVLSHdJNGF2QjlVMFVyWFFrcjFDaThPMzVlT2tfV0RBVdIBrAFBVV95cUxPUWdoaVFXYnhNblljSXFsSk5obUdxUVllS1ZhNU53ZFlDdGlIZGZQSXNnWEt0S2JmY2JURXVzR3J5UjJvNHRlZzRLb2xma3VXSTFLaHJEVXdMMUVYM0o0di1INzE5TXFSQmRZbkxIY2Zaay1qb3U5eEFpbmtwWWdFXzUzeUJwaHJaTDZjelZFY3RLMUR3dTJOS0RwX2FEWDQ3QXh0cXpSczlKNXNW?oc=5",
+   "dominio": "borderreport.com",
+   "fuente": "gn-53857f5b3bdc",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:38:57+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_aguasnegras",
+   "rubros": []
+  },
+  {
+   "id": "a58bf7efd838d290",
+   "titulo": "Una cinta de The Beatles grabada en 1962 salió a la luz después de décadas y ahora enfrenta a Universal Music con los herederos del ingeniero que la conservó",
+   "url": "https://www.elimparcial.com/espectaculos/2026/12/18/una-cinta-de-the-beatles-grabada-en-1962-salio-a-la-luz-despues-de-decadas-y-ahora-enfrenta-a-universal-music-con-los-herederos-del-ingeniero-que-la-conservo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:25:35+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6901,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/VVXNOE4XPVCWJPJGGPQZB4SISA.png?auth=b8afe75e85dfecfc85e71900d3f419bd4c449879cc8ee2316c4f991eef0ad1ae&smart=true&width=1920&height=1080",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "2d967fa9b12f7a2c",
+   "titulo": "Patchwork Heart, el videojuego mexicano que busca fortalecer la salud mental de adolescentes",
+   "url": "https://www.elimparcial.com/tecnologia/2026/12/18/patchwork-heart-el-videojuego-mexicano-que-busca-fortalecer-la-salud-mental-de-adolescentes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:25:11+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.7511,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NB63VK6RPJGZTCRH6G5TYEI2BY.png?auth=d3a2ad1b95d4f7b52758911f03e37dfed8f44377b153b2ab74c0114bf2b879b4&smart=true&width=1672&height=941",
+   "rubros": []
+  },
+  {
+   "id": "24a277f1e031e98f",
+   "titulo": "Residentes estadounidenses de Álamos entregan apoyo económico a 70 trabajadores de Servicios Públicos por mantener limpia la ciudad",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/18/residentes-estadounidenses-de-alamos-entregan-apoyo-economico-a-70-trabajadores-de-servicios-publicos-por-mantener-limpia-la-ciudad/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:19:59+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.6544,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/INGAOTKCZBBEVGRJ3S4VO6HOU4.jpg?auth=f861f457bc569dfaec12cd808c826597fea8c053df4d579bb6985255677173c5&smart=true&width=1600&height=1066",
+   "rubros": []
+  },
+  {
+   "id": "d483ef4cdb74006f",
+   "titulo": "Vinculan al Qué Show y seis más por portación de armas",
+   "url": "https://zetatijuana.com/2026/12/vinculan-al-que-show-y-seis-mas-por-portacion-de-armas/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:18:57+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6058,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "154ac87bb3fdcfcb",
+   "titulo": "Víctimas de Jeffrey Epstein demandan al Departamento de Justicia de Estados Unidos por revelar sus identidades y ocultar documentos de personas vinculadas al caso",
+   "url": "https://www.elimparcial.com/mundo/2026/12/18/victimas-de-jeffrey-epstein-demandan-al-departamento-de-justicia-de-estados-unidos-por-revelar-sus-identidades-y-ocultar-documentos-de-personas-vinculadas-al-caso/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:08:25+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5495,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/AAFNE4BXQ5AYZGJMBZ7LJZKVYI.jpg?auth=319e2be7a7d97d856ec7e7940041f65ed1dfc3fc79f4b6ef6bd5a214d8765e5e&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "2c32c0298f55e845",
+   "titulo": "Viuda de Brian Thompson declara que el asesinato del CEO de UnitedHealthcare destrozó a su familia y denuncia amenazas tras el crimen de Luigi Mangione",
+   "url": "https://www.elimparcial.com/mundo/2026/12/18/viuda-de-brian-thompson-declara-que-el-asesinato-del-ceo-de-unitedhealthcare-destrozo-a-su-familia-y-denuncia-amenazas-tras-el-crimen-de-luigi-mangione/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T06:04:59+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.776,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/57UOZ4USTBFPRJAKZJJUOUKPRI.jpg?auth=ce5b9952970ffb5993818f7f4de2e27106dcbdc028e1979b2237764a14b43ec3&smart=true&width=3211&height=2142",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "a10b2814bae01d72",
+   "titulo": "México votó a favor de una resolución de la ONU que condena las violaciones de derechos humanos en territorios ucranianos ocupados por Rusia, decisión que llevó a Kiev a agradecer públicamente el respaldo del Gobierno mexicano",
+   "url": "https://www.elimparcial.com/mexico/2026/12/18/mexico-voto-a-favor-de-una-resolucion-de-la-onu-que-condena-las-violaciones-de-derechos-humanos-en-territorios-ucranianos-ocupados-por-rusia-decision-que-llevo-a-kiev-a-agradecer-publicamente-el-respaldo-del-gobierno-mexicano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:58:24+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6042,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5TRIGYXYOVE3LFNO36TX7PVATQ.png?auth=12569b99424cb36b554b5b063754cba41d0d3a88a9fc3fabca53a9a4dfc7b478&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "85c3cf15e00ea3f8",
+   "titulo": "Desde no abrir la vaporera y colocar un listón rojo: qué tan ciertos son los mitos al preparar tamales",
+   "url": "https://www.elimparcial.com/estilos/2026/12/18/desde-no-abrir-la-vaporera-y-colocar-un-liston-rojo-que-tan-ciertos-son-los-mitos-al-preparar-tamales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:52:45+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5755,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/LCFFHH6CWRBUVFQJ4E6546MT7A.png?auth=a579bc27d2f1a51e025cf5dc9df04998ffd6cf85b6fe202905b3e11730b7c551&smart=true&width=628&height=316",
+   "rubros": []
+  },
+  {
+   "id": "550e9735a4efefaf",
+   "titulo": "Con oportuno hit de Durango, Naranjeros vencen a Charros",
+   "url": "https://www.elimparcial.com/deporte/2026/12/18/con-oportuno-hit-de-durango-naranjeros-vencen-a-charros/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:51:25+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4608,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZK35KU4SLNBJBBZR6HZY2QSH4E.jpeg?auth=21018f64adaafd0c52f81ba00bf5dae9dc61f87d3c9fa830892c7529ed76ffe7&smart=true&width=1600&height=1066",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "3a23762ed379d323",
+   "titulo": "México se construye también con el esfuerzo de nuestras hermanas y hermanos migrantes: Lorenia Valles",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/18/mexico-se-construye-tambien-con-el-esfuerzo-de-nuestras-hermanas-y-hermanos-migrantes-lorenia-valles/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:34:43+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.7582,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WG42J4CK2FFCXGFGMWE6NUFDO4.jpeg?auth=d096c21595ead82dc5765d523b5e421cc119ef96d58aa50991647377c8b7ae76&smart=true&width=1280&height=854",
+   "rubros": []
+  },
+  {
+   "id": "c211810441042a97",
+   "titulo": "Analizan resultados de acciones coordinadas contra la delincuencia en Rosarito",
+   "url": "https://jornadabc.com.mx/bajacalifornia/analizan-resultados-de-acciones-coordinadas-contra-la-delincuencia-en-rosarito/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:28:27+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6146,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "066a676b46c79539",
+   "titulo": "Miles de peces muertos aparecen en la presa Abelardo L. Rodríguez; investigan posibles causas",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/18/miles-de-peces-muertos-aparecen-en-la-presa-abelardo-l-rodriguez-investigan-posibles-causas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [
+    "La Presa A.L.R."
+   ],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:22:48+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5751,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/Q3S5MVMRHFCGJGQDSCMKVH67QM.jpeg?auth=4a0f001737a48f0f7a0dd26eb1c7e5ca5d90ea20083c70e50e4125a19f7bad53&smart=true&width=1280&height=720",
+   "rubros": []
+  },
+  {
+   "id": "4965f4bfcb8a5fd3",
+   "titulo": "Mortandad masiva de peces en la presa Abelardo L. Rodríguez",
+   "url": "https://jornadabc.com.mx/principales/mortandad-masiva-de-peces-en-la-presa-abelardo-l-rodriguez/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [
+    "La Presa A.L.R."
+   ],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:22:04+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.684,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "d263c8eb3912f89c",
+   "titulo": "Verde contempla coalición con Morena para las alcaldías de Tijuana y Tecate: Gallardo",
+   "url": "https://zetatijuana.com/2026/12/verde-contempla-coalicion-con-morena-para-las-alcaldias-de-tijuana-y-tecate-gallardo/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana",
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:18:32+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4855,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "590df5aca7705b61",
+   "titulo": "Buscan a Lilith Cristine Valdez Acosta Meza, de 8 años, en Tijuana",
+   "url": "https://www.elimparcial.com/tij/policiaca/2026/12/18/buscan-a-lilith-cristine-valdez-acosta-meza-de-8-anos-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T05:04:48+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5345,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/VYPOFAD7OVFR5JIZYDAFQMYN5I.jpeg?auth=a2cf873d6392b24de7fe41baa980c58fcca918050d7c6149827ca3aca58c8885&smart=true&width=722&height=594",
+   "rubros": [
+    "seguridad"
+   ]
+  },
   {
    "id": "d571e1e47e835fda",
    "titulo": "Buscan a Rafael Alvarado Rojas, reportado desaparecido en Ampliación Lucio Blanco",
@@ -341,6 +994,31 @@
    ]
   },
   {
+   "id": "9cec1d98c1da712a",
+   "titulo": "🏖️ ¡Planea tus vacaciones decembrinas! Cofepris compartió la lista de las playas que sí son aptas para vacacionar https://mile.io/4AxJziy",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN0Q1ZWliWlJmcDhwQzRoWHNmTW8xaXM1WS00aUF4N251aElCQ25aTGpQRUhzX3ZubHEySXdDeDJQZ1VXV0NMbUlOQXBEUVRZMjJNMUhUYXUwQmFYSmxfYjVEWmo5OG1ZdlNHaTRuZU91U0F5VWt3X05uQXZXUXpSb0Z1Um5oY0ZXLVV4X3ZHVWxGVFdPTnJaTk5uN1M3ZEpIR3dmaS1QQllpejVjR0FTU08xVnk3S1dDd25jUXpMSk1SYTFYQ1RTQ2tiMkM0WUJXNTJQQTk1V05EdFJiT2U2YQ?oc=5",
+   "dominio": "facebook.com",
+   "fuente": "gn-31193328f8e2",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T04:12:25+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5704,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
+  },
+  {
    "id": "d70a8e0077ee8c99",
    "titulo": "Se busca a Heriberto Martínez Gutiérrez de 39 años en Tijuana",
    "url": "https://www.elimparcial.com/tij/policiaca/2026/12/18/se-busca-a-heriberto-martinez-gutierrez-de-39-anos-en-tijuana/",
@@ -392,7 +1070,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
   },
   {
@@ -859,7 +1537,7 @@
    "delegaciones": [],
    "alcance": "zona",
    "fecha": "2026-12-19",
-   "publicado": "2026-12-19T02:23:31+00:00",
+   "publicado": "2026-12-19T02:23:32+00:00",
    "capturado": "2026-12-19T05:05:41+00:00",
    "figuras": [],
    "postura": {
@@ -975,6 +1653,33 @@
    "rubros": []
   },
   {
+   "id": "e7d1ea4654ac389a",
+   "titulo": "Lozano intratable y gana Mexicali",
+   "url": "https://oem.com.mx/lavozdelafrontera/deportes/lozano-intratable-y-gana-mexicali-33663400",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T02:13:40+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.7273,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
    "id": "ff45756ddf5be73e",
    "titulo": "Buscan disminuir apagones en Tijuana con rehabilitación de infraestructura eléctrica",
    "url": "https://www.elimparcial.com/tij/tijuana/2026/12/18/buscan-disminuir-apagones-en-tijuana-con-rehabilitacion-de-infraestructura-electrica/",
@@ -1024,6 +1729,27 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/U2UUOOFKPFCSRCKL6TJ3MPVLJQ.jpeg?auth=64192bbdce6b667674b84ba8ba0c9d2dc6dbb704290cf28c43bf391a23416f9a&smart=true&width=1600&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "fc36802b55ebd670",
+   "titulo": "Reconocen a 10 líderes vitivinícolas de Baja California en publicación nacional",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TWS1ubmM5LTJBNEkwZ0RCa1BLd3FzckJmRThUbkh5b3E2RXcxVHNrYS16QUc3RDJFOXBv?oc=5",
+   "dominio": "t.co",
+   "fuente": "gn-d8ecf352ffa8",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T02:09:39+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
   },
   {
@@ -1718,6 +2444,106 @@
    ]
   },
   {
+   "id": "b34d394f49632a1d",
+   "titulo": "Promueven celebraciones sin pirotecnia por el bienestar animal en Baja California",
+   "url": "https://www.uniradioinforma.com/sociedad/promueven-celebraciones-pirotecnia-bienestar-animal-baja-california-n919939",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T01:00:00-07:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4471,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "e01f8372525a6f0d",
+   "titulo": "Del sueño americano a un hogar en Tijuana, la migración en tiempos de Trump",
+   "url": "https://oem.com.mx/elsoldetijuana/local/del-sueno-americano-a-un-hogar-en-tijuana-la-migracion-en-tiempos-de-trump-33661814",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T01:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7976,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "daa28af2c40831a8",
+   "titulo": "Violencia familiar en BC ya superó este año las denuncias de 2025",
+   "url": "https://oem.com.mx/elsoldetijuana/local/violencia-familiar-en-bc-ya-supero-este-ano-las-denuncias-de-2025-33661879",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T01:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5146,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "3134773d121ecf32",
+   "titulo": "Transportistas desconocen costos por retirar camiones de la rampa de frenado",
+   "url": "https://oem.com.mx/elsoldetijuana/local/transportistas-desconocen-costos-por-retirar-camiones-de-la-rampa-de-frenado-33662747",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T01:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7641,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "26de18bb97bca477",
    "titulo": "Baja California. Asesinan a Vicente Landín, defensor ambiental que denunció saqueo de arena en Valle de las Palmas",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWnN2YXVaeFJlWU5LWldpQ0xCUkk3cmdIMFNXbHJvVXpiMWhZV1lmemp0djhUckNqdFA1T2hEYnlvQUFTVWs2c0xKME9JemZBY3BKUnItalE5NHpPVTE4VWNoUHF5bHBLQU83WTIyRDlfX29fU0g1cVMza0p0cjNCbjFTc3YtWTUtb002STNZYVlDT3ItWDdlYU1qY0Y3X0dpYkNRUWgxa2NuQ1F5SE9iOWtadmlNdE1FcmdMMG9GbnY3b2J3RDFHVg?oc=5",
@@ -1747,6 +2573,35 @@
    "descubierta_por": "bq_tecate",
    "rubros": [
     "seguridad"
+   ]
+  },
+  {
+   "id": "f8dcd4b814ab9eca",
+   "titulo": "Presidenta supervisa avances del Plan de Justicia para San Quintín y firma decreto para garantizar justicia laboral a las y los jornaleros",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNeGpCZjZEcV9LdFltRWtwUzlpRWZjZHFDMmZPeG5HYjlQN2phV1lDcmFNSUY5aDBGRG5lak9RNWVHMEY0Ums0VU0wdUhEa2RhaC1xZ3RPWHV3d181d3J4T1JNb3YwTlpWU2MwdGd1RVhxRUpjRmwtdzhESDJXNGljYVhFZVp4Y1VRLXJ1WUlLbTZRZzNtYkpPSHdOZU53cXk5aHlmOEN1bVJzZjFPZ0NaNmxsZWtOUXoyckRpVWUyQTc4ZWt6SnVpTU9MS1ZmMjYycXdvT2lvNmdERUF0SWJPWkxGUlRPNUJBNzhGYXF1bUhTaTdfWFFHYW9MX0RwdDg0Z002VnhXdXZkQldBOGw5X09YRQ?oc=5",
+   "dominio": "gob.mx",
+   "fuente": "gn-86d59fc60ccb",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-19",
+   "publicado": "2026-12-19T00:52:22+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4897,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": [
+    "politica"
    ]
   },
   {
@@ -2234,6 +3089,35 @@
    "rubros": []
   },
   {
+   "id": "a179c7b776ab0491",
+   "titulo": "San Pedro Mártir, un destino para descubrir la riqueza natural: Secretaría de Turismo de Baja California",
+   "url": "https://www.uniradioinforma.com/gobierno/san-pedro-martir-destino-descubrir-riqueza-natural-secretaria-turismo-baja-california-n920092",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T23:45:00-07:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.8298,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica",
+    "economia",
+    "turismo"
+   ]
+  },
+  {
    "id": "2bb78200f0a316ab",
    "titulo": "Muslim leaders urge more mosque security amid rising threats but are getting turned down for grants",
    "url": "https://www.kpbs.org/news/public-safety/2026/12/18/muslim-leaders-urge-more-mosque-security-amid-rising-threats-but-are-getting-turned-down-for-grants",
@@ -2637,6 +3521,33 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "rubros": []
+  },
+  {
+   "id": "c14f3d16e0d58306",
+   "titulo": "VIDEO.- Clausuran obra por arrojar escombros a un arroyo en Rosarito",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGZwcWVtVjJKR0FQSlg5NUlKWUVHVy1xWkJxU0FseU1faXdIQ3M0R09HNG02VUdzS0NWeXRjV0dZcUJrcHZDLTB3Zkc4VHhuNGx4X1k5OEs4di1uWGtzR2xWUEFYejdoQXh1ejRyY1Mxcng4bnRSeHpEOWVyWGNmSU9PV3N0VERWc1BvMVZhWWZYR1dmNlgtRGRWdE1SWmhIQ2kwNk9yallrcFNqbHhQcWZEWnhJNzA5ZlVReg?oc=5",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T23:00:00+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5618,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
   },
   {
@@ -3143,6 +4054,33 @@
    "rubros": []
   },
   {
+   "id": "448d8148ec50f75a",
+   "titulo": "¡ASESINAN A OTRO ACTIVISTA AMBIENTAL!",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qOUZoUUhhNnlXVzUyUUZIc3Ffakh2dmJ3Q0k0RFhDOEcxVHpRbVJPSTlRaGxLN0tXZjhNSXlxMC14aGFZamxLVm9XUU1sZy1HZy0yRDB6eW1yUDJGQXBoeFJqTVFwWVBoMFV1emE5U2d5NXdtZ3FMQUhXYw?oc=5",
+   "dominio": "notiver.com",
+   "fuente": "gn-9604fb095982",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T21:35:08+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8689,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
    "id": "8dee98e319921531",
    "titulo": "Luego de denunciar que fue abusada, Miriam Edith fue encerrada en prisión acusada de extorsión",
    "url": "https://www.elimparcial.com/mexico/2026/12/18/luego-de-denunciar-que-fue-abusada-miriam-edith-fue-encerrada-en-prision-acusada-de-extorsion/",
@@ -3342,6 +4280,33 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/RMFHO2JQ3NCKPCK22UCUJCGNZI.png?auth=00a5b80aed73b036a49da79318295b3ab00b18cc4d5f9a33360fea34bdfa36c9&smart=true&width=1672&height=941",
    "rubros": [
     "deportes"
+   ]
+  },
+  {
+   "id": "62c5e3a253996734",
+   "titulo": "VIDEO.- Samsung cambia hornos por televisores en Tijuana; habrá más empleos, no recortes: SEI BC",
+   "url": "https://www.uniradioinforma.com/sociedad/video-samsung-cambia-hornos-televisores-tijuana-habra-mas-empleos-recortes-sei-bc-n919981",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T21:00:00-07:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.3507,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "economia"
    ]
   },
   {
@@ -4769,6 +5734,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/04/69df0463c51f6.jpg",
    "rubros": [
     "politica"
    ]
@@ -4880,6 +5846,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b25e6b293520.jpg",
    "rubros": []
   },
   {
@@ -4950,6 +5917,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b25e5ecda6ba.jpg",
    "rubros": []
   },
   {
@@ -5114,7 +6082,7 @@
    "delegaciones": [],
    "alcance": "estatal",
    "fecha": "2026-12-18",
-   "publicado": "2026-12-18T18:45:00+00:00",
+   "publicado": "2026-12-18T18:49:46+00:00",
    "capturado": "2026-12-18T21:58:28+00:00",
    "figuras": [],
    "postura": {
@@ -8151,6 +9119,25 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/ABJWOZDKOREJLDIYJWVKZXKC7Q.jpg?auth=9b1fe276e3816ca13ee2a1c6b52d2e25e9ce2df714d74e80e88d9d57fb5eecd7&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "dee99d386727d547",
+   "titulo": "Immigration policy shouldn’t stop at the border",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVpHcVRocmFxN2kxSkEwMDNfZjdUUjFBR19teUMwV0RLalVjS0VyQ01XUVVPN0dlSTB3OEZ3UzUwX0NwaUlSUGpuR05NeUZOZXBCbzRlMWVSTlhWdEdHZmNYV19aTU1HOFlpSklESGRROHVJTnEzcWRaZmtHSGotYnZYWDNLaTNKdTFMUkprSFI?oc=5",
+   "dominio": "vtdigger.org",
+   "fuente": "gn-4054b5874fbe",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T14:05:40+00:00",
+   "capturado": "2026-12-19T12:01:46+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
    "rubros": []
   },
   {
