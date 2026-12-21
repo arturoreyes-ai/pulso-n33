@@ -1,8 +1,2033 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10839,
+ "total": 10933,
  "notas": [
+  {
+   "id": "3d7d34905bbaf1ad",
+   "titulo": "Tarjeta de Cruce Fronterizo permite ingresar a zonas de EEUU sin pasaporte por separado: límites, estados y requisitos",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/tarjeta-de-cruce-fronterizo-permite-ingresar-a-zonas-de-eeuu-sin-pasaporte-por-separado-limites-estados-y-requisitos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T15:02:13+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8809,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/DTLXEAO75FEAVGPVVSMUHZNO44.jpg?auth=0d8e3e183c693a2e11de202532eb4e682b99a8851109bf8ccd2f37076ef5de64&smart=true&width=6000&height=4000",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "aebb8c5947af40c8",
+   "titulo": "México Merece Más: ¿Más de qué?",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/mexico-merece-mas-mas-de-que/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:59:07+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7319,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "244ef45b7069f60b",
+   "titulo": "Los libros de literatura del segundo semestre",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/los-libros-de-literatura-del-segundo-semestre/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:57:02+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7937,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "dc65e410c3be9294",
+   "titulo": "Sin certeza jurídica",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/sin-certeza-juridica/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:55:28+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6265,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "62274020e76c759a",
+   "titulo": "El 2027: ¿El último año “normal”?",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/el-2027-el-ultimo-ano-normal/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:51:37+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7626,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "0d16d6849a81795d",
+   "titulo": "Horóscopos de hoy, 21 de diciembre, según el Tarot: ¿qué te espera este lunes?",
+   "url": "https://www.elimparcial.com/espectaculos/2026/12/21/horoscopos-de-hoy-21-de-diciembre-segun-el-tarot-que-te-espera-este-lunes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:48:36+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8097,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/7L47MTUTFNFEVG6WIKC5YE2UUE.png?auth=74765d6b9c3ee187362b91ad9b70b6fd65dd31e09f81687153322e6db5798105&smart=true&width=1536&height=1024",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "4d4fc852df8bdebb",
+   "titulo": "Tren Maya pierde casi 84 mil pasajeros en 2026 y enfrenta una caída del 8% en la demanda a tres años de su inauguración, mientras sus ingresos comerciales apenas cubren el 7.7% de sus gastos de funcionamiento y el Gobierno apuesta por el transporte de carga para alcanzar el equilibrio financiero en 2032",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/tren-maya-pierde-casi-84-mil-pasajeros-en-2026-y-enfrenta-una-caida-del-8-en-la-demanda-a-tres-anos-de-su-inauguracion-mientras-sus-ingresos-comerciales-apenas-cubren-el-77-de-sus-gastos-de-funcionamiento-y-el-gobierno-apuesta-por-el-transporte-de-carga-para-alcanzar-el-equilibrio-financiero-en-2032/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:46:25+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7495,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/SGUUAVBX6NEA5KATANZYJAWGFA.jpg?auth=dcaab394565e11b31d2edc3123064384c261576ebe56b4a8b91068607d24e62a&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "9dc9e9d34caa334c",
+   "titulo": "Nuestros niños y jóvenes no leen",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/nuestros-ninos-y-jovenes-no-leen/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:40:05+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7316,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "fa2c61b8bad29ae9",
+   "titulo": "Aplausos caros",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/aplausos-caros/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:37:15+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4984,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "936d7ae460c6be67",
+   "titulo": "Mi marido me engañó y descubrirlo fue un alivio",
+   "url": "https://www.elimparcial.com/columnas/2026/12/21/mi-marido-me-engano-y-descubrirlo-fue-un-alivio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:31:30+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.9202,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZNZEPUVVKZEVRGHVCKXWANFKXI.jpg?auth=cae14e9895589139624df948bcb2dea4e2a8e0ea63ce0b138687ac34b2a95337&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "9552ffb67d0b4b90",
+   "titulo": "Mañanera de Claudia Sheinbaum hoy lunes 21 de diciembre del 2026",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/mananera-de-claudia-sheinbaum-hoy-lunes-21-de-diciembre-del-2026/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:30:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6703,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/F3H2UJOA7BARZAMBIRBGUNCMAU.jpg?auth=7363c9c443b97fc203220adb5904d860a9f6a681f04dbd2d52824c1c3f52da84&smart=true&width=1500&height=1000",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "857fc491ac609369",
+   "titulo": "San Onofre’s iconic domes will come down in 2027, but the nuclear waste will stay",
+   "url": "https://inewsource.org/2026/12/21/san-onofre-nuclear-plant-domes-waste-storage/",
+   "dominio": "inewsource.org",
+   "fuente": "inewsource",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:30:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://i0.wp.com/inewsource.org/wp-content/uploads/2026/12/SanOnofre.12.9.2026.CN_.003-scaled.jpg?fit=1024%2C627&ssl=1",
+   "rubros": []
+  },
+  {
+   "id": "704b416d5a165ca4",
+   "titulo": "Cerro de La Campana",
+   "url": "https://www.elimparcial.com/son/columnas/2026/12/21/cerro-de-la-campana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:29:06+00:00",
+   "capturado": "2026-09-04T15:24:36+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5054,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/T3D4QQN4M5HP5L2GXSSLKIUFQQ.jpg?auth=374576b1d0ae44a2c36e4ce4ddcb3dff7fd99b4b3bd1f16e31867b3ec209d510&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "6911ae552adfbeca",
+   "titulo": "Exinvestigador de Google advierte que la inteligencia artificial podría provocar un desastre comparable a Chernóbil",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/exinvestigador-de-google-advierte-que-la-inteligencia-artificial-podria-provocar-un-desastre-comparable-a-chernobil/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:25:09+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7481,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZTKHU4FGUZALZAPHH2UXK26K2I.jpg?auth=d16a2db350658d6a63627ac28b2c5d727774d15f49a4c2c16989e6cbc99c2300&smart=true&width=1920&height=1080",
+   "rubros": [
+    "ia"
+   ]
+  },
+  {
+   "id": "1ff02352c714cbb0",
+   "titulo": "¿Fractura interna del PAN en Monterrey? Esto dicen las autoridades",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/fractura-interna-del-pan-en-monterrey-esto-dicen-las-autoridades/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:03:43+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8298,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/TQGECAXHCBBRFHUGND2SZBABME.jpg?auth=7010a55e7a94a08b6a28f6e81a6e3ff93111fe028eac66e92bd7161d27c99ea1&smart=true&width=1440&height=960",
+   "rubros": []
+  },
+  {
+   "id": "71b0dbb6f9c95952",
+   "titulo": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+   "url": "https://www.kpbs.org/news/national/2026/12/21/u-s-soccer-names-roberto-martinez-as-head-coach-of-the-mens-national-team",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:02:39+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/83e7285/2147483647/strip/false/crop/3640x3640+1007+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fdf%2Fb54e5d424ed098589349ec056b92%2Fgettyimages-2284230978.jpg",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "2582b55153014341",
+   "titulo": "Opinion: San Diego’s future depends on leaders who think beyond the border",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0w5Y3RYYjFHOHhqOWxLS2ZHamp0TkcxNHdYb19QSGpJb1gyQXEtbmpiUFFNaDJ6NzZnaEQ2NURhc3FEOWI1SllWSGliZWhvM1NfTjRleTVFVEJ4a0ZQbnhIMzM5eFRKUTgzeVMyRFA3SHc4WnhSMmpnSFl1UUFRZjNGeFpfMGJTMEpLV19ncmlPQTZiRXJLYVpkYzdCUDVUbk8yY0M5Q0NYZ3ZCUktFS3hEdWdrdERaVzBiV2pR?oc=5",
+   "dominio": "sandiegouniontribune.com",
+   "fuente": "gn-5bad11419dae",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:02:27+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "12d2cf1be2236684",
+   "titulo": "Por falta de documentación, Profepa clausura tres establecimientos en Oaxaca donde se encontraron 3.8 toneladas de carbón de encino, pasle y tierra de monte, recursos esenciales para el equilibrio de los ecosistemas",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/por-falta-de-documentacion-profepa-clausura-tres-establecimientos-en-oaxaca-donde-se-encontraron-38-toneladas-de-carbon-de-encino-pasle-y-tierra-de-monte-recursos-esenciales-para-el-equilibrio-de-los-ecosistemas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T14:02:26+00:00",
+   "capturado": "2026-12-20T21:33:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8495,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZYS4TDIJZFGILNLTG7B33BM3M4.jpg?auth=6facc8be7f69c90d7cce3d34a4cf23c8a6b05cfde0a6318107f6d6d1f2a52f44&smart=true&width=1200&height=780",
+   "rubros": []
+  },
+  {
+   "id": "4b2906ea07328065",
+   "titulo": "Mientras la deuda pública de México subirá a 55% del PIB en 2027, a seis de cada diez adultos apenas les alcanza el ingreso y más de la mitad de los hogares ya tiene créditos vigentes",
+   "url": "https://www.elimparcial.com/dinero/2026/12/19/mientras-la-deuda-publica-de-mexico-subira-a-55-del-pib-en-2027-a-seis-de-cada-diez-adultos-apenas-les-alcanza-el-ingreso-y-mas-de-la-mitad-de-los-hogares-ya-tiene-creditos-vigentes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:54:46+00:00",
+   "capturado": "2026-12-19T21:16:35+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.611,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HQRWFAAXXJBTJCXMVLMYSOGIYA.jpg?auth=e7ef11adeef116b5986bc988ec961dd04a62231585dbab2a1adbdc07ad0c5cfa&smart=true&width=1920&height=1080",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "452ba64a991aacd2",
+   "titulo": "Trump exige a México detener a funcionarios ligados al narco y Estados Unidos plantea condicionar el 50% de determinados fondos de seguridad en 2027",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/trump-exige-a-mexico-detener-a-funcionarios-ligados-al-narco-y-estados-unidos-plantea-condicionar-el-50-de-determinados-fondos-de-seguridad-en-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:54:31+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5361,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5JYJWELTIREOXLLP7MNVF6ZPQQ.jpg?auth=fce75cfe002d3c887633d5d915ab51fe31154fa63f01e167088d07f9fb201192&smart=true&width=1200&height=750",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "9d2422c2f9b51f6e",
+   "titulo": "Microempresas, gerentes y trabajadores a domicilio no tendrán que usar reloj checador digital, pero sus empleadores seguirán obligados a respetar la nueva jornada laboral y pagar horas extra",
+   "url": "https://www.elimparcial.com/dinero/2026/12/19/microempresas-gerentes-y-trabajadores-a-domicilio-no-tendran-que-usar-reloj-checador-digital-pero-sus-empleadores-seguiran-obligados-a-respetar-la-nueva-jornada-laboral-y-pagar-horas-extra/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:54:20+00:00",
+   "capturado": "2026-12-19T21:16:35+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.862,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/PYR7ML5BJRFCLE4SJXUBGWSO2I.jpg?auth=bcfb574c8627d9f9adfbb62c8a3b9a8ab7192e9873e6920675f522110e7abe8e&smart=true&width=1920&height=1200",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "d44d9a836cba42b5",
+   "titulo": "Elvis Guerra, diseñador muxe que bordó el vestido de Claudia Sheinbaum para el Grito de Independencia, buscará con Morena la alcaldía de Juchitán en 2027",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/elvis-guerra-disenador-muxe-que-bordo-el-vestido-de-claudia-sheinbaum-para-el-grito-de-independencia-buscara-con-morena-la-alcaldia-de-juchitan-en-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:46:35+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5184,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/UCSB3UULJVCI5HAT6HVTUEZQFU.png?auth=5e0797acefca1fa6686d3d253eb502827138e8248fabd1ee5a9517d317e3162e&smart=true&width=1200&height=675",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "b894cbda998c7977",
+   "titulo": "Rubén Rocha Moya mantiene vigilancia policial pagada con dinero público en Sinaloa sin que se revele su costo mientras enfrenta acusaciones de narcotráfico e investigaciones por presunta corrupción",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/ruben-rocha-moya-mantiene-vigilancia-policial-pagada-con-dinero-publico-en-sinaloa-sin-que-se-revele-su-costo-mientras-enfrenta-acusaciones-de-narcotrafico-e-investigaciones-por-presunta-corrupcion/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:24:09+00:00",
+   "capturado": "2026-12-20T17:20:09+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6887,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FS4DH6IGMNDOJPT7RXJA7V7SN4.jpg?auth=a094598af227d2b0ac0f767843b70db39ce50b8a1e1754cd9962cd9167d8228f&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "e2fa82e67473207a",
+   "titulo": "Policía busca a sujeto que ingresó a primaria en la colonia Vicente Guerrero de Campeche",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUI4bnluMEhyZWNrR0lBSXFlV0VEUGR2ZW5ISlAyZ3dLTm43bngtcTNQMjZvbjhHQUtzQ0t3a193dEUxa0Z4Qi1xRUdtOHVkbkdUMThqdndFclFSdVFSWkVOODF2ZXVucVBsWEVEQnAxNzBfbjNLT1pQNEhRX05idW9ZdHFtaExOLWctQTRCOFd4Q2xiel9jTDVKNGg5MUl6T0ExRXNIVUU5Y25rWkRiQzFLV1BTZXpzbWFpcVBIV3JKTFNKYlhSVk530gHPAUFVX3lxTE1iTk01NjBhcHVZR200b3VJY2J4NzQ2VEJEUXRYYTZmdFk1SjhYR2p2dDlVallUYmVobmR3b2QyMENxV3hRSGFPSEJBZWFOblJPVVVGT3VOUlNlQ1NGOXA2OWhrc0lBOVZrbEtGQ2RvWDJzSlZVbkw4SWVMWUdPOURRRGlBZW5vYnNDR1BzR2VNdnNLaGhXLXc5bEkzeTNSTWlRamhWaG9MZDk1YlVMdG83RGdiNG9lS0RuUENxbnR0VXF6X196V2tuSURiOXZrZw?oc=5",
+   "dominio": "poresto.com",
+   "fuente": "gn-432994d60b48",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:23:28+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4622,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "3de9c94233ea2ca0",
+   "titulo": "Marina incinera más de 50 mil kilos de cocaína en 2026 y consolida al Pacífico como eje del narcotráfico",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/marina-incinera-mas-de-50-mil-kilos-de-cocaina-en-2026-y-consolida-al-pacifico-como-eje-del-narcotrafico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:21:19+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5686,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/7FVRVVFBQ5BTDDVQ7DLTCJSFRE.png?auth=a43dd3b01a0e6feb6e5faa4df98d6abfcfb6ddf210bd8ba82a7686eb0bb0e41b&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "7582e3cd443b6a81",
+   "titulo": "Peso mexicano sube frente al dólar en el arranque de la semana navideña y así cotiza el tipo de cambio este lunes 21 de diciembre",
+   "url": "https://www.elimparcial.com/dinero/2026/12/21/peso-mexicano-sube-frente-al-dolar-en-el-arranque-de-la-semana-navidena-y-asi-cotiza-el-tipo-de-cambio-este-lunes-21-de-diciembre/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:19:15+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6634,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/3X52K4TU2REUXFZ5G64TWZBGXI.jpg?auth=4e5c767a2ebe90c7c37caabca58e2404551ed60509c56fe86382a98ecb54b407&smart=true&width=1600&height=1200",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "5e27cd28c0c6988b",
+   "titulo": "How Long It Takes To Drive The Entire Length Of Interstate 5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpGdEtSclFLTkItWXZvaFpDcTdmaVBZTmtYY0x4MHNacFNPb254ZG5pcDVkbUx5QXk3ZldOZ0F4YkhDb3QzcjBHa1JmenZObVp1aUdlMFVHRlJ5T1F6ZUdjUVpDaXR3NGFMZnE1ZjdYVjlNMG5fUmtGbVBIZ0V5YlpxenV3V0djVWFjdkwtdjVCUFJTTjlweGNkNTUyOVU?oc=5",
+   "dominio": "worldatlas.com",
+   "fuente": "gn-9d53e34ba4cf",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:15:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "fc84e281f282e7fb",
+   "titulo": "Mientras en México los tamales son protagonistas de la mesa durante Navidad, en China los dumplings tienen su propia tradición familiar y los disfrutan en la cena de Año Nuevo Lunar",
+   "url": "https://www.elimparcial.com/estilos/2026/12/20/mientras-en-mexico-los-tamales-son-protagonistas-de-la-mesa-navidena-en-muchos-hogares-en-china-los-dumplings-tienen-su-propia-tradicion-familiar/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:10:47+00:00",
+   "capturado": "2026-12-20T21:33:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5353,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5DOP5KCCMJEJTI2KN62F5F5A2Y.jpg?auth=d7bc9374fd90531cebf223b8d6add312362175e77248062bef093ab292687ede&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "5e9ae1f879b9873f",
+   "titulo": "Mientras Olinia promete llegar en el verano de 2027 con movilidad eléctrica desde 150 mil pesos, Avido muestra en Sonora un prototipo funcional con mayor autonomía y velocidad hecho por estudiantes del ITH",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/mientras-olinia-promete-llegar-en-el-verano-de-2027-con-movilidad-electrica-desde-150-mil-pesos-avido-muestra-en-sonora-un-prototipo-funcional-con-mayor-autonomia-y-velocidad-hecho-por-estudiantes-del-ith/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T13:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5334,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/LPG66THRS5DONI3ILRKLRHQDGA.jpg?auth=f10c830aff84c7c12a54d4933ee19df968eff82e96cc2294c3e841dc10096c97&smart=true&width=1200&height=780",
+   "rubros": []
+  },
+  {
+   "id": "d581a44c71832fe4",
+   "titulo": "Segunda tormenta invernal provocará lluvias, fuertes vientos y posible caída de nieve en México este domingo 21 de diciembre",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/segunda-tormenta-invernal-provocara-lluvias-fuertes-vientos-y-posible-caida-de-nieve-en-mexico-este-domingo-21-de-diciembre/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:38:31+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5023,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WW553Q4CIFASHCNPEJUMFCD6QE.jpg?auth=07f7237a93859f518ad6d3f483cb05936ed8e6c3c6d841e52525ce5c8aa11593&smart=true&width=1920&height=1080",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "b619acbf89f018d5",
+   "titulo": "Cuánto del aguinaldo 2026 se queda el SAT, cuál es el monto exento de impuestos y cómo comprobar en tu recibo de nómina que el descuento de ISR sea correcto",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/cuanto-del-aguinaldo-2026-se-queda-el-sat-cual-es-el-monto-exento-de-impuestos-y-como-comprobar-en-tu-recibo-de-nomina-que-el-descuento-de-isr-sea-correcto/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:24:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8795,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/2N35J2HBLFCTZOQUACHUYUONSI.png?auth=47813bcb6192b222bcfc5af0033be22945e112c17a586aa32d2116cc65569b69&smart=true&width=1200&height=675",
+   "rubros": []
+  },
+  {
+   "id": "6888cb268cce91ce",
+   "titulo": "FGR busca 729.4 millones de pesos por extinción de dominio en caso ligado al CJNG",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/fgr-busca-7294-millones-de-pesos-por-extincion-de-dominio-en-caso-ligado-al-cjng/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:19:36+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4693,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/PDGVMQ6R7BBYRMZWQOYJ6GE574.jpg?auth=e43f635c6f9b4340e95da9e3b4159daa39f9d90bdddaf82943d7dc518e392107&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "804bf33f4443fcaa",
+   "titulo": "Ceci Bastida, singer-songwriter and activist: ‘Musicians must use their mic to speak out against injustice’",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZUNFTk1Ja2RjRTdqb0t4QTNJODVaRWJLaTlKQmtsM0VBd2Q2d3ZBQ2x5M3ptY1FXV0lVNVkzMXNXaHJIcGtJcGRMbjR2dEdoVkRRTHZhX1E4LTlUS0xHWS1QTWZlQTF5NV85RXdzYUhWbWNNVE1HWFJfUEd3NExFOThNWURzcUpxTm9ib25UTTl3alZSYXBpSW5pSkdST000UzVnWTFaQmRNRkstdzZQTVFuZ0F5UHFsdGFPXzZNQ0RZTm1iNXVqcW5fbzhzWnpha3JEQkNxeExzOHJvajhRVkNlOUpNcFRGdlHSAf4BQVVfeXFMUENRYzdzMWd4d2pjTEdfd0dLc1M0Zm40bldfNmpDcld1TDdHbFJseTdBc3JWMHgxeVdER1BJMG0zN3U2bkx0M0lqQW83QWtJd3hmc2F0cUw4eXJaN2h3OVdtZTZtdWpiMUNvQWpQTmh0cDY0OHpBTGd0Y2ZsVHNZbEhRWlBhN2JSZkhrWnl6ejZZLWNUVHJnU2ZUNDlyUWxlZkEwRXF0eFJjbnRaLTVpZ2tMOGRwT3NCRHdBMDlWakI1N1pIOGxsRVg3RkJob1VZZjItNjNYaHJQTG9qcFdweVk4c3dQV3hSaDVRdUMyM0ZLcjdWbl9uZzJ1VVUtZUE?oc=5",
+   "dominio": "english.elpais.com",
+   "fuente": "gn-1882423408cb",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:15:29+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "e2c9e3bc817aa78c",
+   "titulo": "🐋 #LoMásVisto | Por primera vez, una ballena jorobada y su cría ingresaron a la bahía y se acercaron hasta el muelle de Puerto Vicente Guerrero, en Tecpan de Galeana, sorprendiendo a turistas y habitantes en el arranque de la temporada oficial de avistamiento. 📹 Pablo Maldonado/Miguel Mellin | MILENIO",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMFA2NE1nYkZoTWpMamh4Tl9FX3Njbmlwc1RpWmlLcF9VSVdtUGVkX292TXpnME1lel9SMUV6aVFHRWxBYVNrUEpEc2pSYjB2bDd2M3FpLUp4RmxtSnRlV25rZnF2V05KZG1SSy0wMmdwSExYUXNzR05yZGQxOXFFX1BLVDdsSE9hUlFUblUzeThGU0V4RjEyMC1iTkFSMllZdWVfVVl1S1JFeUFFWURCZ191T09QUWVCSUlUbGFtQWZSVWtVbVhwQ2dKLTBxNmh1RjhaLVJET0Z2WVhQWmNicGxSNjdxUnhXRXVrUjNMbw?oc=5",
+   "dominio": "facebook.com",
+   "fuente": "gn-31193328f8e2",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:14:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6821,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "2f95feecc5ab5f45",
+   "titulo": "Efemérides del 21 de diciembre: ¿qué pasó un día como hoy en México y el mundo?",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/efemerides-del-21-de-diciembre-que-paso-un-dia-como-hoy-en-mexico-y-el-mundo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:12:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.73,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/UB3MRZBV75HP3M3EF7CJRSDS5U.jpg?auth=6fe0233cba916991675666a5f4e32eb2b6c5b7b358595df8390e7cce0065d450&smart=true&width=2000&height=1333",
+   "rubros": []
+  },
+  {
+   "id": "b4968a69b71d13bc",
+   "titulo": "Up or Down? Gas Prices Today, Dec. 21, in Tijuana, Mexicali and Nogales",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXJtSmUwa24ybXpza21VMGNfR080dnR2ODVhSWw0T18zTnd4YXN2bmM5UV8xcmM0a0h6d2VWSHNybzVXbl8xTzVOUGpEUHh2N0lkM1NYUXc3VmhDMTFCSEhIZ3pFRnVCaDJoU2dYYm5XRUg2ZDVtVzY3Nnk3U3ROeS1YYTRtelB4RTRkWTJVeF9VU2RUVzZlUGxkTUZ4Uzctc0gyX0dXbnVoNXpNUllKa0VnUld2LTZ3dHFyWXkzcEdYVlU?oc=5",
+   "dominio": "heraldousa.com",
+   "fuente": "gn-cdc74394b771",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana",
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:06:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "7ad627aad46bffb9",
+   "titulo": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "url": "https://www.kpbs.org/news/international/2026/12/21/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:00:25+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/043d546/2147483647/strip/false/crop/2719x2719+680+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
+   "rubros": []
+  },
+  {
+   "id": "33d94a8a9d4ae30e",
+   "titulo": "Hoy No Circula lunes 21 de diciembre 2026 en CDMX y Edomex: qué autos no circulan y cuál es el horario",
+   "url": "https://www.elimparcial.com/mexico/2026/12/19/hoy-no-circula-lunes-21-de-diciembre-2026-en-cdmx-y-edomex-que-autos-no-circulan-y-cual-es-el-horario/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T12:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8293,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/PMHKYY4RO5DZ5HBOFKZMT3YTA4.jpg?auth=4541490f2b6d5830a4820c4fcea4504fba19c402ff01fea7d08ab24017364256&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "671f212ca9eb1794",
+   "titulo": "Papa León XIV pide a cardenales del Vaticano actuar con diligencia contra abusos sexuales",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/papa-leon-xiv-pide-a-cardenales-del-vaticano-actuar-con-diligencia-contra-abusos-sexuales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:48:50+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5507,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/SMVD6UGU6ZEVBPMQY6E6MS5CVM.JPG?auth=a5c5374cbca3fa732e795c2bbec6b9e575ddb26262a2d12b9deacbebc2bc2aaa&smart=true&width=2999&height=1999",
+   "rubros": []
+  },
+  {
+   "id": "1c09d87f1a0da838",
+   "titulo": "“Escuchaba a mucha gente pidiendo ayuda, niños lloraban”: el relato del sobreviviente del camionazo que dejó siete muertos en la carretera México 15",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/20/escuchaba-a-mucha-gente-pidiendo-ayuda-ninos-lloraban-el-relato-del-sobreviviente-del-camionazo-que-dejo-siete-muertos-en-la-carretera-mexico-15/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:22:53+00:00",
+   "capturado": "2026-12-21T05:31:10+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.907,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/2S7R57553VAYTKFHZETMUE7QSI.jpg?auth=184b8662e0cd7734862d50e462eaceb5fcf97fe180f87c5df93a778dcee1bd21&smart=true&width=1200&height=780",
+   "rubros": []
+  },
+  {
+   "id": "2a45c3346ccdbb5f",
+   "titulo": "Entrega Presidenta tierras y viviendas concluye Claudia Sheinbaum gira por el noroeste",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajgwUm12UkRJTFVkWkhxdFBOMEpLZHY0T213Zm5VSm0zUml6SFpIZlZ2NnBUcm12akI1SEcwM2Ziamx5Mm9QbnFkNm5JcDcwUC1qVVJESWF0a19obUZGc1RXR1FIeE9LWnhjUml4MEJYZnc1T09SZkpVeFlmWDk0UkkySjlJM1JDTmJJcnJsbGx3VG96NzJ0VVczUEl6WnF5NERXb3ZzUkJELWZrMTFfWGxxTlRJYjlheXhnNkF2SFgySE5QRWp0VDBZX0JlU1hBRzhqQVNNYW4xYk1B?oc=5",
+   "dominio": "laprensa.mx",
+   "fuente": "gn-6b5a816b25da",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:22:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4945,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "0f2842dd1a3f4508",
+   "titulo": "Confían comerciantes en las “compras de pánico”",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/20/confian-comerciantes-en-las-compras-de-panico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:21:59+00:00",
+   "capturado": "2026-12-20T21:33:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5721,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/F22L5LXK75DWZAV3NZ2DUJVUDI.jpg?auth=ab0b7719d8f68ffc10838b53c5b36f083ba20bc9bdcacbf1c4bc745bde79e898&smart=true&width=1200&height=900",
+   "rubros": []
+  },
+  {
+   "id": "af050278239d20fb",
+   "titulo": "Mexicana de Aviación cumple tres años y recibe su avión número 11 en el AIFA, mientras presenta a E-CO, la mascota con la que busca acercarse a pasajeros de todas las generaciones",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/mexicana-de-aviacion-cumple-tres-anos-y-recibe-su-avion-numero-11-en-el-aifa-mientras-presenta-a-e-co-la-mascota-con-la-que-busca-acercarse-a-pasajeros-de-todas-las-generaciones/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:18:01+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.6297,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GEDPQTIE7ZF6BHH3SU2BFF3HZ4.png?auth=22105e7da7edc583d4b9789178806558064d7aa6da9d0dbda1607bb33a49f3aa&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "21086ce94372b1b9",
+   "titulo": "Detienen en Mazatlán a Rodolfito, señalado como operador de Los Aquiles que conectaba a la facción de Los Mayos con un mando de Los Chapitos",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/detienen-en-mazatlan-a-rodolfito-senalado-como-operador-de-los-aquiles-que-conectaba-a-la-faccion-de-los-mayos-con-un-mando-de-los-chapitos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:17:51+00:00",
+   "capturado": "2026-12-21T05:31:10+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5889,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/CSXXLEDOENHPTAXHPLZASWPAJI.png?auth=f33dda383d38ff6d1de9264c63e5c782e55a251b5df03e50f8cb98c75cfcbcf2&smart=true&width=1920&height=1080",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "1dde00cdc5d5b5e9",
+   "titulo": "Carlos Castillo: Within and Around",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xZ1g5dkc1dUVaUUxENzJBRk5BQ0FrTXV4T0JET3ROUE1HcGw5ZzllYlhzNkJJdDhCMmE5bmRINURKT3Blcll3U3VXeU1DYklkOXdYUWkzSmh2cjNhb243QURVZHhOV0tiY2JxMm1waEdqR0k?oc=5",
+   "dominio": "lenscratch.com",
+   "fuente": "gn-9eefaf9aa88f",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:06:01+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "2ffcc4c83566ee9b",
+   "titulo": "Yadira Ávila denunció fallas en autobús horas antes de morir con su hijo en accidente en Sonora",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmZhN0tDVlAtM3hOeDRvbHlMRkQ5VEh3emlTX0lkZDdEemJ4SGtCV1ZFM0s1ZUlVWk9GNl95U1AxMV9ESXU2b2JpVVhYNlVBOWszM2ljUWttMXdhaXZlaTRoRjhSYVlyZEdYcDFuQzlQRk5DNnJGQXM4Z2h6bGtEazU2V3dFLU8xV0JfVmZIMkIxNTdxc1NGOFBZa0RiZmRicXpIQQ?oc=5",
+   "dominio": "grupoanimal.mx",
+   "fuente": "gn-208187d76ea7",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T11:01:51+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7775,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "5ce80c6e3cd7ce35",
+   "titulo": "México construye desalinizadora más grande de América Latina",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUluUFMyYTRNREplMTgyNzRna0xMQlJZdHFMUEZZS3Rzak9oYVJ4MDB3M1JhS2pMS1Z3WFhSQkE4aDNodml4MGRCRXJGNWRDdFc5cjlGYlVsaW1ZY0xlSHI3XzM2cnpJN1JYb0JTX2Y1Rl9oYzJoVUtrY1hMeGVRUHhxd1JpWTVROFVtUGZWN2RneDU1TzhSS0FldVlvWEpqb2NJQ0lsRQ?oc=5",
+   "dominio": "eldiario.net",
+   "fuente": "gn-7af8efa8b3cd",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:52:25+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7508,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
+  },
+  {
+   "id": "75e96dc4371b08f2",
+   "titulo": "Will Grossmont Union Finally Know Peace? New Trustees Hope So.",
+   "url": "https://voiceofsandiego.org/2026/12/21/will-grossmont-union-finally-know-peace-new-trustees-hope-so/",
+   "dominio": "voiceofsandiego.org",
+   "fuente": "voiceofsd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:26:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://voiceofsandiego.org/wp-content/uploads/2026/12/GrossmontSchoolBoard_013-1024x683.jpg",
+   "rubros": []
+  },
+  {
+   "id": "efa9f09d3e382cf2",
+   "titulo": "How Trump administration visa policy has led to a new wave of family separations",
+   "url": "https://www.kpbs.org/news/national/2026/12/21/how-trump-administration-visa-policy-has-led-to-a-new-wave-of-family-separations",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/4cc71ef/2147483647/strip/false/crop/3000x3000+750+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fd2%2F262401f54e8e8cec0decff764793%2Ffamilyseparationargentina-54.jpg",
+   "rubros": []
+  },
+  {
+   "id": "dbaf254824a81e7b",
+   "titulo": "New Grossmont Union Trustees End Conservative Supermajority, Pledging Change and Stability",
+   "url": "https://voiceofsandiego.org/2026/12/21/new-grossmont-union-trustees-end-conservative-supermajority-pledging-change-and-stability/",
+   "dominio": "voiceofsandiego.org",
+   "fuente": "voiceofsd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://voiceofsandiego.org/wp-content/uploads/2026/12/GrossmontSchoolBoard_010-1024x683.jpg",
+   "rubros": []
+  },
+  {
+   "id": "c99d6e980c8826c8",
+   "titulo": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+   "url": "https://www.kpbs.org/news/health/2026/12/21/social-media-loves-facial-estrogen-cream-dermatologists-are-more-cautious",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/7920392/2147483647/strip/false/crop/3750x3750+625+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2Fcc%2F7a91cd7143198efbe5679270a03b%2Fhbarczyk-npr-skincare-final.jpg",
+   "rubros": []
+  },
+  {
+   "id": "c244c197a43d1cf1",
+   "titulo": "Doomsday prepping is having a mainstream moment. Here's why",
+   "url": "https://www.kpbs.org/news/national/2026/12/21/doomsday-prepping-is-having-a-mainstream-moment-heres-why",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/1d21b5f/2147483647/strip/false/crop/4164x4164+694+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F03%2F5f%2F4ecda56f493d8e4e48f50b0b4e95%2Fdiptych2-2026-12-preppers-nmahon05.jpg",
+   "rubros": []
+  },
+  {
+   "id": "6a51021af5874527",
+   "titulo": "El Niño flooding raises a tough question: should communities move?",
+   "url": "https://www.kpbs.org/news/national/2026/12/21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/3e4fea0/2147483647/strip/false/crop/610x610+207+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F23%2F26d2f07b4f5aa7e125af0520d00c%2Fgettyimages-2306204839.jpg",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "531bc8598f1d6ffe",
+   "titulo": "A new generation of conservatives face an uncertain future after Trump",
+   "url": "https://www.kpbs.org/news/politics/2026/12/21/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/301868d/2147483647/strip/false/crop/5445x5445+1362+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F03%2Fa0%2Faae4f84a4caa905c6d80fd0c7d4f%2Fgettyimages-2310005235.jpg",
+   "rubros": []
+  },
+  {
+   "id": "4a922f50e541d9ec",
+   "titulo": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "url": "https://www.kpbs.org/news/economy/2026/12/21/struggling-americans-turn-to-buy-now-pay-later-loans-for-groceries",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/9f6285b/2147483647/strip/false/crop/2934x2934+734+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F8e%2F22e616ec4216ba10bffcd3d2f08e%2Fbnpl-loans-woo-woa-0795.jpg",
+   "rubros": []
+  },
+  {
+   "id": "0e1c96a1270f9713",
+   "titulo": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+   "url": "https://www.kpbs.org/news/politics/2026/12/21/monumental-midterm-leaves-lessons-questions-heading-into-presidential-election",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T10:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/b9394e1/2147483647/strip/false/crop/3305x3305+826+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F15%2F094a4aeb4661b2dc954333134865%2Fgettyimages-2304497204.jpg",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "e6910fce16af8da5",
+   "titulo": "Brindan Estado apoyo a Gobierno de Tecate - La Voz de la Frontera",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDVGblVmREZLR01XYk90ZGswNldhMlhFeVhkcmpoSW1LbUcyMk96RW0yNE5LUHk1WU03aG5wYkxZT1FfUldhTFRFSzRvSVFoWnJ5NlZTeFFPQmY0eU5WcTBpandYX2dNRkRhdGRFamdGbm5vbEs2RW9fOU5sUlMzUUlZQlV0d0VoYV84TEVHVm1Xc2FLYlRtQQ?oc=5",
+   "dominio": "elsoldetijuana.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T09:58:22+00:00",
+   "capturado": "2026-12-21T05:31:10+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4147,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "0fb306dd85158900",
+   "titulo": "Can Gina Hinojosa stop Texas from working with ICE? She can scale it back, but not stop deportations",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHFleVM1RXRpY3AyOXJHTW85aEJtdDFZdlBNbWJ4QWg4Z3p5T1VUOVRaSEVLUHpXSU5pVjFaUjdwNV9OV19SbWR1dnBKMl93a3JmbkZVQmlCRU1RUXB1REZCQk5heWs5VWZKWGZZdHFiSVQ3X0ZEQkNCSGg3LXVnVFNCcVhfZ2thVnVkcTUwTU81aTlsWHJDZGJpTUV3NlJueGdsZV9tNE8teU1KQzRWZkRidmZaSmhOYnJBNS1R?oc=5",
+   "dominio": "nacionale.com",
+   "fuente": "gn-261bc6de605e",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T09:49:15+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "89a16f3fa144dcdd",
+   "titulo": "Conagua inaugura primer quiosco de agua y sistema de captación de lluvia en San Quintín",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU0RjX09ncnotaFVKeFdqdmxHR3pjT1p1UDNqQ2VCQTJvZmtyZlc4N0NUSk5CNEdGUGtmbW1HWHUwWHUyZDBXdzNVQzlBTml1cEswNWJSV05DRVM4LXNUWkdhQk5hNVhWZzY2WThYNnQyRFJnbFdPMFNZeUZENFZrTVhBc0NkOWNYVVRUdUlRNDJENHpWcjYwQmNGdzRpbmZpY0JSdXNwZURiaE56cVRab1NMcS1mZlk4NTdqZ3VuVEhBWW5lSlVVbg?oc=5",
+   "dominio": "sociedad-noticias.com",
+   "fuente": "gn-b4bf210d5652",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T09:25:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5002,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "0a929e9d2e155754",
+   "titulo": "Terremoto leve mag. 3.3 - Mexico: 91 km Al NOROESTE De SAN FELIPE, BC, Monday 21 Dec 2026 a las 01:36 (Hora Mexico_City)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWRjSEM0RmRRbmVJZnJFTWlXWWVsTzM5UXVpVWh4ZHZmMy1TbjNobEg4cTAtVlgyWFVjYkNielR3MVp5M2FJOVJRZ3ZMNzAzcFc3Y1Y0QzhlTjA3QlpMY1lKVWNyb2FjSU9OZTBkSW11N0FqV2hnQ1dlLVhyRWxPWEF0MlJBVkZqX3Mxd3NsNTNDSEpmTXpNVkxEYVVpLTQ2VU1kSVBFNnd5RnRzRUZUT3pCRnozeGo3a0oxT0IyY19VZVJlSnJ4U0xMb0F3Q0k?oc=5",
+   "dominio": "volcanodiscovery.com",
+   "fuente": "gn-13afd86dbb5f",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T08:16:01+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6888,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
+   "id": "19130971ad146b21",
+   "titulo": "¿Qué alimentos para recalentado no debes dejar fuera toda la noche? Pavo, pierna, tamales y otros platillos navideños necesitan refrigeración para evitar riesgos a la salud",
+   "url": "https://www.elimparcial.com/estilos/2026/12/21/que-alimentos-para-recalentado-no-debes-dejar-fuera-toda-la-noche-pavo-pierna-tamales-y-otros-platillos-navidenos-necesitan-refrigeracion-para-evitar-riesgos-a-la-salud/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T08:02:10+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7321,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/JSGEUYXLRFED5B3M6F6W52ARY4.png?auth=48bfe54b03126ea9c693d738b27b105d1a59ba71ad08e4048bdd8f9091c61f2a&smart=true&width=1536&height=1024",
+   "rubros": []
+  },
+  {
+   "id": "b197fc570695dab2",
+   "titulo": "Inicia rehabilitación de calles en Camalú",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3QtQ2VQQW1GSTlwYUtZQkljUlRxS1ZSTm1XRkgweUh1ZWpWNDJZM2tQa1JzQ2s0dlBSbHZHbjdQY3NmSVhMeWNWMEgyUG9tc1ZlMGhyUXk0eU5mU0NxM0gtZmZELXloSHloWmJLOUx4Z1lsaEgyWlZKOGdUaWlFRF92VG5fOGdYZzZJN3pMYjBEaGZ1ZXJQZDNod2dwdw?oc=5",
+   "dominio": "elvigia.net",
+   "fuente": "elvigia",
+   "zona_medio": "Ensenada",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T08:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6339,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "5a54300bd7465fe8",
+   "titulo": "Dotan de agua purificada a San Quintín",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZzljRFZZTi1jQzd5Z2tURlNOdkx3clN3dzRqZzMzMGhyUVVtZnM2Qy1SRkhQazhiRVFhcGlGQnpMOGY5d0libTBld3RnODRQMURBb1JubGVuX1NDdjVlMmN2TWlIY05LalpQVHByZ0lsVTB1YkdZajB4akhSWXo3LWpxS1ZBeWNqTzRN0gGmAUFVX3lxTE9NT2t0bjBGRVQ1bU94TG5UVkpwNmJtVDdmNjh1LWpoNVNYNXpsdGhOdi1VSkdyMjVXOUcxQzF1T0RXeFBmaUIwZjQyNWdTdEdMOHNYR2k3LTF4UmQ0S2VIZmpQYW5fREhvWVJ0bWNyMTJoMXlkeDF4Yl9sSTJ0WVl1bkhGalhxckdEVGU3bF9MVklxUWJZSUZYcmhtbHVYdDdIdVI1R0E?oc=5",
+   "dominio": "razon.com.mx",
+   "fuente": "gn-0d0db12e92ff",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T08:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4862,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "d6103bec551e1bd4",
+   "titulo": "La taquilla mundial del cine crece 6% y alcanza 31 mil 500 millones de dólares en 2026, pero la asistencia sigue por debajo de los niveles previos a la pandemia y anticipan una caída en los ingresos para 2027",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/la-taquilla-mundial-del-cine-crece-6-y-alcanza-31-mil-500-millones-de-dolares-en-2026-pero-la-asistencia-sigue-por-debajo-de-los-niveles-previos-a-la-pandemia-y-anticipan-una-caida-en-los-ingresos-para-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T07:46:18+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5723,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GY74JH3LDBEIFPSNO5FAR6ZGD4.jpg?auth=c2571db97e4b4cde1431f3fbeaf05356e24cfa065d9ffb9037605f12f5511305&smart=true&width=1920&height=1152",
+   "rubros": []
+  },
+  {
+   "id": "96024c044e7d5591",
+   "titulo": "Tigres apuesta por el brasileño Tiago Nunes para recuperar protagonismo",
+   "url": "https://www.uniradioinforma.com/deportes/tigres-apuesta-brasileno-tiago-nunes-recuperar-protagonismo-n920730",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T07:33:00-07:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6574,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b2938a2a5a48.png",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "e2401085783dc7a9",
+   "titulo": "China reporta tres casos de coronavirus MERS y una muerte en personas mayores de 50 años; la OMS investiga el origen de los contagios",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/china-reporta-tres-casos-de-coronavirus-mers-y-una-muerte-en-personas-mayores-de-50-anos-la-oms-investiga-el-origen-de-los-contagios/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T07:23:13+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5583,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NJ7M3MPQ25H4JPFLGEMK5FCOYU.jpg?auth=750382caf433a483af5c1fa5ec6b62b9d464015b4a308d5a0a619429df85017e&smart=true&width=2200&height=1576",
+   "rubros": []
+  },
+  {
+   "id": "95c4a961b4736505",
+   "titulo": "Light mag. 3.1 earthquake - 50 km northwest of San Felipe, Estado de Baja California, Mexico, on Monday, Dec 21, 2026, at 12:45 am (Mexico_City time)",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVdaQjFPamRIMXFST3dIa1IwNGo3aHo2N0xib0JMRHdkRUFKYXdQcW5BLVFqS3VHRG43YmFZWTE5QV9IWlFiNnZCS3RyYWI2UVR1UWd6YU9taV9mazZMeExxM2RqTzhfMVJyVHJwN0Utc1lNZjhtR01vdkwzSzExMlUzN3puWEtub0Q2c3RzdTM5V0Jhc05QXzVwTWJLZ2l1ZjUxbm16azNwUVVnVWFWWHc0dFhVVXhqVzVDNU1lNGRVM3I2Rk1wbXRwdHB3Zw?oc=5",
+   "dominio": "volcanodiscovery.com",
+   "fuente": "gn-13afd86dbb5f",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T07:16:30+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5884,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
+   "id": "51e685a69ff17378",
+   "titulo": "Estados Unidos registra 42% menos muertes por sobredosis desde su punto máximo y Ron Johnson atribuye el descenso a la cooperación con México contra el narcotráfico",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/estados-unidos-registra-42-menos-muertes-por-sobredosis-desde-su-punto-maximo-y-ron-johnson-atribuye-el-descenso-a-la-cooperacion-con-mexico-contra-el-narcotrafico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T07:14:15+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.49,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4JPN7CRNYFHGNPELVNFWYSS3IE.jpg?auth=35216855ad4d92e0ecc8676c23e861a16a6c05496fc6694a176d8d6b3956459a&smart=true&width=1500&height=1040",
+   "rubros": []
+  },
+  {
+   "id": "8ab8fc25369b8499",
+   "titulo": "Detienen a tres personas con órdenes de aprehensión en Tijuana",
+   "url": "https://www.elimparcial.com/tij/policiaca/2026/12/20/detienen-a-tres-personas-con-ordenes-de-aprehension-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:52:36+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5577,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/BAIKDQV7NND6BNS4FJFTL3OXYE.jpeg?auth=1265a07e1fbc6168f5b9b5e6182eff8e8a7f5f906fffec96b776a2f137e67b37&smart=true&width=1599&height=899",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "6c38f74dada69a3c",
+   "titulo": "Niurka Marcos gana La Granja VIP 2 y se lleva el premio de dos millones de pesos tras 15 semanas de competencia",
+   "url": "https://www.elimparcial.com/espectaculos/2026/12/20/niurka-marcos-gana-la-granja-vip-2-y-se-lleva-el-premio-de-dos-millones-de-pesos-tras-15-semanas-de-competencia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:47:51+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.6433,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ATUDWE5APJD3FNGIZDN72OHSSA.png?auth=6da0a53fb735381ff7fb0fedc0ea9a2138aa07be022464ff608013184d7079d9&smart=true&width=1200&height=780",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "110cd631ef160533",
+   "titulo": "Jalisco y la ONU presentan programa de transformación digital para comunidades vulnerables",
+   "url": "https://www.elimparcial.com/tecnologia/2026/12/20/jalisco-y-la-onu-presentan-programa-de-transformacion-digital-para-comunidades-vulnerables/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:40:16+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4853,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/DRMISQGHMREVBD6VRQA7UF2P2M.jpg?auth=24a77a9fa5ca57e2b1b1f83946823b7f15b1665327a523d70d1c9d9abaf07591&smart=true&width=4773&height=3602",
+   "rubros": []
+  },
+  {
+   "id": "ddb7cbf2d5d5f430",
+   "titulo": "Lluvias, fuertes vientos y oleaje: SSPCM emite recomendaciones ante frente frío en Tijuana",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/20/lluvias-fuertes-vientos-y-oleaje-sspcm-emite-recomendaciones-ante-frente-frio-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:35:43+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4666,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5O6ISWW7XJEFHMF26IF6UR456Y.jpeg?auth=bcf629d4d9a3f759c16d8bc1eae2a20afdba60848e812344f0a59ed3d2531048&smart=true&width=1040&height=694",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "56d1eeae54b6a63e",
+   "titulo": "Los vientos anabáticos y catabáticos explican por qué el aire sube y baja por las montañas debido a los cambios de temperatura, un fenómeno que puede provocar corrientes de más de 200 km/h capaces de levantar nieve y reducir la visibilidad: ¿Cómo se forman?",
+   "url": "https://www.elimparcial.com/mundo/2026/12/20/los-vientos-anabaticos-y-catabaticos-explican-por-que-el-aire-sube-y-baja-por-las-montanas-debido-a-los-cambios-de-temperatura-un-fenomeno-que-puede-provocar-corrientes-de-mas-de-200-kmh-capaces-de-levantar-nieve-y-reducir-la-visibilidad-como-se-forman/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:28:29+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5346,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/XDU5CCWUB5FLZL4FCTEZHNBMBM.jpg?auth=38b20ca880d0f08cf759041e55f645d33d4cdf71cd225e54dfc8b9236771ea07&smart=true&width=1280&height=800",
+   "rubros": []
+  },
+  {
+   "id": "abb6bcc995138675",
+   "titulo": "Detienen a hombre señalado por homicidio con arma punzocortante en Tijuana",
+   "url": "https://www.elimparcial.com/tij/policiaca/2026/12/20/detienen-a-hombre-senalado-por-homicidio-con-arma-punzocortante-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:18:58+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.48,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/N4E2VV37AZHF5DUQJSRLGNMT5I.png?auth=fd893ec0ef6cfd6d8fcd3044d648d638a165e855adccb8059e5f5d11becf3b1f&smart=true&width=865&height=585",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "ecc386b35204ba18",
+   "titulo": "Indep logra recaudación histórica; supera los 150 mdp en gran subasta decembrina",
+   "url": "https://jornadabc.com.mx/region/indep-logra-recaudacion-historica-supera-los-150-mdp-en-gran-subasta-decembrina/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:13:13+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4286,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "bd774d27f37f043c",
+   "titulo": "La tala ilegal de árboles podría llevar a prisión preventiva en México con una propuesta del PVEM que también busca elevar las penas hasta 13 años de cárcel",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/la-tala-ilegal-de-arboles-podria-llevar-a-prision-preventiva-en-mexico-con-una-propuesta-del-pvem-que-tambien-busca-elevar-las-penas-hasta-13-anos-de-carcel/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:12:06+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6971,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GGH6OKDCI5AONOL2YKPLH5KY5E.png?auth=d3f844a3efcefce0695468d38037fe46d81fb1ecd3227e803a2a409bb4b1b213&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "1ca0db61d4507e62",
+   "titulo": "Más de 220 mil menores enfrentan órdenes de deportación en Estados Unidos, donde las cortes migratorias aceleran los casos y dos de cada tres resoluciones contra niños se emiten por no acudir a las audiencias",
+   "url": "https://www.elimparcial.com/mundo/2026/12/20/mas-de-220-mil-menores-enfrentan-ordenes-de-deportacion-en-estados-unidos-donde-las-cortes-migratorias-aceleran-los-casos-y-dos-de-cada-tres-resoluciones-contra-ninos-se-emiten-por-no-acudir-a-las-audiencias/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T06:11:23+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8321,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WR3KPALJDNGWXH3JHBPBY5Q46A.jpg?auth=7ec7f60c7fc4e0c25ca7461408c73d4ffba79de348f6609595a0e8898ba5fd83&smart=true&width=1480&height=833",
+   "rubros": []
+  },
+  {
+   "id": "ec56af827690d2d9",
+   "titulo": "Cuba está lista para defender su soberanía ante una posible agresión militar de EU, dice su embajador ante la ONU",
+   "url": "https://jornadabc.com.mx/region/cuba-esta-lista-para-defender-su-soberania-ante-una-posible-agresion-militar-de-eu-dice-su-embajador-ante-la-onu/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:56:18+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5405,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "196d2256c079e39c",
+   "titulo": "Productores de frijol recibirán 24 mil pesos por tonelada mediante un pago directo del Gobierno, mientras Sader prepara la apertura de centros de acopio y amplía el registro para quienes quedaron fuera de los programas sociales",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/productores-de-frijol-recibiran-24-mil-pesos-por-tonelada-mediante-un-pago-directo-del-gobierno-mientras-sader-prepara-la-apertura-de-centros-de-acopio-y-amplia-el-registro-para-quienes-quedaron-fuera-de-los-programas-sociales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:47:20+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6104,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/3MDGE4OB4VGT7BCJQQBTVIMF5Q.png?auth=eeadeb86cc92fc509b8249ceda7aac33cfb8fbb0c3febe16f4724e6240a67c40&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "c5d4da4ab2110d3a",
+   "titulo": "Mientras los hoteles de Los Cabos cobran hasta 30 mil pesos por noche y el alto costo de las propiedades deja a los trabajadores del turismo sin posibilidad de comprar una casa, Sheinbaum entregó 228 viviendas a familias que vivían en asentamientos precarios y ahora podrán pagar mensualidades de mil 800 pesos para tener un hogar propio",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/mientras-los-hoteles-de-los-cabos-cobran-hasta-30-mil-pesos-por-noche-y-el-alto-costo-de-las-propiedades-deja-a-los-trabajadores-del-turismo-sin-posibilidad-de-comprar-una-casa-sheinbaum-entrego-228-viviendas-a-familias-que-vivian-en-asentamientos-precarios-y-ahora-podran-pagar-mensualidades-de-mil-800-pesos-para-tener-un-hogar-propio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:39:11+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8724,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/CJHOBP3YYBFHDNNTRRCXIEC5JI.png?auth=1c09bf274de4d698cc5e3e60d3453796f6205e615d5b33afa0e2537481687beb&smart=true&width=1920&height=1080",
+   "rubros": [
+    "economia",
+    "turismo"
+   ]
+  },
+  {
+   "id": "ab7f6aa3dc65c13f",
+   "titulo": "Disparó contra una camioneta donde viajaba una familia e hirió a un hombre en el Valle de Mexicali",
+   "url": "https://www.elimparcial.com/mxl/policiaca/2026/12/20/disparo-contra-una-camioneta-donde-viajaba-una-familia-e-hirio-a-un-hombre-en-el-valle-de-mexicali/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:33:23+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7605,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/6D52D6LJ6ZCKFC2AB6BLOBV3Y4.jpeg?auth=be329b4c118f6c9e87a100fc19b35f2aed9ea81921dcbb599eed6c7d0bcbd8ef&smart=true&width=1152&height=864",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "c897fb3d5a13be9b",
+   "titulo": "Tras poner bajo investigación a gobernadores y anunciar denuncias por posibles desvíos de recursos, la ASF suspende los plazos legales durante sus vacaciones decembrinas",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/tras-poner-bajo-investigacion-a-gobernadores-y-anunciar-denuncias-por-posibles-desvios-de-recursos-la-asf-suspende-los-plazos-legales-durante-sus-vacaciones-decembrinas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:31:41+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7013,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4OKPVRLUBJDEDES6FMBMZYVSL4.png?auth=d0c7da5ed72fe33b71332789780aadee3f96284f977b230e6e63899ba20c2088&smart=true&width=1920&height=1080",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "55f580c23edbdb29",
+   "titulo": "En medio del caso UIF Mariana Rodríguez oferta 230 piezas de ropa rumbo al 2027",
+   "url": "https://www.elimparcial.com/mexico/2026/12/20/en-medio-del-caso-uif-mariana-rodriguez-oferta-230-piezas-de-ropa-rumbo-al-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:25:46+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7058,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/R6XJOCWA7FAI7HMG3DLFXLNYSA.jpeg?auth=216978301b0aebb6697acebfa2b93e3ec17a6dade8fea8c069d6916e5c12dc0b&smart=true&width=739&height=572",
+   "rubros": []
+  },
+  {
+   "id": "d1f3a7f63a767a45",
+   "titulo": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+   "url": "https://www.kpbs.org/news/national/2026/12/20/frankie-valli-frontman-of-four-seasons-and-inspiration-behind-jersey-boys-musical-dies-at-92",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T05:25:31+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/a98360b/2147483647/strip/false/crop/663x663+181+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F78%2F0f4e3094464e9e0da8076c1bb4a0%2Fgettyimages-616144212.jpg",
+   "rubros": []
+  },
   {
    "id": "c7046be6109a1f9c",
    "titulo": "Empresas que dejaron a sus trabajadores sin aguinaldo después de la fecha límite podrían enfrentar denuncias ante los tribunales laborales que ya alistan su atención",
@@ -53,32 +2078,6 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/4TAVMDUVMNFZ3G7LIJBHUBNANA.jpeg?auth=7b0dc2742e44ed1b3013a10f6c3b37b72de825526e019061e0845f8a1da0817a&smart=true&width=1152&height=864",
-   "rubros": [
-    "seguridad"
-   ]
-  },
-  {
-   "id": "21086ce94372b1b9",
-   "titulo": "Detienen en Mazatlán a Rodolfito, señalado como operador de Los Aquiles que conectaba a la facción de Los Mayos con un mando de Los Chapitos",
-   "url": "https://www.elimparcial.com/mexico/2026/12/20/detienen-en-mazatlan-a-rodolfito-senalado-como-operador-de-los-aquiles-que-conectaba-a-la-faccion-de-los-mayos-con-un-mando-de-los-chapitos/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-21",
-   "publicado": "2026-12-21T05:06:29+00:00",
-   "capturado": "2026-12-21T05:31:10+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.5889,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/CSXXLEDOENHPTAXHPLZASWPAJI.png?auth=f33dda383d38ff6d1de9264c63e5c782e55a251b5df03e50f8cb98c75cfcbcf2&smart=true&width=1920&height=1080",
    "rubros": [
     "seguridad"
    ]
@@ -190,6 +2189,29 @@
    "rubros": []
   },
   {
+   "id": "216823b6be36f38c",
+   "titulo": "Sedeti reporta reducción de 20% en pases médicos y anuncia App para monitorear cruces fronterizos",
+   "url": "https://www.uniradioinforma.com/sociedad/sedeti-reporta-reduccion-20-pases-medicos-anuncia-app-monitorear-cruces-fronterizos-n920436",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T04:45:00-07:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7223,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "310988f2d35e6a5d",
    "titulo": "Es tiempo de mujeres en Sonora: Lorenia Valles",
    "url": "https://www.elimparcial.com/son/sonora/2026/12/20/es-tiempo-de-mujeres-en-sonora-lorenia-valles/",
@@ -292,33 +2314,6 @@
    "rubros": []
   },
   {
-   "id": "e6910fce16af8da5",
-   "titulo": "Brindan Estado apoyo a Gobierno de Tecate - La Voz de la Frontera",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDVGblVmREZLR01XYk90ZGswNldhMlhFeVhkcmpoSW1LbUcyMk96RW0yNE5LUHk1WU03aG5wYkxZT1FfUldhTFRFSzRvSVFoWnJ5NlZTeFFPQmY0eU5WcTBpandYX2dNRkRhdGRFamdGbm5vbEs2RW9fOU5sUlMzUUlZQlV0d0VoYV84TEVHVm1Xc2FLYlRtQQ?oc=5",
-   "dominio": "elsoldetijuana.com.mx",
-   "fuente": "soltij",
-   "zona_medio": "Tijuana",
-   "zonas": [
-    "Tecate"
-   ],
-   "delegaciones": [],
-   "alcance": "zona",
-   "fecha": "2026-12-21",
-   "publicado": "2026-12-21T03:51:43+00:00",
-   "capturado": "2026-12-21T05:31:10+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.4147,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "origen": "busqueda_web",
-   "descubierta_por": "bq_tecate",
-   "rubros": []
-  },
-  {
    "id": "a6a42060ff402b60",
    "titulo": "Fotos de la semana: Un mago en los semáforos, choques, volcaduras y reconocimiento a las madres buscadoras",
    "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/20/fotos-de-la-semana-un-mago-en-los-semaforos-choques-volcaduras-y-reconocimiento-a-las-madres-buscadoras/",
@@ -367,6 +2362,35 @@
    },
    "rubros": [
     "clima"
+   ]
+  },
+  {
+   "id": "69ce138a3990bb9b",
+   "titulo": "Con restitución de tierras a jornaleros de San Quintín y al pueblo yaqui, presidenta Claudia Sheinbaum concluye gira por el noroeste del país",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOalNPV2t3OHlFNHFWenVPc0N4NGlJOWJyZTJHbnJFNkhUYl9rMW50azJnQWtYT0pYZzRXX2RXOE9kZWtfaWo2RG54NlVkM0RoY0ZUNW1uQmZMeWJHR1VvREVzOVhsdUxrdEtNb3hYdWE1TXltT280RWN6VUtDRkFkOTkzb2ljOUVNNnFvVHdRQjlqTVFDTWRsQkplcDBYYUo1d2FJelZYZVZaZ3dnSkU1aFdJSlU1U3o2cGtJMXBkMGdrN0dTelUwMUNsX1lXRTBNeXNZVlZnNzdyV2hHc2RNWS1vNUtNeEtYSDlvN09aNHcwRk5LNWsyZA?oc=5",
+   "dominio": "edomexaldia.com",
+   "fuente": "gn-ccff26063b4f",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T03:18:41+00:00",
+   "capturado": "2026-12-21T05:31:10+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4815,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": [
+    "politica"
    ]
   },
   {
@@ -422,35 +2446,6 @@
    ]
   },
   {
-   "id": "69ce138a3990bb9b",
-   "titulo": "Con restitución de tierras a jornaleros de San Quintín y al pueblo yaqui, presidenta Claudia Sheinbaum concluye gira por el noroeste del país",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOalNPV2t3OHlFNHFWenVPc0N4NGlJOWJyZTJHbnJFNkhUYl9rMW50azJnQWtYT0pYZzRXX2RXOE9kZWtfaWo2RG54NlVkM0RoY0ZUNW1uQmZMeWJHR1VvREVzOVhsdUxrdEtNb3hYdWE1TXltT280RWN6VUtDRkFkOTkzb2ljOUVNNnFvVHdRQjlqTVFDTWRsQkplcDBYYUo1d2FJelZYZVZaZ3dnSkU1aFdJSlU1U3o2cGtJMXBkMGdrN0dTelUwMUNsX1lXRTBNeXNZVlZnNzdyV2hHc2RNWS1vNUtNeEtYSDlvN09aNHcwRk5LNWsyZA?oc=5",
-   "dominio": "edomexaldia.com",
-   "fuente": "gn-ccff26063b4f",
-   "zona_medio": "estatal",
-   "zonas": [
-    "San Quintín"
-   ],
-   "delegaciones": [],
-   "alcance": "zona",
-   "fecha": "2026-12-21",
-   "publicado": "2026-12-21T03:04:13+00:00",
-   "capturado": "2026-12-21T05:31:10+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "favorable",
-    "confianza": 0.4815,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "origen": "busqueda_web",
-   "descubierta_por": "bq_sanquintin",
-   "rubros": [
-    "politica"
-   ]
-  },
-  {
    "id": "575447c844befc5c",
    "titulo": "Mexicali vence 5-3 a Algodoneros y termina con marca perfecta de 6-0 ante Guasave",
    "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/20/mexicali-vence-5-3-a-algodoneros-y-termina-con-marca-perfecta-de-6-0-ante-guasave/",
@@ -499,6 +2494,33 @@
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/NCBTSM3OGJFMJGNMFT7OP5OG24.jpg?auth=3d7f6f38d60f57ccdeea6ab46be91d4a2d9785b3fa6de0ea958385c2580f3040&smart=true&width=4256&height=2832",
    "rubros": []
+  },
+  {
+   "id": "d9ad15c4ad6e958a",
+   "titulo": "Detectan disparidad sobre desaparecidos",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/detectan-disparidad-sobre-desaparecidos-33683548",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T03:00:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5708,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
   },
   {
    "id": "a9f60bc3a131f115",
@@ -550,6 +2572,33 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "rubros": []
+  },
+  {
+   "id": "7ef1bfc2a189e767",
+   "titulo": "Light mag. 3.9 earthquake - 95 km southeast of San Felipe, Estado de Baja California, Mexico, on Sunday, Dec 20, 2026, at 11:44 am (Mexico_City time)",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWwtdm5Ia1JmcUgyRjAwZHdXbW5aNHJYTTdFSm1NR1pUbDNEc2wxc0FILTdSSlhDSHJhNEMyeE5vUXdBVDFYLUNSLVdkWElyZFd5OHJGdzZqc0ZuOV91VEExS2wxQ3p3N1hvSmxhZUVFQjAyc3pJQmYtYzFlSkJKM01RT01jWjgyMnBwRFFWQ0djTDJLWVBKdG5ub25tWUdRSWFjdnBNYkJiQXMxNW41QWl2MzNNelBmOXRMX1I5d05oS09YQ2hTNldqdk0?oc=5",
+   "dominio": "volcanodiscovery.com",
+   "fuente": "gn-13afd86dbb5f",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T02:31:32+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5857,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
    "rubros": []
   },
   {
@@ -628,6 +2677,35 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/QHUEAQMIYBHBBJCE6Z6BEWZHAQ.jpeg?auth=f0318e5a51092c08069be93396ea504780f26c9df607b4fc29bf6e4fa08e362c&smart=true&width=894&height=1116",
    "rubros": [
     "seguridad"
+   ]
+  },
+  {
+   "id": "51c41aea7bcc1ecb",
+   "titulo": "Registran sismo de magnitud 3.9 al sureste de San Felipe, Baja California",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUC1DSkNVM2lELWFiZ21oRmRCOVRYX1R1M3VYVlRYdU1DM2JxVDVVMW1WSDlSMHdGZWtrSzdXbDZuM184QnN5bEJWVElkN2NNYkpsc1QxRFpDWXJXM0IzLXFMdHFPQVVsU2FsMlFhVDBTb0hROTltamZVVHpzR0FCRi1XdlVfWGlLOGZ4Tk5Qa0ZadWs4UDdNU1o4djhhWV9RTEpUR3BLTkplRG5CSkx0bG44NUI5Ymd5UE9nd3RJdy10YVdlN1llTS1VSUxJZTJSb2JxbUFrY0JncTd6WXdwLUlJLU5PQ3Y2cndhcFMxZw?oc=5",
+   "dominio": "heraldodemexico.com.mx",
+   "fuente": "gn-507c32aa93b3",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T02:07:59+00:00",
+   "capturado": "2026-09-18T17:25:41+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5162,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "clima"
    ]
   },
   {
@@ -1094,6 +3172,31 @@
    "rubros": []
   },
   {
+   "id": "a1f51db145fd2230",
+   "titulo": "Un ser sintiente no es un regalo; Secretaría de Medio Ambiente de Baja California llama a un compromiso responsable",
+   "url": "https://www.uniradioinforma.com/sociedad/un-ser-sintiente-regalo-secretaria-medio-ambiente-baja-california-llama-compromiso-responsable-n920280",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T01:00:00-07:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4289,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "23bce85fc67c73dd",
    "titulo": "Baja California reporta consumo turístico de 118 mil 548 millones de pesos",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1dqdHVibDhQa2dDbHptYnFNY0VYUGw2VGI1RW9UY05OdGdqZUt1VmJtXzRQRmg2YW9lTmQzRzBuUDc4d0JDNkp1ajhsdHlBeUZMOTdzaXMtQWo3RlJhdUI5WW9sM01FNjNfMjRjX3MzVEtxZ1h4YlVNTGhEN1NvcUxObFN5Rkk?oc=5",
@@ -1353,6 +3456,28 @@
    ]
   },
   {
+   "id": "026cf67a90ccc9ad",
+   "titulo": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+   "url": "https://www.kpbs.org/news/science-technology/2026/12/20/many-americans-balk-at-ai-in-a-new-poll-timothee-chalamet-is-right-there-with-them",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:08:55+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/52b1d6f/2147483647/strip/false/crop/4249x4249+1062+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F86%2Fe4f049684e68812945da44249f27%2Fgettyimages-2308470653.jpg",
+   "rubros": [
+    "ia"
+   ]
+  },
+  {
    "id": "89b915fe317e53e4",
    "titulo": "Familia de César García Galindo deberá esperar hasta 4 meses para pruebas de ADN y repatriación",
    "url": "https://oem.com.mx/elsoldetijuana/local/familia-de-cesar-garcia-galindo-debera-esperar-hasta-4-meses-para-pruebas-de-adn-y-repatriacion-33685490",
@@ -1424,6 +3549,116 @@
    ],
    "rubros": [
     "clima"
+   ]
+  },
+  {
+   "id": "ceb05fb8c8898753",
+   "titulo": "El pensamiento atravesao de Nopales.",
+   "url": "https://afntijuana.info/cartones/185655_el_pensamiento_atravesao_de_nopales",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6849,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/curry-21122026.jpg&w=500&h=250",
+   "rubros": []
+  },
+  {
+   "id": "b1cec293a963fef7",
+   "titulo": "Murió Frankie Valli, líder de The Four Seasons, a los 92 años",
+   "url": "https://afntijuana.info/espectaculos/185652_murio_frankie_valli_lider_de_the_four_seasons_a_los_92_anos",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4844,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/fv-21122026.jpg&w=500&h=250",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "633e3fe489d5bec3",
+   "titulo": "Costos laborales, recesión y controles administrativos frenan apertura de empresas en BC",
+   "url": "https://afntijuana.info/empresarial/185654_costos_laborales_recesion_y_controles_administrativos_frenan_apertura_de_empresas_en_bc",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9116,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/patrones-21122026.jpg&w=500&h=250",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "4763546fdced5e21",
+   "titulo": "Restricciones presupuestales y escasez energética tiran construcción en BC",
+   "url": "https://afntijuana.info/empresarial/185653_restricciones_presupuestales_y_escasez_energetica_tiran_construccion_en_bc",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9618,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/produccion-21122026.jpg&w=500&h=250",
+   "rubros": [
+    "economia"
    ]
   },
   {
@@ -1711,6 +3946,58 @@
    ]
   },
   {
+   "id": "f7f42fb872b145f0",
+   "titulo": "Baja California registra 118 mil millones de pesos en consumo turístico",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGhBRFA0TjlzWXBVVlVPZzdPV25uVmVFU0U3SE5ZYkpoM1NDeDI4Q1p1dGVuMnRCSzhmU29OemJFejBzLURoMnB6Rm5qZEtUV3BSNmRhbnRFaXd6OFl0RUdfT3FiaGlBZ05wYkNFdjZWTWJ1Q1BUMzI0UXVjcWRnQ05ubjIxOUUtb1hvRDE3dGhlems2cEctV2ZUUU45YTNpNi1mdE5UTHUteEhXMVhtQWR0UEQ?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T23:10:09+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5656,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
+   "id": "b568390f59ce9686",
+   "titulo": "a64b8b95-180f-44ce-863c-4fd895420cca",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUXZVZ2pHUHpVS3c4T0ZZNzhHRG9Iblk5akpjQnNJWVlFVXNGTkpwT1J2QU5lOUdmZWNselVnczRDSi10X1dKNU16YU0tMVJDUlpoYlFEOXpmQlNqeGpVekxaWnUxTld4NUJkaGZqOGctQXYtWHJRMHZaVGxHYUFwS2FaUmR4ejZwSnFRSkdodGVUQnBUT2NPVF9PdkViWU4wTlNyWElrNG5QY1BtRWVpWW5nR0l4bk1lR0l6bFUybG83VTl4NS1JLVRCX3N4SHFPdER5UTFzNjhOc2E0MmtNNG5VUjAwQQ?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T23:08:46+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6556,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
    "id": "988920acbb0b479d",
    "titulo": "Transporte público de Hermosillo reduce sus camiones por vacaciones: habrá menos de 100 unidades en Navidad y Año Nuevo",
    "url": "https://www.elimparcial.com/son/hermosillo/2026/12/20/transporte-publico-de-hermosillo-reduce-sus-camiones-por-vacaciones-habra-menos-de-100-unidades-en-navidad-y-ano-nuevo/",
@@ -1753,6 +4040,31 @@
    "postura": {
     "etiqueta": "neutral",
     "confianza": 0.6923,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "ab63801065e376d5",
+   "titulo": "Refuerzan llamado a evitar quemas y basureros clandestinos en Baja California",
+   "url": "https://www.uniradioinforma.com/sociedad/refuerzan-llamado-evitar-quemas-basureros-clandestinos-baja-california-n919993",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T23:00:00-07:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5031,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
@@ -2209,28 +4521,31 @@
    "rubros": []
   },
   {
-   "id": "12d2cf1be2236684",
-   "titulo": "Por falta de documentación, Profepa clausura tres establecimientos en Oaxaca donde se encontraron 3.8 toneladas de carbón de encino, pasle y tierra de monte, recursos esenciales para el equilibrio de los ecosistemas",
-   "url": "https://www.elimparcial.com/mexico/2026/12/20/por-falta-de-documentacion-profepa-clausura-tres-establecimientos-en-oaxaca-donde-se-encontraron-38-toneladas-de-carbon-de-encino-pasle-y-tierra-de-monte-recursos-esenciales-para-el-equilibrio-de-los-ecosistemas/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
+   "id": "56daba7c9a85ce25",
+   "titulo": "Ante lluvia, viento y heladas, Secretaría de Salud llama a proteger a grupos vulnerables",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOElBY29KLV9ZLUk3ME15SWltTEdsSzNobmpuWElfdnRpU0R6WjMzODlEM21lWFRDRGpTSXJfVWlBdklBUkp2U254eE9KUlNjMnhWdk0tckN2M0p1OFUxM3lLbUNXMFNpcDV3VndEd3NqSVF3QnNVZ2JwbmpxRFNQT2pmakpxOXBob3N6S1VqSElmckpGYUY1WFgtYVd0bTVSNC1zM2dJX0VPZ3pxaGk0MHFJbFRNZUs2TXpUZ2xicDhRZkJDV0pjUg?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
    "zona_medio": "estatal",
    "zonas": [],
    "delegaciones": [],
-   "alcance": "fuera",
+   "alcance": "nacional",
    "fecha": "2026-12-20",
-   "publicado": "2026-12-20T21:59:57+00:00",
-   "capturado": "2026-12-20T21:33:43+00:00",
+   "publicado": "2026-12-20T21:59:58+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
    "figuras": [],
    "postura": {
     "etiqueta": "adversa",
-    "confianza": 0.8495,
+    "confianza": 0.5145,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
-   "imagen": "https://www.elimparcial.com/resizer/v2/ZYS4TDIJZFGILNLTG7B33BM3M4.jpg?auth=6facc8be7f69c90d7cce3d34a4cf23c8a6b05cfde0a6318107f6d6d1f2a52f44&smart=true&width=1200&height=780",
-   "rubros": []
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "clima"
+   ]
   },
   {
    "id": "f90e83ef05d1e88b",
@@ -2330,30 +4645,6 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/AUKO6FJRKJFCBE5Y6HV7DKWKIY.jpg?auth=2251608d5daeb18c0ee659444863b35f0ab513cdeb9646b63825827dc6548d2c&smart=true&width=1200&height=780",
-   "rubros": []
-  },
-  {
-   "id": "1c09d87f1a0da838",
-   "titulo": "“Escuchaba a mucha gente pidiendo ayuda, niños lloraban”: el relato del sobreviviente del camionazo que dejó siete muertos en la carretera México 15",
-   "url": "https://www.elimparcial.com/son/sonora/2026/12/20/escuchaba-a-mucha-gente-pidiendo-ayuda-ninos-lloraban-el-relato-del-sobreviviente-del-camionazo-que-dejo-siete-muertos-en-la-carretera-mexico-15/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T21:56:04+00:00",
-   "capturado": "2026-12-21T05:31:10+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.907,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/2S7R57553VAYTKFHZETMUE7QSI.jpg?auth=184b8662e0cd7734862d50e462eaceb5fcf97fe180f87c5df93a778dcee1bd21&smart=true&width=1200&height=780",
    "rubros": []
   },
   {
@@ -2543,6 +4834,33 @@
    },
    "rubros": [
     "clima"
+   ]
+  },
+  {
+   "id": "8bd10fc40fc9e892",
+   "titulo": "Aprueba Congreso reforma para que titular de la Fiscalía rinda cuentas antes de renunciar al cargo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMnYwTWJVS3BvYXZLc3ZqTFROM0dDRDBSemRzWVhzQ18xa2UtOWF4VnhYbmttMTVodXBHeDgwM2Zodm8zWW0wZTA4a1h2NFY1cVdTcEQ2Q2lHMmNaUWZmX3U5cXliS0NPRm1FLXlHci0zYVZkb3N4RnR2MnRaemQtQTRuQ0pfZVN1QnVJQWF4aTNNbUxyT3FOcGYwS1FjQWZ2aU5Ucm5EcVU1bEEyQ0RzdFg1d2gyN3I1MV93ZmN5OFZWRHZXdnMtdGpkRURtTzNoc3pGX29McmU?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T21:39:24+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6486,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "seguridad"
    ]
   },
   {
@@ -2981,32 +5299,6 @@
    "rubros": [
     "economia"
    ]
-  },
-  {
-   "id": "fc84e281f282e7fb",
-   "titulo": "Mientras en México los tamales son protagonistas de la mesa durante Navidad, en China los dumplings tienen su propia tradición familiar y los disfrutan en la cena de Año Nuevo Lunar",
-   "url": "https://www.elimparcial.com/estilos/2026/12/20/mientras-en-mexico-los-tamales-son-protagonistas-de-la-mesa-navidena-en-muchos-hogares-en-china-los-dumplings-tienen-su-propia-tradicion-familiar/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [
-    "Tijuana"
-   ],
-   "delegaciones": [],
-   "alcance": "zona",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T20:26:22+00:00",
-   "capturado": "2026-12-20T21:33:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "favorable",
-    "confianza": 0.5353,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/5DOP5KCCMJEJTI2KN62F5F5A2Y.jpg?auth=d7bc9374fd90531cebf223b8d6add312362175e77248062bef093ab292687ede&smart=true&width=1200&height=750",
-   "rubros": []
   },
   {
    "id": "a280aec69a7ff249",
@@ -3548,6 +5840,29 @@
    "rubros": []
   },
   {
+   "id": "4859ea779f078972",
+   "titulo": "Tijuana Student Arrested for Smuggling Drugs Across the Border",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcjh3U3lLUTJ4MHNTMlhXOHFHQmJuc09ULU1iR2M2Sl81N3Y0eFdCWHZqOTZMRnVpM290SjRDOWpPV0htRmhNWWsyRktWejVFZkQ5OHN3dzhvLU9wV2ZLU1JCOUpsSTVhal8wblRLSHFPTDUzRkowbTluZkhvaHBJd29Rc0ZFY29GeXpMZzZTYllKWk4zbzNlbmY2YUplSUp0V2xrMkF5Z2tJaWtwYlNjdWt2Q2hhdHZZb1VqNTE5TkhLMGlp?oc=5",
+   "dominio": "newsbreak.com",
+   "fuente": "gn-7d06a5601de9",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T19:07:15+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
    "id": "729cd800b5851729",
    "titulo": "Gas LP mantiene su precio por tercera semana consecutiva en Mexicali",
    "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/20/gas-lp-mantiene-su-precio-por-tercera-semana-consecutiva-en-mexicali/",
@@ -3644,30 +5959,6 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
-   "rubros": []
-  },
-  {
-   "id": "b894cbda998c7977",
-   "titulo": "Rubén Rocha Moya mantiene vigilancia policial pagada con dinero público en Sinaloa sin que se revele su costo mientras enfrenta acusaciones de narcotráfico e investigaciones por presunta corrupción",
-   "url": "https://www.elimparcial.com/mexico/2026/12/20/ruben-rocha-moya-mantiene-vigilancia-policial-pagada-con-dinero-publico-en-sinaloa-sin-que-se-revele-su-costo-mientras-enfrenta-acusaciones-de-narcotrafico-e-investigaciones-por-presunta-corrupcion/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T18:36:19+00:00",
-   "capturado": "2026-12-20T17:20:09+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.6887,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/FS4DH6IGMNDOJPT7RXJA7V7SN4.jpg?auth=a094598af227d2b0ac0f767843b70db39ce50b8a1e1754cd9962cd9167d8228f&smart=true&width=1200&height=750",
    "rubros": []
   },
   {
@@ -3797,6 +6088,31 @@
    ]
   },
   {
+   "id": "e76f533fe5eb4452",
+   "titulo": "La obtención de documentos de identidad, una de las principales complicaciones para migrantes en 2026",
+   "url": "https://oem.com.mx/elsoldetijuana/local/obtencion-de-documentos-de-identidad-una-de-las-principales-complicaciones-para-migrantes-en-2026-33683809",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T18:29:10+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7065,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "2bb3aaa476f229be",
    "titulo": "Obtención de documentos de identidad, una de las principales complicaciones para migrantes en 2026",
    "url": "https://oem.com.mx/elsoldetijuana/local/obtencion-de-documentos-de-identidad-una-de-las-principales-complicaciones-para-migrantes-en-2026-33683809",
@@ -3919,30 +6235,6 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/AKXS63GRKBBSHNFDKZ5A6RRDVU.jpg?auth=3eb5e9ee6fab7756157398aaeb2b66dc60b3df754007f712b1f4f3983c03d095&smart=true&width=1599&height=899",
-   "rubros": []
-  },
-  {
-   "id": "0f2842dd1a3f4508",
-   "titulo": "Confían comerciantes en las “compras de pánico”",
-   "url": "https://www.elimparcial.com/son/sonora/2026/12/20/confian-comerciantes-en-las-compras-de-panico/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T18:18:20+00:00",
-   "capturado": "2026-12-20T21:33:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.5721,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/F22L5LXK75DWZAV3NZ2DUJVUDI.jpg?auth=ab0b7719d8f68ffc10838b53c5b36f083ba20bc9bdcacbf1c4bc745bde79e898&smart=true&width=1200&height=900",
    "rubros": []
   },
   {
@@ -4228,6 +6520,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b2322fc22f9c.jpeg",
    "rubros": []
   },
   {
@@ -4354,58 +6647,6 @@
    ]
   },
   {
-   "id": "4b2906ea07328065",
-   "titulo": "Mientras la deuda pública de México subirá a 55% del PIB en 2027, a seis de cada diez adultos apenas les alcanza el ingreso y más de la mitad de los hogares ya tiene créditos vigentes",
-   "url": "https://www.elimparcial.com/dinero/2026/12/19/mientras-la-deuda-publica-de-mexico-subira-a-55-del-pib-en-2027-a-seis-de-cada-diez-adultos-apenas-les-alcanza-el-ingreso-y-mas-de-la-mitad-de-los-hogares-ya-tiene-creditos-vigentes/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T17:14:28+00:00",
-   "capturado": "2026-12-19T21:16:35+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.611,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/HQRWFAAXXJBTJCXMVLMYSOGIYA.jpg?auth=e7ef11adeef116b5986bc988ec961dd04a62231585dbab2a1adbdc07ad0c5cfa&smart=true&width=1920&height=1080",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
-   "id": "9d2422c2f9b51f6e",
-   "titulo": "Microempresas, gerentes y trabajadores a domicilio no tendrán que usar reloj checador digital, pero sus empleadores seguirán obligados a respetar la nueva jornada laboral y pagar horas extra",
-   "url": "https://www.elimparcial.com/dinero/2026/12/19/microempresas-gerentes-y-trabajadores-a-domicilio-no-tendran-que-usar-reloj-checador-digital-pero-sus-empleadores-seguiran-obligados-a-respetar-la-nueva-jornada-laboral-y-pagar-horas-extra/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T17:14:17+00:00",
-   "capturado": "2026-12-19T21:16:35+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.862,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/PYR7ML5BJRFCLE4SJXUBGWSO2I.jpg?auth=bcfb574c8627d9f9adfbb62c8a3b9a8ab7192e9873e6920675f522110e7abe8e&smart=true&width=1920&height=1200",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "c22e6589de757598",
    "titulo": "Tras conseguir un lugar en la Universidad Nacional de Seúl con una puntuación perfecta en el examen de admisión, Lee Jin-woo quedó envuelto en una polémica por presunto fraude con IA que reavivó el debate sobre la presión académica en Corea del Sur",
    "url": "https://www.elimparcial.com/mundo/2026/12/20/tras-conseguir-un-lugar-en-la-universidad-nacional-de-seul-con-una-puntuacion-perfecta-en-el-examen-de-admision-lee-jin-woo-quedo-envuelto-en-una-polemica-por-presunto-fraude-con-ia-que-reavivo-el-debate-sobre-la-presion-academica-en-corea-del-sur/",
@@ -4453,6 +6694,25 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/BCNUMXAEWFGHXJGRT6LV5KCGGU.webp?auth=bdea9bf1add24caff179d675dd282158883399a57d20aca287bc7687788dc2e3&smart=true&width=1280&height=720",
+   "rubros": []
+  },
+  {
+   "id": "0b1f1fb6529e02f1",
+   "titulo": "Migrant caravan reaches Mexico-US border",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWQzQ0FHTTJfa1JNRjd2cFlEUGdtTHFfNGdZaVhiLTc5M1ZfNjlEYW1GLUQ2NEFSeVY0UnhXMG90OU5RSjBjT0lVSDlETFp2X3dTUmU4VHVnM3prSFZZTzhZRmJjek00UHdwRjc5UG83NWVlc0ZFS01hWHFldWtpdXYtdWFrZw?oc=5",
+   "dominio": "en.yenisafak.com",
+   "fuente": "gn-0f7482512041",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T17:06:52+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
    "rubros": []
   },
   {
@@ -4595,6 +6855,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b0f64a083fd9.jpg",
    "rubros": [
     "politica",
     "clima"
@@ -4672,6 +6933,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2023/12/65821dd5c85f3.jpg",
    "rubros": [
     "politica"
    ]
@@ -5078,6 +7340,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b285a464fed1.jpg",
    "rubros": [
     "politica"
    ]
@@ -5609,6 +7872,31 @@
    "rubros": [
     "deportes"
    ]
+  },
+  {
+   "id": "e469a657bb3717ff",
+   "titulo": "Registro de prestadores de servicios médicos en BC sigue en el olvido",
+   "url": "https://oem.com.mx/elsoldetijuana/local/solo-350-de-20-mil-prestadores-de-servicios-de-salud-de-bc-estan-registrados-en-el-repssabi-33680483",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-20",
+   "publicado": "2026-12-20T14:26:56+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9508,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
   },
   {
    "id": "cf83ac270e937733",
@@ -6220,30 +8508,6 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
-   "rubros": []
-  },
-  {
-   "id": "704b416d5a165ca4",
-   "titulo": "Cerro de La Campana",
-   "url": "https://www.elimparcial.com/son/columnas/2026/12/20/cerro-de-la-campana/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-20",
-   "publicado": "2026-12-20T13:00:28+00:00",
-   "capturado": "2026-09-04T15:24:36+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5054,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/T3D4QQN4M5HP5L2GXSSLKIUFQQ.jpg?auth=374576b1d0ae44a2c36e4ce4ddcb3dff7fd99b4b3bd1f16e31867b3ec209d510&smart=true&width=1200&height=630",
    "rubros": []
   },
   {
@@ -21718,6 +23982,32 @@
    "postura": {
     "etiqueta": "adversa",
     "confianza": 0.837,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/66Q3JG3Z3NA63DTAYYZUZTGLPI.jpg?auth=84c242d9e74f664acadf694138c7ad42bc277aa71b6ddfecd7762fe5f68e2a53&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "696ebac0969022c9",
+   "titulo": "Luis Durango Jr. rompió el récord de más bases robadas de Naranjeros de Hermosillo en una temporada, tres años después de la marca de José Cardona",
+   "url": "https://www.elimparcial.com/deporte/2026/12/17/luis-durango-jr-igualo-el-record-de-33-bases-robadas-de-naranjeros-de-hermosillo-ante-la-mirada-de-jose-cardona-quien-impuso-la-marca-hace-tres-anos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-18",
+   "publicado": "2026-12-18T19:21:00+00:00",
+   "capturado": "2026-12-21T15:06:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.487,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
