@@ -1,8 +1,451 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10857,
+ "total": 10884,
  "notas": [
+  {
+   "id": "a71eb13c0872c12b",
+   "titulo": "Aprueban ajustes al Faismun 2026 y adendum a la Ley de Ingresos 2027 de Tijuana",
+   "url": "https://jornadabc.com.mx/bajacalifornia/aprueban-ajustes-al-faismun-2026-y-adendum-a-la-ley-de-ingresos-2027-de-tijuana/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T01:05:04+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6352,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "81cf3b256088d83c",
+   "titulo": "Migrantes mueren a la vista de cámaras federales: Esto es lo que debe saber",
+   "url": "https://timesofsandiego.com/espanol/2026/12/21/camaras-seguridad-fronteriza-que-debe-saber/",
+   "dominio": "timesofsandiego.com",
+   "fuente": "timessd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T01:00:00+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": null,
+   "rubros": []
+  },
+  {
+   "id": "46543e2633410d8d",
+   "titulo": "Our special report found people die in sight of federal cameras. Here’s what you need to know",
+   "url": "https://timesofsandiego.com/immigration/2026/12/21/border-security-cameras-need-to-know/",
+   "dominio": "timesofsandiego.com",
+   "fuente": "timessd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T01:00:00+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://i0.wp.com/timesofsandiego.com/wp-content/uploads/2026/09/9-15-26_Border_217-scaled.jpg?fit=1024%2C683&ssl=1",
+   "rubros": []
+  },
+  {
+   "id": "6ae4ed70598be436",
+   "titulo": "Detienen a tercer implicado en asesinato de joven que salió a vender su BMW",
+   "url": "https://www.elimparcial.com/mxl/policiaca/2026/12/21/detienen-a-tercer-implicado-en-asesinato-de-joven-que-salio-a-vender-su-bmw/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:57:55+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5654,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GGD4B4ICIBDURPWUJQDK4QAODY.jpg?auth=034bfb25dde020a1dd60d02f095214ad88a73ad5ef33739899159fbb3444bc16&smart=true&width=2048&height=1538",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "396bed4d089fbe60",
+   "titulo": "San Luis Río Colorado no otorgó permisos a coheterias para vender durante esta temporada decembrina",
+   "url": "https://www.elimparcial.com/mxl/sanluis/2026/12/21/san-luis-rio-colorado-no-otorgo-permisos-a-coheterias-para-vender-durante-esta-temporada-decembrina/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:57:30+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7714,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GHB3QAJ5CREURE4KVTZ2Q3TJFQ.jpg?auth=c9ca42a01ea04232d876fb16f685e3a0217a2b2c253afee3e41d8b122ffe7431&smart=true&width=1672&height=941",
+   "rubros": []
+  },
+  {
+   "id": "9c565d1cccb5a3e2",
+   "titulo": "Sala Sensorial de San Felipe brinda terapias a 117 niñas y niños en Baja California",
+   "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/21/sala-sensorial-de-san-felipe-brinda-terapias-a-117-ninas-y-ninos-en-baja-california/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:57:05+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5156,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/QS63T4LOVNHQ7KM3XCN6LX3XOE.jpeg?auth=db37bbc16f25927586675def66ace32548cd38977ca3c07818250a7438de5175&smart=true&width=1280&height=853",
+   "rubros": []
+  },
+  {
+   "id": "763780f2e0331074",
+   "titulo": "Santiago Baños deja el América tras perder influencia en decisiones deportivas",
+   "url": "https://www.elimparcial.com/deporte/2026/12/21/santiago-banos-deja-el-america-tras-perder-influencia-en-decisiones-deportivas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:50:32+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6357,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ABXMTTNY7FHJRIQALLN7ZEI2UY.jpg?auth=ea24b04ebc5df31c9571b47f1e8f624154ade7e18e3067d8c263d2251dcede12&smart=true&width=1515&height=1000",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "0e4b61df6143011f",
+   "titulo": "Mantienen clausurada Plaza Atrium tras nuevas inundaciones en bulevar Casa Blanca de Tijuana",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/21/mantienen-clausurada-plaza-atrium-tras-nuevas-inundaciones-en-bulevar-casa-blanca-de-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:49:54+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6738,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/YQEH5YTCQFFIZAWZPPC5543WIE.png?auth=a907142710fded1281e87e0426b153d2ee50b2dca16f1ddbddb863bc79cc7db5&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "6121bacbcb94e95c",
+   "titulo": "'ICE Out' protest calls for end of deportation flights out of San Diego",
+   "url": "https://www.kpbs.org/news/border-immigration/2026/12/21/ice-out-protest-calls-for-end-of-deportation-flights-out-of-san-diego",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:48:07+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/efec868/2147483647/strip/false/crop/3024x3024+504+0/resize/600x600!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Fa8%2F58%2Ff6aad90d4cf3b9ae37296f926e93%2Fimg-8335.jpeg",
+   "rubros": []
+  },
+  {
+   "id": "3f00f565dc66721c",
+   "titulo": "Avanzan gestiones en salud e infraestructura para Baja California tras gira de Claudia Sheinbaum",
+   "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/21/avanzan-gestiones-en-salud-e-infraestructura-para-baja-california-tras-gira-de-claudia-sheinbaum/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:46:41+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4271,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5ITPKTDX2VFTXLARKEK7G4YZT4.jpeg?auth=99a76564e36a6b41cf50f31a6dd857ae5517bb9bc17749c6e63490c2f7507d0e&smart=true&width=1600&height=1279",
+   "rubros": []
+  },
+  {
+   "id": "8b5ecc2606a7ec1a",
+   "titulo": "Vuelve a inundarse Bodega Aurrerá de El Águila tras lluvias en Tijuana",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/21/vuelve-a-inundarse-bodega-aurrera-de-el-aguila-tras-lluvias-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:44:00+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6574,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/K4ETQ364PJHU3G2R3UAQMEZUSY.jpeg?auth=dbb97aa44410351fcd8789dc23288264c6e31883381d803c30ec3bc4515d6a4a&smart=true&width=1280&height=854",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "e2fa8cb3873109b3",
+   "titulo": "Alcaldesa Michelle Núñez pagó en efectivo 20 millones de pesos por su casa, acusan",
+   "url": "https://www.elimparcial.com/mexico/2026/12/21/alcaldesa-michelle-nunez-pago-en-efectivo-20-millones-de-pesos-por-su-casa-acusan/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:40:00+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6135,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/3RYRKKMMXBAEJFUXDCDZQX4V5E.jpg?auth=803e9d4138e89a50eadf8e69931ddfbc1cd665b3db2fae58435152e328535e64&smart=true&width=1920&height=1200",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "d39de312ba93abd4",
+   "titulo": "Extraditan a México a suegra de Carolina Flores por presunto feminicidio",
+   "url": "https://www.elimparcial.com/tij/ensenada/2026/12/21/extraditan-a-mexico-a-suegra-de-carolina-flores-por-presunto-feminicidio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:38:56+00:00",
+   "capturado": "2026-12-22T00:32:15+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6394,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/6CNQMOVUWZCKZOX5XE3FEAYE24.png?auth=7eb60382aad15bd4812d88d77a571434dafe4259db87c49898d86930f906e9a2&smart=true&width=684&height=444",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "acf505a850818964",
+   "titulo": "Realizan búsqueda de joven desaparecido desde el 28 de octubre en el Valle de Mexicali",
+   "url": "https://www.elimparcial.com/mxl/policiaca/2026/12/21/realizan-busqueda-de-joven-desaparecido-desde-el-28-de-octubre-en-el-valle-de-mexicali/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:37:38+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5732,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/AWKHV4RPSZBJBPERL7MMXUKERQ.jpeg?auth=dbe83317bb19007e26e6709a1841db223a1d12a05fd4328591e761b94c1f3283&smart=true&width=1324&height=1200",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "abcac959cf2dbf38",
+   "titulo": "Vinculan a proceso a hombre por homicidio en el Golfo de Santa Clara",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/21/vinculan-a-proceso-a-hombre-por-homicidio-en-el-golfo-de-santa-clara/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:35:15+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5635,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HHODRFYISRAA5FFQ3CVYTMQLH4.jpg?auth=d921ab16f5b82cf2750789c158f906ea6d2d80c49137e8b046618a89ab07496a&smart=true&width=1079&height=1350",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "568f44283302f379",
+   "titulo": "San Ysidro registra filas severas con esperas de hasta 210 minutos",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkVwdXpCaVJpNmZ0YW1NLTdOc3ZyY2lqa0tCOHZYd1lWRXlzMWdHSDdnMnhaM3RvcUZad01QTWdrSTdEeUNFYm5IeVhfVkdUd0g2dGI1eXRPQ3YwMm15TWNLNi1UWng2dVBYRGo0aWZlTVlTc01BdFByUzJ1VF9wZm40WHBVaU5tS2U4Q0tvRkloeEZOZHlnLXlYQWlJSUUzY21lYWRNdy1rT05hNDlZRw?oc=5",
+   "dominio": "tijuanaenlinea.com",
+   "fuente": "gn-f8497491006c",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:30:36+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6994,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "b03c0b71b8ef3f59",
+   "titulo": "Salas Sensoriales buscan impulsar el desarrollo infantil en Baja California",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDVidVJjRVhBQWhnWW9reUxuNnFzajlpdlJWRHlGRkxLLXJwbXdmc3Nac0M3NjByazNEUVlwVzcxVlh3ZWY1WG1oYW5ERlE1anFGSFotaWQ0ZjlvVjUtRDg1NTB0R0xNLW1Gb3FPMlROUFBEQ0R0OXpfSlRiWE03WENlTUcyR3JOWDVLUDIxcEZfdEVkZm5rQmt3ZHFpNDhkY3N2MDg0V21HZWIwLTA0ZkhB?oc=5",
+   "dominio": "sandiegored.com",
+   "fuente": "gn-dc1580cd9943",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:29:00+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
+   "id": "05d2fb73329a9bc4",
+   "titulo": "Guess Who’s Back? Félix Torres Returns to Mexico as Xolos de Tijuana’s New Defensive Star After Brazilian Adventure",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTURld3VQcDliVnF5ZF9yTDZreTJJVGctVWFIYndXdFJhdWg3SEVtd2ZILXY3QTl0UVFjOUlIZXp5ZXdPZ2doR0E3dEE1SGUtNHhxV1hyaUgxWDlYTXpxdUwxVHdXTlNGUl9SMklMU2FwZkpNalZUdElZeTdzODNMNHJtaUFyV195MGdWTzVrQ01EOTVGN0UxZ002cHVkemNXdjVlRXlQZHBBdXg2VGF4dzV1YmdzZDdHSXRjMTJ1RDVxSWR4b3BpdnFVcFU3WUxiS1R0dlBhck9GS2NwaC1BeTRnMGVPNjNmUEJOMWpsUFladVJUSk02Nw?oc=5",
+   "dominio": "soyfutbol.com",
+   "fuente": "gn-f5b3072fe346",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-22",
+   "publicado": "2026-12-22T00:25:19+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "deportes"
+   ]
+  },
   {
    "id": "f3cdbef4112c881e",
    "titulo": "Rescatan a hombre inconsciente que quedó a 4.5 metros de altura en un árbol en Yuma",
@@ -340,6 +783,33 @@
    "rubros": []
   },
   {
+   "id": "79688535a7b3129b",
+   "titulo": "Clausuran construcción del fraccionamiento Descanso Sunset en Rosarito por obstruir un arroyo con escombros y poner en riesgo a familias",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQN1BCa0NDMzVUdENiV0t5aGkxeTlQcG9oUC15UDV4ZXJnVnlSOW5YcFEzMGFoM3BrT19VYW52R3JjRVNvdUwwODB3b2tfMlhLdTB6WFU5YnAxY3BpS0tVVkNzY0lsQVJXSXM3VkFLcGRicFZRS0ZydzlCM240cVU2ci04cTVtUjFUVERSWEd1MmEtNkhzZ3otdHJVaHpxc0M2Rk1SZHlDYUN2dlNqbHZRNVF2U3UwUjBRQ21jVXRpS2FzUm1RbmE5ekJsUThJSkQ4bVE0ekF2ZUhMRlpVcUhRdF8wOS1xbmh1VnN3eFZCQWVLWHBwN1dhbUlyeFVJTlpHd3lN?oc=5",
+   "dominio": "puntonorte.info",
+   "fuente": "gn-088684397099",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T23:57:38+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8816,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
+  },
+  {
    "id": "0f4f5d9c26354db8",
    "titulo": "Extraditan de Venezuela a presunta feminicida de exreina de belleza",
    "url": "https://zetatijuana.com/2026/12/extraditan-de-venezuela-a-presunta-feminicida-de-exreina-de-belleza/",
@@ -597,32 +1067,6 @@
     "version": "0.2.0"
    },
    "rubros": []
-  },
-  {
-   "id": "d39de312ba93abd4",
-   "titulo": "Extraditan a México a suegra de Carolina Flores por presunto feminicidio",
-   "url": "https://www.elimparcial.com/tij/ensenada/2026/12/21/extraditan-a-mexico-a-suegra-de-carolina-flores-por-presunto-feminicidio/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-21",
-   "publicado": "2026-12-21T23:39:26+00:00",
-   "capturado": "2026-12-22T00:32:15+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.6394,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/6CNQMOVUWZCKZOX5XE3FEAYE24.png?auth=7eb60382aad15bd4812d88d77a571434dafe4259db87c49898d86930f906e9a2&smart=true&width=684&height=444",
-   "rubros": [
-    "seguridad"
-   ]
   },
   {
    "id": "0f78685d1d5d6343",
@@ -2888,6 +3332,33 @@
    ]
   },
   {
+   "id": "0e3589f35ab250ea",
+   "titulo": "Lluvias dejan dos inundaciones y cierres viales en Tijuana; prevén descenso de temperaturas",
+   "url": "https://oem.com.mx/elsoldetijuana/local/lluvias-dejan-dos-inundaciones-y-cierres-viales-en-tijuana-preven-descenso-de-temperaturas-33695288",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T20:03:09+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7296,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
    "id": "faea749ad9d81f06",
    "titulo": "Garita de San Ysidro alcanza 3.5 horas de demora este mediodía",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbmhQLVFzV2dSWU9yeFNEN2V0em9pWnpDS0duM2pvaWg0Y0pKZExtbUJaZXhtd1RBalJpbjMxczliZjhVVWE0bUpYMVBnV3k1RWIyREkxaHNBVEhpdVVrSEFGaXYxaklYeHpKYmtxMEt1TW5yMFYxWGw3UkJ1MzNxWlUzb2prMG5YU3k3X1VFVlhXTGwwUnhCMUpEanFDbnMxcGlvZWlLdmcteFdFZWZkVEFGRVpMMFdXMVJ2bFJuY0NFbmZscTQyMmRB?oc=5",
@@ -2913,6 +3384,33 @@
    "origen": "busqueda_web",
    "descubierta_por": "bq_tecate",
    "rubros": []
+  },
+  {
+   "id": "864239536e94cfa0",
+   "titulo": "Bienestar de Baja California prepara apoyos ante próximas lluvias",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/bienestar-de-baja-california-prepara-apoyos-ante-proximas-lluvias-33695030",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T19:56:01+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.473,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
   },
   {
    "id": "3ffc3f01322a90cb",
@@ -2964,6 +3462,33 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/5JPKB2VXE5H7DBVCN44ZDIYWNY.png?auth=5a16cc8925ce8089f70224546f23d755a2199d7ca883b34b270dfbffeaf34240&smart=true&width=1650&height=953",
    "rubros": [
     "espectaculos"
+   ]
+  },
+  {
+   "id": "6029b26fea565237",
+   "titulo": "Se corona Carlos Ayala en República Dominicana",
+   "url": "https://oem.com.mx/lavozdelafrontera/deportes/se-corona-carlos-ayala-en-republica-dominicana-33695005",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T19:54:38+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6526,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "deportes"
    ]
   },
   {
@@ -3221,6 +3746,31 @@
    "rubros": [
     "seguridad"
    ]
+  },
+  {
+   "id": "36e39f967e6c7eff",
+   "titulo": "Predial en Tijuana: qué descuentos, recargos y opciones de pago existen para 2027",
+   "url": "https://oem.com.mx/elsoldetijuana/local/predial-en-tijuana-que-descuentos-recargos-y-opciones-de-pago-existen-para-2027-33695098",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T19:32:53+00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7794,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
   },
   {
    "id": "d3ca3bedfe89712e",
@@ -3974,6 +4524,57 @@
    "rubros": []
   },
   {
+   "id": "b78c125217278e6d",
+   "titulo": "Gobierno de Tijuana mantiene monitoreo por lluvias y pide extremar precauciones ante fuertes vientos",
+   "url": "https://www.uniradioinforma.com/gobierno/gobierno-tijuana-mantiene-monitoreo-lluvias-pide-extremar-precauciones-fuertes-vientos-n920921",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T17:33:00-07:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5495,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica",
+    "clima"
+   ]
+  },
+  {
+   "id": "6392c54b1c795257",
+   "titulo": "Llaman a poner límites digitales a la niñez",
+   "url": "https://www.uniradioinforma.com/sociedad/llaman-poner-limites-digitales-ninez-n920919",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T17:31:00-07:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.506,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "44c93677b02b63c8",
    "titulo": "Reportan dos encharcamientos por las lluvias de este lunes en Tijuana",
    "url": "https://oem.com.mx/elsoldetijuana/local/reportan-dos-encharcamientos-por-las-lluvias-de-este-lunes-en-tijuana-33693104",
@@ -3998,6 +4599,31 @@
    },
    "rubros": [
     "clima"
+   ]
+  },
+  {
+   "id": "b403dec594277288",
+   "titulo": "Definen ruta de trabajo para proteger La Lagunita",
+   "url": "https://www.uniradioinforma.com/gobierno/definen-ruta-trabajo-proteger-lagunita-n920917",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T17:24:00-07:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6242,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica"
    ]
   },
   {
@@ -4055,6 +4681,31 @@
    "origen": "busqueda_web",
    "descubierta_por": "bq_rosarito",
    "rubros": []
+  },
+  {
+   "id": "ddacda88a97618cf",
+   "titulo": "SSPCM detiene a cuatro personas por presunta participación en una riña",
+   "url": "https://www.uniradioinforma.com/policiaca/sspcm-detiene-cuatro-personas-presunta-participacion-una-rina-n920915",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T17:22:00-07:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4949,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
   },
   {
    "id": "10c01d41e4a7db3f",
@@ -4360,6 +5011,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b29b7df0e866.jpg",
    "rubros": [
     "seguridad"
    ]
@@ -4584,6 +5236,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b29add7b7e1a.jpg",
    "rubros": [
     "politica"
    ]
@@ -4612,6 +5265,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b29ad7c71221.jpg",
    "rubros": [
     "politica"
    ]
@@ -9568,6 +10222,32 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.afnbc.com/images.php?src=imagenes/obras-21122026.jpg&w=500&h=250",
+   "rubros": []
+  },
+  {
+   "id": "88afd7eeef534d9e",
+   "titulo": "Quijada Maldonado pidió licencia para separarse como regidora en Tecate",
+   "url": "https://afntijuana.info/informacion_general/185691_quijada_maldonado_pidio_licencia_para_separarse_como_regidora_en_tecate",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-21",
+   "publicado": "2026-12-21T00:00:00",
+   "capturado": "2026-12-22T01:09:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6095,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/quijada211226u.jpg&w=500&h=250",
    "rubros": []
   },
   {
