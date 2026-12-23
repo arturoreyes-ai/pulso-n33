@@ -1,6 +1,6 @@
 {
  "esquema": 1,
- "generado": "2026-12-22T23:04:53+00:00",
+ "generado": "2026-12-23T05:58:08+00:00",
  "fuentes": [
   {
    "id": "zeta",
@@ -10,9 +10,9 @@
    "zona": "Tijuana",
    "estado": "ok",
    "obtenidas": 10,
-   "nuevas": 10,
-   "ms": 166,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 6,
+   "ms": 126,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -23,9 +23,9 @@
    "zona": "Tijuana",
    "estado": "ok",
    "obtenidas": 100,
-   "nuevas": 8,
-   "ms": 148,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 10,
+   "ms": 430,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -37,8 +37,8 @@
    "estado": "ok",
    "obtenidas": 10,
    "nuevas": 10,
-   "ms": 392,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "ms": 777,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -47,12 +47,12 @@
    "url": "https://sintesistv.com.mx/feed/",
    "metodo": "rss",
    "zona": "Tijuana",
-   "estado": "ok",
-   "obtenidas": 10,
+   "estado": "fallo",
+   "obtenidas": 0,
    "nuevas": 0,
-   "ms": 250,
+   "ms": 204,
    "ultima_ok": "2026-12-22T23:04:53+00:00",
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "id": "uniradio",
@@ -61,10 +61,10 @@
    "metodo": "rss",
    "zona": "estatal",
    "estado": "ok",
-   "obtenidas": 57,
-   "nuevas": 25,
-   "ms": 63,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "obtenidas": 58,
+   "nuevas": 22,
+   "ms": 192,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -75,9 +75,9 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 100,
-   "nuevas": 95,
-   "ms": 211,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 60,
+   "ms": 567,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -88,9 +88,9 @@
    "zona": "Mexicali",
    "estado": "ok",
    "obtenidas": 100,
-   "nuevas": 11,
-   "ms": 202,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 14,
+   "ms": 454,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -102,7 +102,7 @@
    "estado": "fallo",
    "obtenidas": 0,
    "nuevas": 0,
-   "ms": 137,
+   "ms": 91,
    "ultima_ok": "2026-12-15T14:29:20+00:00",
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
@@ -115,7 +115,7 @@
    "estado": "fallo",
    "obtenidas": 0,
    "nuevas": 0,
-   "ms": 74,
+   "ms": 99,
    "ultima_ok": "2026-12-15T14:29:20+00:00",
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
@@ -128,7 +128,7 @@
    "estado": "fallo",
    "obtenidas": 0,
    "nuevas": 0,
-   "ms": 1106,
+   "ms": 1136,
    "ultima_ok": "2026-09-15T15:53:34+00:00",
    "error": "Ignoring non-200 response"
   },
@@ -138,12 +138,12 @@
    "url": "https://radarbc.com/feed/",
    "metodo": "rss",
    "zona": "Ensenada",
-   "estado": "ok",
-   "obtenidas": 10,
+   "estado": "fallo",
+   "obtenidas": 0,
    "nuevas": 0,
-   "ms": 110,
+   "ms": 323,
    "ultima_ok": "2026-12-22T23:04:53+00:00",
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "id": "kpbs",
@@ -153,9 +153,9 @@
    "zona": "San Diego",
    "estado": "ok",
    "obtenidas": 12,
-   "nuevas": 12,
-   "ms": 353,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 4,
+   "ms": 115,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -167,8 +167,8 @@
    "estado": "ok",
    "obtenidas": 10,
    "nuevas": 0,
-   "ms": 206,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "ms": 90,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -179,9 +179,9 @@
    "zona": "San Diego",
    "estado": "ok",
    "obtenidas": 10,
-   "nuevas": 7,
-   "ms": 61,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 6,
+   "ms": 90,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -192,9 +192,9 @@
    "zona": "San Diego",
    "estado": "ok",
    "obtenidas": 50,
-   "nuevas": 2,
-   "ms": 111,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 0,
+   "ms": 112,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -205,9 +205,9 @@
    "zona": "Tijuana",
    "estado": "ok",
    "obtenidas": 30,
-   "nuevas": 28,
-   "ms": 1146,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 8,
+   "ms": 1877,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null
   },
   {
@@ -219,7 +219,7 @@
    "estado": "fallo",
    "obtenidas": 0,
    "nuevas": 0,
-   "ms": 1576,
+   "ms": 1326,
    "ultima_ok": "2026-10-18T20:41:34+00:00",
    "error": "Ignoring non-200 response"
   },
@@ -231,9 +231,9 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 8,
-   "nuevas": 5,
-   "ms": 312,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 4,
+   "ms": 391,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
     "items": 43,
@@ -241,10 +241,10 @@
     "sin_fecha": 0,
     "fuera_de_ventana": 0,
     "sin_sufijo": 0,
-    "resueltas": 3,
-    "sinteticas": 5,
+    "resueltas": 2,
+    "sinteticas": 6,
     "recortadas": 35,
-    "notas": 1012,
+    "notas": 1016,
     "sin_zona": 382
    }
   },
@@ -256,21 +256,21 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 8,
-   "nuevas": 4,
-   "ms": 247,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 3,
+   "ms": 251,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
-    "items": 13,
+    "items": 15,
     "sin_publicador": 0,
     "sin_fecha": 0,
     "fuera_de_ventana": 0,
     "sin_sufijo": 0,
-    "resueltas": 1,
-    "sinteticas": 7,
-    "recortadas": 5,
-    "notas": 881,
-    "sin_zona": 269
+    "resueltas": 0,
+    "sinteticas": 8,
+    "recortadas": 7,
+    "notas": 884,
+    "sin_zona": 271
    }
   },
   {
@@ -281,9 +281,9 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 8,
-   "nuevas": 7,
-   "ms": 289,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 3,
+   "ms": 266,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
     "items": 28,
@@ -294,8 +294,8 @@
     "resueltas": 0,
     "sinteticas": 8,
     "recortadas": 20,
-    "notas": 901,
-    "sin_zona": 170
+    "notas": 904,
+    "sin_zona": 172
    }
   },
   {
@@ -306,21 +306,21 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 8,
-   "nuevas": 5,
-   "ms": 335,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 3,
+   "ms": 294,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
-    "items": 45,
+    "items": 38,
     "sin_publicador": 0,
     "sin_fecha": 0,
     "fuera_de_ventana": 0,
     "sin_sufijo": 0,
-    "resueltas": 1,
-    "sinteticas": 7,
-    "recortadas": 37,
-    "notas": 818,
-    "sin_zona": 250
+    "resueltas": 0,
+    "sinteticas": 8,
+    "recortadas": 30,
+    "notas": 821,
+    "sin_zona": 251
    }
   },
   {
@@ -331,20 +331,20 @@
    "zona": "estatal",
    "estado": "ok",
    "obtenidas": 8,
-   "nuevas": 7,
-   "ms": 268,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "nuevas": 4,
+   "ms": 221,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
-    "items": 12,
+    "items": 9,
     "sin_publicador": 0,
     "sin_fecha": 0,
     "fuera_de_ventana": 0,
     "sin_sufijo": 0,
     "resueltas": 0,
     "sinteticas": 8,
-    "recortadas": 4,
-    "notas": 972,
+    "recortadas": 1,
+    "notas": 976,
     "sin_zona": 548
    }
   },
@@ -355,22 +355,22 @@
    "metodo": "busqueda",
    "zona": "estatal",
    "estado": "ok",
-   "obtenidas": 5,
-   "nuevas": 2,
-   "ms": 212,
-   "ultima_ok": "2026-12-22T23:04:53+00:00",
+   "obtenidas": 8,
+   "nuevas": 3,
+   "ms": 213,
+   "ultima_ok": "2026-12-23T05:58:08+00:00",
    "error": null,
    "detalle": {
-    "items": 5,
+    "items": 8,
     "sin_publicador": 0,
     "sin_fecha": 0,
     "fuera_de_ventana": 0,
     "sin_sufijo": 0,
     "resueltas": 0,
-    "sinteticas": 5,
+    "sinteticas": 8,
     "recortadas": 0,
-    "notas": 381,
-    "sin_zona": 184
+    "notas": 384,
+    "sin_zona": 186
    }
   },
   {
@@ -382,15 +382,15 @@
    "estado": "fallo",
    "obtenidas": 0,
    "nuevas": 0,
-   "ms": 12295,
+   "ms": 22310,
    "ultima_ok": "2026-11-23T23:51:58+00:00",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "detalle": {
-    "candidatos": 0,
+    "candidatos": 1,
     "publisher_pages": 0,
     "aceptadas": 0,
     "rechazadas": 0,
-    "robots_exclusiones": 0,
+    "robots_exclusiones": 1,
     "fallos": 0
    }
   }
