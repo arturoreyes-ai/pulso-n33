@@ -1,7 +1,7 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10747,
+ "total": 10771,
  "notas": [
   {
    "id": "bd643e01738935e3",
@@ -22,6 +22,588 @@
    "postura": {
     "etiqueta": "adversa",
     "confianza": 0.5704,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "1a6772a6658ec0c7",
+   "titulo": "Boko Haram attack kills dozens of Chadian soldiers",
+   "url": "https://www.kpbs.org/news/international/2026/12/26/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T11:32:03+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/6a463e2/2147483647/strip/false/crop/1333x1333+334+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "rubros": []
+  },
+  {
+   "id": "9e1439ca1134460b",
+   "titulo": "IEEBC integra el COTAPREP y abre convocatoria para 119 consejerías distritales",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnhVQ2YxcE53ekloLXYxWWtCY0EtOFJkYUJkSkdlTkg3NS1pdWVwdGhXVmxBMGdBbUVPTFBJT1JoUG95M3BWc0VWSnE0Sm1wRm1pdy1JSUVXNm5aUXZLYkxDd0RKanRoV1A3RG9zbDF3ZVY4WWxodlJoMkRNX0lxRDRFcGc4ZXI4ZXBMSVo3aDJabTR2ZllqM05wNUJ4T3B0d004cmRIbHpkS29JYm5uODM4SzlPTl81Q3NBWW5n?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T11:19:05+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7015,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
+  },
+  {
+   "id": "3a0ecaf25f82f074",
+   "titulo": "Cuando llegaban más avionetas que autos al hotel en Playas de Rosarito: la histórica pista aérea",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ25WVzNZakFCamNmdGZvZVlyVnVQa3FDZDk0Z0pIcjU0eE1tRFRRWUpLQUNjY0lhbGEyYzE4cnR4YkZ2V21tVl9MZHFWS05lZURIZWdTWTlOX05OT2tDTkNaNE1CcGQta3NEN2J6aXFKa2hUMVFpdDFzUkdyUjhiZ253eFFZbTBpUEZyN25mdjBSYm9jTjBTQlFBS2JzZmFUUEppWXZUMFluNUptSkxFSHRqZw?oc=5",
+   "dominio": "grupoanimal.mx",
+   "fuente": "gn-208187d76ea7",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T11:08:56+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7886,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "turismo"
+   ]
+  },
+  {
+   "id": "f4969ac3775b8a55",
+   "titulo": "Giving up alcohol for Dry January? Reach your goal with our newsletter",
+   "url": "https://www.kpbs.org/news/2026/12/26/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T10:01:00+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/bb037ec/2147483647/strip/false/crop/3000x3000+750+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F44%2F7aa4d8a1489d960c3b79a1822b82%2Flk-dry-january-newsletter-harlan-11.jpg",
+   "rubros": []
+  },
+  {
+   "id": "32adc36f1276ac6c",
+   "titulo": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.kpbs.org/news/politics/2026/12/26/ahead-of-2028-vance-navigates-the-vp-trap",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T10:00:00+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/f20fe93/2147483647/strip/false/crop/3789x3789+947+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+   "rubros": []
+  },
+  {
+   "id": "af54e826d9a1c762",
+   "titulo": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.kpbs.org/news/international/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T09:09:57+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/f7547b1/2147483647/strip/false/crop/5760x5760+1440+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "rubros": []
+  },
+  {
+   "id": "07be168425a0d625",
+   "titulo": "Fiscalía sin registro de denuncia por la muerte de una niña atendida en IMSS Bienestar de Ures",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/25/fiscalia-sin-registro-de-denuncia-por-la-muerte-de-una-nina-atendida-en-imss-bienestar-de-ures/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:28:59+00:00",
+   "capturado": "2026-12-26T05:49:47+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8879,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/UVTHXWF5CJHMTKMB4DJHB42GBY.jpg?auth=565336046e1898413ad929775c32bb1cf0f4e39cfbb0b882dbf48e5fd231da42&smart=true&width=1920&height=1200",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "bebbe7d3bf5859c2",
+   "titulo": "Reportes por servicio de agua y drenaje aumentaron 20% este 2026: Unión de Usuarios",
+   "url": "https://www.elimparcial.com/son/hermosillo/2026/12/25/reportes-por-servicio-de-agua-y-drenaje-aumentaron-20-este-2026-union-de-usuarios/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:28:55+00:00",
+   "capturado": "2026-12-25T22:54:16+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.636,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NHMAUE37BFEPTOGE4DBEULJL6I.jpg?auth=c6dd5df60c04bba19a3eb1ad0fb921e326321151a40d00bb6b1ca8a844c8ae88&smart=true&width=3648&height=2432",
+   "rubros": []
+  },
+  {
+   "id": "c93d8b39737fc682",
+   "titulo": "Ecuatoriano recibe 13 meses de cárcel por morder a agente fronterizo en Nogales",
+   "url": "https://www.elimparcial.com/son/nogales/2026/12/25/ecuatoriano-recibe-13-meses-de-carcel-por-morder-a-agente-fronterizo-en-nogales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:28:49+00:00",
+   "capturado": "2026-12-26T05:49:47+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4943,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WBKMR6XUJBGNRHZHYT7KH3XRPM.png?auth=d3c28b28976139f54248886548153848d391a842352bb7ab8d53d1026bba1988&smart=true&width=1600&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "d6394df160c0f829",
+   "titulo": "Refuerzan vigilancia en escuelas de Nogales tras robo durante el periodo vacacional",
+   "url": "https://www.elimparcial.com/son/nogales/2026/12/25/refuerzan-vigilancia-en-escuelas-de-nogales-tras-robo-durante-el-periodo-vacacional/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:28:44+00:00",
+   "capturado": "2026-12-26T05:49:47+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4836,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZFZIZDD2KZCBVNQ7JLO5BNVHBE.jpg?auth=67bb57be1ba3bceaf97a4c086499b9b37198772f4fa600d9aab06d8741591447&smart=true&width=1280&height=960",
+   "rubros": []
+  },
+  {
+   "id": "e77fd721bee1102a",
+   "titulo": "SCJN destinó 4.4 mdp para tener un nuevo Archivo General que estará en Iztapalapa",
+   "url": "https://www.elimparcial.com/mexico/2026/12/25/scjn-destino-44-mdp-para-tener-un-nuevo-archivo-general-que-estara-en-iztapalapa/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:27:52+00:00",
+   "capturado": "2026-12-25T22:54:16+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5368,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KEYKC7HTZ5DQNMQAHJYQCZO2XQ.jpg?auth=55b13438329f0719f67f904887060888146342300e62a63d39bea0c6fd47c448&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "f64a693ecda06dc6",
+   "titulo": "Papa León XIV dedica su mensaje de Navidad a niños que sufren por las guerras en Gaza, Sudán y Ucrania",
+   "url": "https://www.elimparcial.com/mexico/2026/12/25/papa-leon-xiv-dedica-su-mensaje-de-navidad-a-ninos-que-sufren-por-las-guerras-en-gaza-sudan-y-ucrania/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:27:46+00:00",
+   "capturado": "2026-12-25T22:54:16+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4929,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/T35ECN4CGNEVNHFGM4DF5WKE5Y.jpg?auth=71ceeecd30f41d1fefc19118df7a1cd529231799fe57526908228d9bdd027f95&smart=true&width=1200&height=690",
+   "rubros": []
+  },
+  {
+   "id": "83f68647d9035e2d",
+   "titulo": "IMSS Bienestar de Ures revisará exhaustivamente la atención a la niña fallecida tras reclamo de familiares por negligencia",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/25/imss-bienestar-de-ures-revisara-exhaustivamente-la-atencion-de-la-nina-fallecida-en-su-clinica-tras-denuncias-de-familiares-por-negligencia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:27:40+00:00",
+   "capturado": "2026-12-26T05:49:47+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5625,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/RQII7IGWQFDT5DLBZM2ML56Y2U.jpeg?auth=62b34721d3ddacf0ae7bfee8e5735469b6ec5e2ac08bfe9a56742b49c3aa6f28&smart=true&width=1600&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "b9f2bd573830d863",
+   "titulo": "Senadora propone que veterinarios estén obligados a denunciar el maltrato animal que detecten en consultas y protegerlos legalmente cuando reporten casos de violencia",
+   "url": "https://www.elimparcial.com/mexico/2026/12/26/senadora-propone-que-veterinarios-esten-obligados-a-denunciar-el-maltrato-animal-que-detecten-en-consultas-y-protegerlos-legalmente-cuando-reporten-casos-de-violencia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:12:59+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7147,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/IFYLNED2GVDL5HF3OKVDCNW2PA.jpeg?auth=656925d95a3a2ceda049d7cc604c8caa36558123f95c81ca35d1c8a937eaa418&smart=true&width=960&height=652",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "269c14768e4524bb",
+   "titulo": "Reportan buque de guerra estadunidense cerca de la costa de Cuba",
+   "url": "https://jornadabc.com.mx/principales/reportan-buque-de-guerra-estadunidense-cerca-de-la-costa-de-cuba/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:08:20+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5941,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "0ad20ef9f1a83e49",
+   "titulo": "Detectan carne de res contaminada con salmonela en varias ciudades de México y encuentran bacterias resistentes a antibióticos",
+   "url": "https://www.elimparcial.com/mexico/2026/12/26/detectan-carne-de-res-contaminada-con-salmonela-en-varias-ciudades-de-mexico-y-encuentran-bacterias-resistentes-a-antibioticos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T07:02:11+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8284,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GKLABB7IZFANJFHBT42LZW5WAM.jpg?auth=012ab708e0525181adfaf1ac842063a7917c7f7e4d46e211378437e2002d014b&smart=true&width=1200&height=780",
+   "rubros": []
+  },
+  {
+   "id": "d5370d056e9fa11e",
+   "titulo": "De acuerdo con expertos, la contaminación lumínica altera el descanso, modifica los ciclos naturales del cuerpo y amenaza el equilibrio de distintas especies mientras avanza en las ciudades y reduce la posibilidad de observar las estrellas",
+   "url": "https://www.elimparcial.com/mundo/2026/12/25/de-acuerdo-con-expertos-la-contaminacion-luminica-altera-el-descanso-modifica-los-ciclos-naturales-del-cuerpo-y-amenaza-el-equilibrio-de-distintas-especies-mientras-avanza-en-las-ciudades-y-reduce-la-posibilidad-de-observar-las-estrellas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:54:02+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6578,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/AV3LSESAFNH6RKQHGW3C5ME2BQ.jpg?auth=7185375fb9b0d8289f87f93ce34db4e0f3b193a506d2013597501c099d04b379&smart=true&width=1920&height=1280",
+   "rubros": []
+  },
+  {
+   "id": "8401c8340f9c2b18",
+   "titulo": "Estados Unidos registra su menor crecimiento poblacional en décadas por las restricciones migratorias de Donald Trump y advierten efectos en empleos y economía",
+   "url": "https://www.elimparcial.com/mundo/2026/12/25/estados-unidos-registra-su-menor-crecimiento-poblacional-en-decadas-por-las-restricciones-migratorias-de-donald-trump-y-advierten-efectos-en-empleos-y-economia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:35:33+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8461,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/LRY5CBAZJ5DNTK2Z3PLMYQX32A.png?auth=09120cc682218498a389a948b769852fd82405558377d4719d21c5b10613bbca&smart=true&width=1200&height=675",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "3aeede00b55c802b",
+   "titulo": "Carlos III advierte sobre los riesgos de la inteligencia artificial en su mensaje de Navidad y pide evitar que la tecnología eclipse la humanidad",
+   "url": "https://www.elimparcial.com/mundo/2026/12/25/carlos-iii-advierte-sobre-los-riesgos-de-la-inteligencia-artificial-en-su-mensaje-de-navidad-y-pide-evitar-que-la-tecnologia-eclipse-la-humanidad/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:29:12+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6506,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/S2AWD6XFZ5CURIAW4X6IGHSNI4.jpg?auth=1da4c4dea53849bd00cbef05fdd033e8a52ddb543510e71a7182318ad3026610&smart=true&width=1200&height=675",
+   "rubros": [
+    "ia"
+   ]
+  },
+  {
+   "id": "e808171777d70aaa",
+   "titulo": "Detienen a tres hombres con presuntas drogas en distintas colonias de Tijuana",
+   "url": "https://www.elimparcial.com/tij/policiaca/2026/12/25/detienen-a-tres-hombres-con-presuntas-drogas-en-distintas-colonias-de-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:24:49+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4722,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/Y44VLKAL2ZABHDGNJKNIB7MQJM.jpeg?auth=84cbccc8806acb41b685947c5e8fe08e454c0f3cf87cb2f70eba0ab07fcd6186&smart=true&width=1599&height=899",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "4c0d7ffa3e50817b",
+   "titulo": "Naranjeros de Hermosillo cae por blanqueada ante Mayos de Navojoa tras recibir dos jonrones consecutivos en Navidad",
+   "url": "https://www.elimparcial.com/deporte/2026/12/25/naranjeros-de-hermosillo-cae-por-blanqueada-ante-mayos-de-navojoa-tras-recibir-dos-jonrones-consecutivos-en-navidad/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:08:18+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6234,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/CE4DE7HBINDKPGCBTCUEF2Q2OE.jpg?auth=c7fc9f0d8bdaba2547bfc703fadb406635cc40e1c92610af5c546dca3b4ccff7&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "794f076f4a1bf1cf",
+   "titulo": "Con peso de hasta 3 kilos, estampados de tigres y paisajes, la fama de los cobertores San Marcos siguen reinando en el frío y los hogares mexicanos",
+   "url": "https://www.elimparcial.com/estilos/2026/12/25/con-peso-de-hasta-3-kilos-estampados-de-tigres-y-paisajes-la-fama-de-los-cobertores-san-marcos-siguen-reinando-en-el-frio-y-los-hogares-mexicanos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T06:03:28+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5273,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FQYBBWKFBRGFXCHMAO63JXP2KY.png?auth=5953e786a409dea46deaf350c143ca9d5c2f4fb2a4d8c7c7838d143d0cc34987&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "26863b869cd628b2",
+   "titulo": "Expertos recomiendan sencillo truco con toallas en las puertas para mantener las habitaciones más cálidas durante el invierno y evitar que el frío se extienda por toda la casa: ¿Cómo aplicarlo?",
+   "url": "https://www.elimparcial.com/estilos/2026/12/25/expertos-recomiendan-sencillo-truco-con-toallas-en-las-puertas-para-mantener-las-habitaciones-mas-calidas-durante-el-invierno-y-evitar-que-el-frio-se-extienda-por-toda-la-casa-como-aplicarlo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T05:55:14+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7014,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/76GR72ATGVAU3NC3NSDU656QI4.png?auth=28dd0730de926cfe9ccdd3d708d43b486fbc9fad564e1263a0bcfafecce5795f&smart=true&width=1620&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "84e33e971a240194",
+   "titulo": "ICE indigna por video navideño de deportaciones mientras cae su aprobación en EU",
+   "url": "https://jornadabc.com.mx/principales/ice-indigna-por-video-navideno-de-deportaciones-mientras-cae-su-aprobacion-en-eu/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T05:51:00+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7034,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
@@ -273,7 +855,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_rosarito",
+   "descubierta_por": "bq_tecate",
    "rubros": [
     "seguridad"
    ]
@@ -362,6 +944,56 @@
    ]
   },
   {
+   "id": "fc1e25080e07d05d",
+   "titulo": "Las fiestas decembrinas agravan la mala calidad del aire en Tijuana",
+   "url": "https://oem.com.mx/elsoldetijuana/local/las-fiestas-decembrinas-agravan-la-mala-calidad-del-aire-en-tijuana-33730744",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T02:20:58+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9833,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "103bbe1db297009b",
+   "titulo": "Alcoholismo en Baja California: AA conoce bien las recaídas en diciembre",
+   "url": "https://oem.com.mx/elsoldetijuana/local/alcoholismo-en-baja-california-aa-conoce-bien-las-recaidas-en-diciembre-33730870",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T02:00:01+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5219,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "e3926f9822a030b3",
    "titulo": "San Quintín no presentó su Ley de Ingresos 2027; el Congreso pide responsabilidades",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmNFT0lXOTEyS19fQWQwQ0NBNTV3LXh4MnB3TlAxa0hjZWtTM2tCeWFQLXk0ekFoVC1mZEVtTlFsQU5RT19LYkJxQUJCdkt0dFVET2UxN1lnTmk2VzU2VGxUSFYzRXYzS3JhWWlONm5MZUlTalB0UlZTRklIcE81S1U2dXlWMkg3M1lMUG1DTHZnRHhtN0ZfRks0SmNuOXZfYUc1QTJkSG4yVDZmbkRVNVhKSnlET3ZrVUpTX0hfZDlKU3M?oc=5",
@@ -410,7 +1042,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_tecate",
    "rubros": []
   },
   {
@@ -494,6 +1126,33 @@
    "rubros": []
   },
   {
+   "id": "bf8c1a1d40a9fc43",
+   "titulo": "Natalia Botello: el sable de oro que nació en Tijuana",
+   "url": "https://oem.com.mx/elsoldetijuana/deportes/natalia-botello-el-sable-de-oro-que-nacio-en-tijuana-33730734",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T01:38:07+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6429,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
    "id": "88f8939f62316219",
    "titulo": "¿Habrá nieve en Año Nuevo? Prevén posibles nevadas en la Sierra de Juárez",
    "url": "https://www.elimparcial.com/tij/ensenada/2026/12/25/habra-nieve-en-ano-nuevo-preven-posibles-nevadas-en-la-sierra-de-juarez/",
@@ -515,6 +1174,54 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/R7GXHL3675GBBALMZR2NOJSV6E.jpeg?auth=c8f699ba668849051c4bf701f987e464958554ee7a6ec47f413cbdea806af268&smart=true&width=1280&height=855",
+   "rubros": []
+  },
+  {
+   "id": "6529c49b06366885",
+   "titulo": "Regalar mascotas puede no ser la mejor idea en diciembre",
+   "url": "https://oem.com.mx/elsoldetijuana/local/regalar-mascotas-puede-no-ser-la-mejor-idea-en-diciembre-33730731",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T01:14:59+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6563,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "0b7b5c2ed815fd65",
+   "titulo": "Infonavit da a conocer catálogo de Viviendas para el Bienestar y cómo acceder al programa",
+   "url": "https://www.uniradioinforma.com/sociedad/infonavit-da-conocer-catalogo-viviendas-bienestar-como-acceder-programa-n920875",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-26",
+   "publicado": "2026-12-26T01:00:00-07:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.56,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
    "rubros": []
   },
   {
@@ -591,32 +1298,6 @@
    "rubros": []
   },
   {
-   "id": "07be168425a0d625",
-   "titulo": "Fiscalía sin registro de denuncia por la muerte de una niña atendida en IMSS Bienestar de Ures",
-   "url": "https://www.elimparcial.com/son/sonora/2026/12/25/fiscalia-sin-registro-de-denuncia-por-la-muerte-de-una-nina-atendida-en-imss-bienestar-de-ures/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-26",
-   "publicado": "2026-12-26T00:46:12+00:00",
-   "capturado": "2026-12-26T05:49:47+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.8879,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/UVTHXWF5CJHMTKMB4DJHB42GBY.jpg?auth=565336046e1898413ad929775c32bb1cf0f4e39cfbb0b882dbf48e5fd231da42&smart=true&width=1920&height=1200",
-   "rubros": [
-    "seguridad"
-   ]
-  },
-  {
    "id": "5094a00d7792ccc0",
    "titulo": "Nacen dos niñas en Baja California durante la madrugada de Navidad",
    "url": "https://www.elimparcial.com/tij/tijuana/2026/12/25/nacen-dos-ninas-en-baja-california-durante-la-madrugada-de-navidad/",
@@ -666,31 +1347,28 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
   },
   {
-   "id": "83f68647d9035e2d",
-   "titulo": "IMSS Bienestar de Ures revisará exhaustivamente la atención a la niña fallecida tras reclamo de familiares por negligencia",
-   "url": "https://www.elimparcial.com/son/sonora/2026/12/25/imss-bienestar-de-ures-revisara-exhaustivamente-la-atencion-de-la-nina-fallecida-en-su-clinica-tras-denuncias-de-familiares-por-negligencia/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
+   "id": "e7f1d3df1a20414e",
+   "titulo": "Sublime's New No. 1 Hit Puts Ensenada's Culinary Scene and Hidden Gems in the Spotlight",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PRk4wSzZJSHdPWmlTczNGVXdNNU9WUjNkTFNqb0phQ0dpRzlyUnFSS3hnSVFzZ2c3ZUtDR2IzYVE1WlBQTWtpV01feDIxVE90YzE0NW1sQ0hUMjNjdzF3ZVBWNWdKM0FvZU1UNDI4aTZKUjBz?oc=5",
+   "dominio": "aol.com",
+   "fuente": "gn-c22cfa842338",
    "zona_medio": "estatal",
-   "zonas": [],
+   "zonas": [
+    "Ensenada"
+   ],
    "delegaciones": [],
-   "alcance": "nacional",
+   "alcance": "zona",
    "fecha": "2026-12-26",
-   "publicado": "2026-12-26T00:03:49+00:00",
-   "capturado": "2026-12-26T05:49:47+00:00",
+   "publicado": "2026-12-26T00:08:00+00:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
    "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5625,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/RQII7IGWQFDT5DLBZM2ML56Y2U.jpeg?auth=62b34721d3ddacf0ae7bfee8e5735469b6ec5e2ac08bfe9a56742b49c3aa6f28&smart=true&width=1600&height=1200",
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
    "rubros": []
   },
   {
@@ -766,7 +1444,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_tecate",
    "rubros": []
   },
   {
@@ -839,54 +1517,6 @@
    "rubros": []
   },
   {
-   "id": "f64a693ecda06dc6",
-   "titulo": "Papa León XIV dedica su mensaje de Navidad a niños que sufren por las guerras en Gaza, Sudán y Ucrania",
-   "url": "https://www.elimparcial.com/mexico/2026/12/25/papa-leon-xiv-dedica-su-mensaje-de-navidad-a-ninos-que-sufren-por-las-guerras-en-gaza-sudan-y-ucrania/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-25",
-   "publicado": "2026-12-25T23:27:15+00:00",
-   "capturado": "2026-12-25T22:54:16+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.4929,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/T35ECN4CGNEVNHFGM4DF5WKE5Y.jpg?auth=71ceeecd30f41d1fefc19118df7a1cd529231799fe57526908228d9bdd027f95&smart=true&width=1200&height=690",
-   "rubros": []
-  },
-  {
-   "id": "e77fd721bee1102a",
-   "titulo": "SCJN destinó 4.4 mdp para tener un nuevo Archivo General que estará en Iztapalapa",
-   "url": "https://www.elimparcial.com/mexico/2026/12/25/scjn-destino-44-mdp-para-tener-un-nuevo-archivo-general-que-estara-en-iztapalapa/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-25",
-   "publicado": "2026-12-25T23:26:36+00:00",
-   "capturado": "2026-12-25T22:54:16+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5368,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/KEYKC7HTZ5DQNMQAHJYQCZO2XQ.jpg?auth=55b13438329f0719f67f904887060888146342300e62a63d39bea0c6fd47c448&smart=true&width=1920&height=1080",
-   "rubros": []
-  },
-  {
    "id": "9f0b5f0292b166ae",
    "titulo": "Cruz Roja de Nogales atendió 30 reportes durante Nochebuena y Navidad",
    "url": "https://www.elimparcial.com/son/nogales/2026/12/25/cruz-roja-de-nogales-atendio-30-reportes-durante-nochebuena-y-navidad/",
@@ -939,51 +1569,28 @@
    ]
   },
   {
-   "id": "c93d8b39737fc682",
-   "titulo": "Ecuatoriano recibe 13 meses de cárcel por morder a agente fronterizo en Nogales",
-   "url": "https://www.elimparcial.com/son/nogales/2026/12/25/ecuatoriano-recibe-13-meses-de-carcel-por-morder-a-agente-fronterizo-en-nogales/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
+   "id": "9a92de705851bdb8",
+   "titulo": "SSPCM exhorta a evitar el uso de pirotecnia durante las fiestas de fin de año en Tijuana",
+   "url": "https://www.uniradioinforma.com/sociedad/sspcm-exhorta-evitar-uso-pirotecnia-durante-fiestas-fin-ano-tijuana-n921046",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
    "zona_medio": "estatal",
-   "zonas": [],
+   "zonas": [
+    "Tijuana"
+   ],
    "delegaciones": [],
-   "alcance": "fuera",
+   "alcance": "zona",
    "fecha": "2026-12-25",
-   "publicado": "2026-12-25T23:03:25+00:00",
-   "capturado": "2026-12-26T05:49:47+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.4943,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/WBKMR6XUJBGNRHZHYT7KH3XRPM.png?auth=d3c28b28976139f54248886548153848d391a842352bb7ab8d53d1026bba1988&smart=true&width=1600&height=1200",
-   "rubros": []
-  },
-  {
-   "id": "d6394df160c0f829",
-   "titulo": "Refuerzan vigilancia en escuelas de Nogales tras robo durante el periodo vacacional",
-   "url": "https://www.elimparcial.com/son/nogales/2026/12/25/refuerzan-vigilancia-en-escuelas-de-nogales-tras-robo-durante-el-periodo-vacacional/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-25",
-   "publicado": "2026-12-25T22:57:07+00:00",
-   "capturado": "2026-12-26T05:49:47+00:00",
+   "publicado": "2026-12-25T23:00:00-07:00",
+   "capturado": "2026-12-26T12:59:53+00:00",
    "figuras": [],
    "postura": {
     "etiqueta": "neutral",
-    "confianza": 0.4836,
+    "confianza": 0.4773,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
-   "imagen": "https://www.elimparcial.com/resizer/v2/ZFZIZDD2KZCBVNQ7JLO5BNVHBE.jpg?auth=67bb57be1ba3bceaf97a4c086499b9b37198772f4fa600d9aab06d8741591447&smart=true&width=1280&height=960",
    "rubros": []
   },
   {
@@ -1110,30 +1717,6 @@
    ]
   },
   {
-   "id": "bebbe7d3bf5859c2",
-   "titulo": "Reportes por servicio de agua y drenaje aumentaron 20% este 2026: Unión de Usuarios",
-   "url": "https://www.elimparcial.com/son/hermosillo/2026/12/25/reportes-por-servicio-de-agua-y-drenaje-aumentaron-20-este-2026-union-de-usuarios/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-25",
-   "publicado": "2026-12-25T22:19:57+00:00",
-   "capturado": "2026-12-25T22:54:16+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.636,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/NHMAUE37BFEPTOGE4DBEULJL6I.jpg?auth=c6dd5df60c04bba19a3eb1ad0fb921e326321151a40d00bb6b1ca8a844c8ae88&smart=true&width=3648&height=2432",
-   "rubros": []
-  },
-  {
    "id": "e863bd6f2adaef58",
    "titulo": "Navidad es momento de fe y esperanza para encontrar a Jesucristo: Arzobispo Ruy Rendón",
    "url": "https://www.elimparcial.com/mexico/2026/12/25/navidad-es-momento-de-fe-y-esperanza-para-encontrar-a-jesucristo-arzobispo-ruy-rendon/",
@@ -1212,7 +1795,7 @@
   {
    "id": "4c6d5574f54f4453",
    "titulo": "Trump dice que decidirá «en las próximas dos semanas» sobre una posible acción militar en Cuba",
-   "url": "https://jornadabc.com.mx/principales/trump-dice-que-decidira-en-las-proximas-dos-semanas-sobre-una-posible-accion-militar-en-cuba/",
+   "url": "https://jornadabc.com.mx/region/trump-dice-que-decidira-en-las-proximas-dos-semanas-sobre-una-posible-accion-militar-en-cuba/",
    "dominio": "jornadabc.com.mx",
    "fuente": "jornadabc",
    "zona_medio": "Tijuana",
@@ -2703,7 +3286,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_tecate",
    "rubros": []
   },
   {
@@ -2849,6 +3432,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b2ac6ef82a26.png",
    "rubros": [
     "clima"
    ]
@@ -3153,6 +3737,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b2ef2cf9484f.jpg",
    "rubros": [
     "seguridad"
    ]
