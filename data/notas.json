@@ -1,8 +1,359 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10500,
+ "total": 10528,
  "notas": [
+  {
+   "id": "16c59410ef0da096",
+   "titulo": "Democrats say they’ll move to strip Trump of war powers after Cuba attack",
+   "url": "https://www.kpbs.org/news/local/2026/12/28/democrats-say-theyll-move-to-strip-trump-of-war-powers-after-cuba-attack",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:22:08+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/51536b2/2147483647/strip/false/crop/3264x3264+619+0/resize/600x600!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Fd5%2F0e%2F5df030e34028806a044a4b50ddfa%2Fap26362596250371.jpg",
+   "rubros": []
+  },
+  {
+   "id": "2e82349619eb91d8",
+   "titulo": "Cubanos piden fin del bloqueo tras ataque de EU en La Habana",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/28/cubanos-piden-fin-del-bloqueo-tras-ataque-de-eu-en-la-habana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:08:35+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4874,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KH4LMPS355EFRFSUC3QEAPKHY4.jpg?auth=df1bf568d34c86c1195c85803a9e80847677b5b21ce3655fd9c5f301345f13e5&smart=true&width=3000&height=2000",
+   "rubros": []
+  },
+  {
+   "id": "24f4fe47a3435cef",
+   "titulo": "Pesquisa de Claudia Elizabeth Toba Omocoli, de 34 años",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zcEh0RTlqZHpPa3ZmT1M1aHdlTlZVODZ5UjdZNjZpR084T3F0ODVET0JIWkQ0X0t2SGtWcmNiWVVrTUNRNlhFQ1pRa3A?oc=5",
+   "dominio": "diariotijuana.info",
+   "fuente": "gn-291a95aaf8ce",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:08:01+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.83,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
+  },
+  {
+   "id": "85eff466f0b95e27",
+   "titulo": "Trabajador sufre descarga eléctrica y queda suspendido en un parque industrial de San Luis Río Colorado",
+   "url": "https://www.elimparcial.com/mxl/sanluis/2026/12/28/trabajador-sufre-descarga-electrica-y-queda-suspendido-en-un-parque-industrial-de-san-luis-rio-colorado/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [
+    "Sánchez Taboada"
+   ],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:07:11+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5962,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/OQUBGZBAUFF47GJRX35HA4L4FY.jpeg?auth=415df2d82c4888f6843ebb5f3dfcec76cbf402666976bb602877347a4f6490d8&smart=true&width=1600&height=900",
+   "rubros": []
+  },
+  {
+   "id": "93b61db7b84da067",
+   "titulo": "Vinculan a dos médicos por pacientes que perdieron la visión en Guaymas, acusan mala praxis y catean clínica",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/28/vinculan-a-dos-medicos-por-pacientes-que-perdieron-la-vision-en-guaymas-acusan-mala-praxis-y-caten-clinica/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:05:02+00:00",
+   "capturado": "2026-12-29T01:52:49+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7563,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/E3XVZQKBZ5DTBBHKIO4YMTMGHE.jpg?auth=65384f3c5e8f3581a860df06bd8cbfba53257914ce70460ccd735871f720f94d&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "d0f596781fba049a",
+   "titulo": "Claudia Sheinbaum habló con Díaz-Canel tras ataque de Estados Unidos a Cuba y respaldó una reunión del Consejo de Seguridad de la ONU",
+   "url": "https://www.elimparcial.com/dinero/2026/12/28/claudia-sheinbaum-hablo-con-diaz-canel-tras-ataque-de-estados-unidos-a-cuba-y-respaldo-una-reunion-del-consejo-de-seguridad-de-la-onu/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:04:36+00:00",
+   "capturado": "2026-12-29T01:52:49+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5921,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4FPFF4NC2FBN7DHPBPDGT56EE4.jpg?auth=33d3205084293184035e765f878915bff88ab7fdf56ceeea2915aacb7169d2f1&smart=true&width=1200&height=750",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "ccd9d710e5128114",
+   "titulo": "Tijuanense reclutado por Rusia trabajó como velador en una obra de Rosarito",
+   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/28/tijuanense-reclutado-por-rusia-trabajo-como-velador-en-una-obra-de-rosarito/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:04:18+00:00",
+   "capturado": "2026-12-29T01:52:49+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7856,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/QHSVJIK2CJA5BFXA3EFN2CL5J4.jpg?auth=6a8a236a050cd7c042ea9b805277b7d16a86a174bad963498609654fc619f298&smart=true&width=963&height=960",
+   "rubros": []
+  },
+  {
+   "id": "79dcfcb31a56ca10",
+   "titulo": "Putin admite que un misil ruso Kh-101 cruzó el espacio aéreo de Finlandia por una falla técnica, pero Helsinki investiga si la incursión fue intencional",
+   "url": "https://www.elimparcial.com/mundo/2026/12/28/putin-admite-que-un-misil-ruso-kh-101-cruzo-el-espacio-aereo-de-finlandia-por-una-falla-tecnica-pero-helsinki-investiga-si-la-incursion-fue-intencional/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:04:00+00:00",
+   "capturado": "2026-12-29T01:52:49+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6402,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/G5YMDJXIPRCG7L2YPRPW6MJJI4.jpg?auth=784ced8cc3ee7594396d82787ed4cb2fc7323dae3da89e5d4bffe411e4349d60&smart=true&width=1200&height=780",
+   "rubros": []
+  },
+  {
+   "id": "7468ffeebf851a31",
+   "titulo": "Copa navideña de Futsal IMDET 2026",
+   "url": "https://zetatijuana.com/2026/12/copa-navidena-de-futsal-imdet-2026/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:03:59+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6236,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros_categoria": [
+    "deportes"
+   ],
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "0cd110fce546a907",
+   "titulo": "Tránsito mantendrá en Hermosillo operativo especial ante festejos de fin de año",
+   "url": "https://www.elimparcial.com/son/hermosillo/2026/12/28/transito-mantendra-en-hermosillo-operativo-especial-ante-festejos-de-fin-de-ano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:03:18+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5992,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/VCWVP52UG5EWLEHGMCWAKBQT2U.jpg?auth=9a6ae446a8178ceb957101dbbeab355f27eef7e339a55a99c2b14c8fa73c7b20&smart=true&width=1280&height=853",
+   "rubros": []
+  },
+  {
+   "id": "2f3834807a405f64",
+   "titulo": "“Morena está fragmentado”, asegura PES durante registro de precandidatos",
+   "url": "https://jornadabc.com.mx/principales/morena-esta-fragmentado-asegura-pes-durante-registro-de-precandidatos/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T02:00:17+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.739,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "0d3a61b0eb97bf95",
+   "titulo": "Comedor solicita apoyo para cena de Año Nuevo",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/28/comedor-solicita-apoyo-para-cena-de-ano-nuevo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T01:57:23+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8555,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KTTM3CCHGJBGRGOQKUG2GH3BNY.jpg?auth=d4e2d5b42b17bde07ddae5cd62fa64196ba22252938293b9d20512c63617076a&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "bfa11a07cec3e091",
+   "titulo": "Avenida Carranza tendrá cuatro altos en los cruces de las calles 26 y 30 en SLRC",
+   "url": "https://www.elimparcial.com/mxl/sanluis/2026/12/28/avenida-carranza-tendra-cuatro-altos-en-los-cruces-de-las-calles-26-y-30-en-slrc/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T01:56:00+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8431,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KKUMKDHYZRFUXAGP366VTNVIFQ.jpeg?auth=fc6367d5dfc6eebe502d24f0a567a5e74c84f6152aac9bf50a05559b693310dd&smart=true&width=1454&height=1600",
+   "rubros": []
+  },
+  {
+   "id": "67eaa34276016595",
+   "titulo": "Juan Carlos Hank es precandidato del PES a la alcaldía de Tijuana",
+   "url": "https://jornadabc.com.mx/principales/juan-carlos-hank-es-precandidato-del-pes-a-la-alcaldia-de-tijuana/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T01:50:56+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.677,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
   {
    "id": "b56b6ce8548ebb04",
    "titulo": "IMOS buscará limitar tarifas de Uber y DiDi durante las lluvias en Baja California",
@@ -256,6 +607,33 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/K5JJOGY25BFALJW4HX3PJGC7TM.jpeg?auth=19360aadc9d7d2f1aeb7a20a17b2321ccf20eab859a0f7d5d53bb8c1d10fa8f5&smart=true&width=1200&height=800",
    "rubros": [
     "economia"
+   ]
+  },
+  {
+   "id": "2f8cfc3822815482",
+   "titulo": "Advierte Protección Civil BC por pronóstico de lluvias fuertes a intensas para los próximos días",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObzRBVUdwTy1aSXdIRGIzbklmLTcxU19ISXAwMTd0Y19Jc1NjSF9RVHk3M01ZeWFtUHNHOVJHZFhUZkN0cTd3V2xrLUhLZ2JpRnk1blc2bjQ5WDBLN0E1dXFscnc0S3JzdGJBR2NVMjFIUExnVnlHazdEUWlsZlpRTEFxd2Jib3JabEwyS1NQLXZoUUpfLTFhUG1zZVhqeW5OZFhiS01jS25hVkd3MWEwM0RobTE0NTJFUGxEdjloZDN1aG13dkNjdDV4NHBpQ1ZhbElPNkdn?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T01:28:46+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5327,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "clima"
    ]
   },
   {
@@ -834,58 +1212,6 @@
    "rubros": []
   },
   {
-   "id": "ccd9d710e5128114",
-   "titulo": "Tijuanense reclutado por Rusia trabajó como velador en una obra de Rosarito",
-   "url": "https://www.elimparcial.com/tij/tijuana/2026/12/28/tijuanense-reclutado-por-rusia-trabajo-como-velador-en-una-obra-de-rosarito/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [
-    "Playas de Rosarito"
-   ],
-   "delegaciones": [],
-   "alcance": "zona",
-   "fecha": "2026-12-29",
-   "publicado": "2026-12-29T00:00:36+00:00",
-   "capturado": "2026-12-29T01:52:49+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.7856,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/QHSVJIK2CJA5BFXA3EFN2CL5J4.jpg?auth=6a8a236a050cd7c042ea9b805277b7d16a86a174bad963498609654fc619f298&smart=true&width=963&height=960",
-   "rubros": []
-  },
-  {
-   "id": "d0f596781fba049a",
-   "titulo": "Claudia Sheinbaum habló con Díaz-Canel tras ataque de Estados Unidos a Cuba y respaldó una reunión del Consejo de Seguridad de la ONU",
-   "url": "https://www.elimparcial.com/dinero/2026/12/28/claudia-sheinbaum-hablo-con-diaz-canel-tras-ataque-de-estados-unidos-a-cuba-y-respaldo-una-reunion-del-consejo-de-seguridad-de-la-onu/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-29",
-   "publicado": "2026-12-29T00:00:23+00:00",
-   "capturado": "2026-12-29T01:52:49+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5921,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/4FPFF4NC2FBN7DHPBPDGT56EE4.jpg?auth=33d3205084293184035e765f878915bff88ab7fdf56ceeea2915aacb7169d2f1&smart=true&width=1200&height=750",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "f40df97695ba2725",
    "titulo": "Impiden a estadounidense ingreso a fila en garita Dennis DeConcini",
    "url": "https://www.elimparcial.com/son/nogales/2026/12/28/impiden-a-estadounidense-ingreso-a-fila-en-garita-dennis-deconcini/",
@@ -960,30 +1286,6 @@
    "rubros": []
   },
   {
-   "id": "93b61db7b84da067",
-   "titulo": "Vinculan a dos médicos por pacientes que perdieron la visión en Guaymas, acusan mala praxis y catean clínica",
-   "url": "https://www.elimparcial.com/son/sonora/2026/12/28/vinculan-a-dos-medicos-por-pacientes-que-perdieron-la-vision-en-guaymas-acusan-mala-praxis-y-caten-clinica/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-28",
-   "publicado": "2026-12-28T23:54:26+00:00",
-   "capturado": "2026-12-29T01:52:49+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.7563,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/E3XVZQKBZ5DTBBHKIO4YMTMGHE.jpg?auth=65384f3c5e8f3581a860df06bd8cbfba53257914ce70460ccd735871f720f94d&smart=true&width=1920&height=1200",
-   "rubros": []
-  },
-  {
    "id": "5b97af41a989f101",
    "titulo": "Respaldo financiero personal: guía paso a paso para definir tu fondo de emergencia en México",
    "url": "https://www.elimparcial.com/dinero/2026/12/28/respaldo-financiero-personal-guia-paso-a-paso-para-definir-tu-fondo-de-emergencia-en-mexico/",
@@ -1034,6 +1336,27 @@
    "rubros": [
     "economia"
    ]
+  },
+  {
+   "id": "83cef87850bef15f",
+   "titulo": "Tijuana vs. Juárez (31 Dec, 2026) Live Score",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56OWFWUlpQa2g0UnlyZEp4dkhzYzFuSkhhRUxUeUJGQk5NaEtldGlUZlpiRThQNHhHZW82RGxFaHMzMU1IcmVIZm43bWV5OXo2RXROM0xvZkwyNG83MkJj?oc=5",
+   "dominio": "espn.ph",
+   "fuente": "gn-7c0e6f84c0c7",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T23:50:58+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
   },
   {
    "id": "26bb8abcfcdc7552",
@@ -1565,7 +1888,7 @@
   {
    "id": "c2afbdc826b6e2f9",
    "titulo": "A 28 de diciembre, trabajadores de Ensenada siguen sin recibir su pago; laboran bajo protesta",
-   "url": "https://jornadabc.com.mx/principales/a-28-de-diciembre-trabajadores-de-ensenada-siguen-sin-recibir-su-pago-laboran-bajo-protesta/",
+   "url": "https://jornadabc.com.mx/02_secundarias/a-28-de-diciembre-trabajadores-de-ensenada-siguen-sin-recibir-su-pago-laboran-bajo-protesta/",
    "dominio": "jornadabc.com.mx",
    "fuente": "jornadabc",
    "zona_medio": "Tijuana",
@@ -1844,30 +2167,6 @@
    "rubros": []
   },
   {
-   "id": "79dcfcb31a56ca10",
-   "titulo": "Putin admite que un misil ruso Kh-101 cruzó el espacio aéreo de Finlandia por una falla técnica, pero Helsinki investiga si la incursión fue intencional",
-   "url": "https://www.elimparcial.com/mundo/2026/12/28/putin-admite-que-un-misil-ruso-kh-101-cruzo-el-espacio-aereo-de-finlandia-por-una-falla-tecnica-pero-helsinki-investiga-si-la-incursion-fue-intencional/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-28",
-   "publicado": "2026-12-28T22:20:58+00:00",
-   "capturado": "2026-12-29T01:52:49+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.6402,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/G5YMDJXIPRCG7L2YPRPW6MJJI4.jpg?auth=784ced8cc3ee7594396d82787ed4cb2fc7323dae3da89e5d4bffe411e4349d60&smart=true&width=1200&height=780",
-   "rubros": []
-  },
-  {
    "id": "c6740abbcad450d8",
    "titulo": "Durante 2026 la Célula de Búsqueda de BC realizó 38 trabajos y encontraron restos humanos en 16 operativos",
    "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/28/durante-2026-la-celula-de-busqueda-de-bc-realizo-38-trabajos-y-encontraron-restos-humanos-en-16-operativos/",
@@ -2067,6 +2366,33 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/DKCRIWZWABDLNNP44EDJ3K6SCU.jpeg?auth=467f1faa6c7183dd09e5fba99019a23a8afc4d5d0f523023617eff7c251e9e22&smart=true&width=2560&height=1440",
+   "rubros": []
+  },
+  {
+   "id": "08422f01e56ed6b3",
+   "titulo": "CEART Playas de Rosarito invita a disfrutar de sus exposiciones y espacios culturales",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWZzbDBwc2JmSUZPUmFQSDZCMjJDNm1QaXhsMXE3azRYZ0tNTDA5a2gyZWFoejVJVnMxcTQwcFppeTRfVGtwb3lFb3MtX1phRkZadVJicFFKaWZrMl81bUtKZUFxSzN4Sm5MTVhYRDNDeVBROUVrMmZxUW5LUm5MOFVaQ0ZaVlJHLUc4cHNweFdHVEFFMk96dG1IS0lKODlQZTFFdGx2YzB2VzZzcXhSMU45TEdYRmdtWVo3UnZn0gHDAUFVX3lxTFBhaTd4V2c5OHpndTRpeEcxaEE3WFROV1JGZWJxaW92TnVjcTRrajBNWVRicUVEbWJYa3l6ZlJlcW1DNTlPMDlTSm5IbGRyUl80N0VSYkg4ZWMxaFV6N0NOTUxYVVR5eXZJV3cwZ0l4UmU1UkQyOFZLRWdKbWg1TXBaVGxNTlNIdGxvWDBqd1dxSTgxTUNfX2J2WmNBRmVyU0NhZTQwQVFWWXlMTlJOZXItZVB3Mkh2NVFqbVFGQkhZUkVzWQ?oc=5",
+   "dominio": "uniradiobaja.com",
+   "fuente": "gn-36bce513f849",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:56:00+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.7252,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
   },
   {
@@ -2353,7 +2679,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_rosarito",
+   "descubierta_por": "bq_tecate",
    "rubros": [
     "seguridad"
    ]
@@ -2384,9 +2710,36 @@
    "rubros": []
   },
   {
+   "id": "c4ce43c94336b883",
+   "titulo": "Terremoto leve mag. 3.2 - 46 km al noreste de San Felipe, Baja California, México, Monday 28 Dec 2026 a las 14:52 (Hora Mexico_City)",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWhCOWh5T2JWdVgyVkVqdGZISE0xZlUyRDl6NE42eGlmLUx0V045M1RndnJaa0pyMUpQWmF5cEhXRjV0SlB6UUs4dUI0WjZ5Q2NDTkwweWk4QUdoT2lTQlo5ZVJWbWg0bTAzSmFSRlZsYWViT1BXNDd4VnVZWWJzUUVRRjBtWnpNWFlDX1Rqa3ctMFpTZm40ckJZVnRvLU9rbW45M2VyTjVnQ3RCMlBkNXRmZzVQOG5RNTcyeUtMZGtsQXVBOWlxdXpIMkp3UQ?oc=5",
+   "dominio": "volcanodiscovery.com",
+   "fuente": "gn-13afd86dbb5f",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:31:16+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6454,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
    "id": "423b7f126af381fc",
    "titulo": "Arde fábrica BOE luego de que trabajadores denunciaran presión para firmar renuncias",
-   "url": "https://jornadabc.com.mx/principales/arde-fabrica-boe-luego-de-que-trabajadores-denunciaran-presion-para-firmar-renuncias/",
+   "url": "https://jornadabc.com.mx/02_secundarias/arde-fabrica-boe-luego-de-que-trabajadores-denunciaran-presion-para-firmar-renuncias/",
    "dominio": "jornadabc.com.mx",
    "fuente": "jornadabc",
    "zona_medio": "Tijuana",
@@ -2430,6 +2783,31 @@
    "rubros": []
   },
   {
+   "id": "5ce4e6d6451e5903",
+   "titulo": "Padre pide ayuda para su hija con cáncer",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/padre-pide-ayuda-para-su-hija-con-cancer-33758277",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:20:25+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5265,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "1695ebb1c30e5862",
    "titulo": "El resanador plástico que se aplica directo sobre la grieta, resiste las lluvias y se ha vuelto una solución práctica contra goteras y humedad en techos",
    "url": "https://www.elimparcial.com/locurioso/2026/12/26/el-resanador-plastico-que-se-aplica-directo-sobre-la-grieta-resiste-las-lluvias-y-se-ha-vuelto-una-solucion-practica-contra-goteras-y-humedad-en-techos/",
@@ -2456,6 +2834,58 @@
    ]
   },
   {
+   "id": "f51f4aa394190308",
+   "titulo": "Tarde-noche de récords en el Holiday Bowl culminó con victoria de Arizona sobre Duke",
+   "url": "https://oem.com.mx/elsoldetijuana/deportes/tarde-noche-de-records-en-el-holiday-bowl-culmino-con-victoria-de-arizona-sobre-duke-33758354",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:14:14+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6245,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "72c4f0eedba975e4",
+   "titulo": "Inicia Gobierno de Ensenada pago de aguinaldos y salarios pendientes",
+   "url": "https://oem.com.mx/elsoldetijuana/local/inicia-gobierno-de-ensenada-pago-de-aguinaldos-y-salarios-pendientes-33758215",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:07:50+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5618,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
    "id": "7213be015da5b254",
    "titulo": "Mariah Carey impone récord navideño en Billboard: 49 canciones de Navidad ocupan el Top 50",
    "url": "https://www.elimparcial.com/espectaculos/2026/12/28/mariah-carey-impone-record-navideno-en-billboard-49-canciones-de-navidad-ocupan-el-top-50/",
@@ -2479,6 +2909,33 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/4WQW4GKR4NCLPMDJ2FQIXRJ23E.jpg?auth=f03b20a5975d5a1bad97ca0e2abde91e6e3b5ea5d4600512fd95b4d5b1ed51ee&smart=true&width=1920&height=1080",
    "rubros": [
     "espectaculos"
+   ]
+  },
+  {
+   "id": "a0bf0ec324853479",
+   "titulo": "Baja California: solo 12% de la inversión extranjera fue nueva en 2026",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/baja-california-solo-12-de-la-inversion-extranjera-fue-nueva-en-2026-33758150",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T21:03:59+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5741,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "economia"
    ]
   },
   {
@@ -3169,7 +3626,7 @@
   {
    "id": "03e27102d8e728f2",
    "titulo": "Demócratas condenan ataques militares de EU contra Cuba",
-   "url": "https://jornadabc.com.mx/02_secundarias/democratas-condenan-ataques-militares-de-eu-contra-cuba/",
+   "url": "https://jornadabc.com.mx/region/democratas-condenan-ataques-militares-de-eu-contra-cuba/",
    "dominio": "jornadabc.com.mx",
    "fuente": "jornadabc",
    "zona_medio": "Tijuana",
@@ -3215,6 +3672,33 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/RHC55DC7LRBNDCMO674FC6UGNM.jpg?auth=9e3c99bc1ff5c7bbfd4ccf3622de608505b144b954a46c9fe7f7795ec7bd746f&smart=true&width=1200&height=709",
+   "rubros": []
+  },
+  {
+   "id": "2ed1826c34697bba",
+   "titulo": "La discordia",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56UHVUdkhIcnFralIxOHdFRUxpN2djYkpFVTBtQ1I4Q2RiX0pWNVhPeEVjbjBEa0wtbXhUZGthclFtVkNwaWpJTlc5UEFTS0dTSGhRS1c1dU8?oc=5",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T20:00:58+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7977,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
    "rubros": []
   },
   {
@@ -3582,6 +4066,32 @@
    ]
   },
   {
+   "id": "8760ce4ae7c232fe",
+   "titulo": "Necaxa apuesta por talento brasileño con Ronald Pereira",
+   "url": "https://www.uniradioinforma.com/deportes/necaxa-apuesta-talento-brasileno-ronald-pereira-n921722",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T19:14:00-07:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5624,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b3317966a5cf.jpg",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
    "id": "8b15629d3f777964",
    "titulo": "Muere Andrés Pulido, secretario de Hacienda de BC",
    "url": "https://jornadabc.com.mx/02_secundarias/muere-andres-pulido-secretario-de-hacienda-de-bc/",
@@ -3635,6 +4145,60 @@
    "rubros": []
   },
   {
+   "id": "833198bceccded5e",
+   "titulo": "Mantiene Gobierno de Tijuana acciones de limpieza ante el pronóstico de lluvias",
+   "url": "https://www.uniradioinforma.com/gobierno/mantiene-gobierno-tijuana-acciones-limpieza-pronostico-lluvias-n921719",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T19:09:00-07:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4623,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica",
+    "clima"
+   ]
+  },
+  {
+   "id": "491965f138d8d369",
+   "titulo": "Katia Itzel García conquista podio mundial del arbitraje femenil",
+   "url": "https://www.uniradioinforma.com/deportes/katia-itzel-garcia-conquista-podio-mundial-arbitraje-femenil-n921717",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T19:00:00-07:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5504,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b33146c67e5e.jpg",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
    "id": "83e367af4f8c7b45",
    "titulo": "Mexicalenses reprueban ataque estadounidense a Cuba",
    "url": "https://oem.com.mx/lavozdelafrontera/local/mexicalenses-reprueban-ataque-estadounidense-a-cuba-33756787",
@@ -3681,6 +4245,29 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/BDWQGQ6BWJHH3DJLDRK6XXTIOE.jpeg?auth=df66a504c35b83cafdaa5459c1167113bcad271b6f5f367ca45740b5f3664cba&smart=true&width=1200&height=900",
+   "rubros": []
+  },
+  {
+   "id": "f19d26ff1c59433a",
+   "titulo": "Jornada laboral de 40 horas comenzará a tomar forma en 2027",
+   "url": "https://www.uniradioinforma.com/sociedad/jornada-laboral-40-horas-comenzara-tomar-forma-2027-n921714",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T18:54:00-07:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8308,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
    "rubros": []
   },
   {
@@ -3751,6 +4338,30 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/UFWNJUSEZJD23M66IEJQM7JEV4.jpg?auth=b7849d77ae6d595875586ae38d7f1df2ca20750848fe511bb1dfc2676d2babb6&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "c21a5cb92af819e0",
+   "titulo": "Amnistía Internacional condena ataque de EU a Cuba",
+   "url": "https://www.uniradioinforma.com/mundo/amnistia-internacional-condena-ataque-eu-cuba-n921711",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T18:48:00-07:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.61,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b331180a0072.jpg",
    "rubros": []
   },
   {
@@ -3872,6 +4483,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b330b69670f4.jpg",
    "rubros": []
   },
   {
@@ -3989,6 +4601,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b33095a75744.jpeg",
    "rubros": []
   },
   {
@@ -4038,6 +4651,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b330889eb74c.jpg",
    "rubros": [
     "politica"
    ]
@@ -4088,6 +4702,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b33082126eb5.jpg",
    "rubros": [
     "seguridad"
    ]
@@ -4313,6 +4928,32 @@
    },
    "origen": "busqueda_web",
    "descubierta_por": "bq_sanfelipe",
+   "rubros": []
+  },
+  {
+   "id": "314c3a79fde90340",
+   "titulo": "Fallece Secretario de Hacienda en Baja California",
+   "url": "https://radarbc.com/general/fallece-secretario-de-hacienda-en-baja-california/",
+   "dominio": "radarbc.com",
+   "fuente": "radarbc",
+   "zona_medio": "Ensenada",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T17:55:16+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8107,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://radarbc.com/wp-content/uploads/2026/12/984200091_1187861190869326_3127602809490123019_n-818x1024.jpg",
    "rubros": []
   },
   {
@@ -5108,7 +5749,7 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_tecate",
+   "descubierta_por": "bq_sanfelipe",
    "rubros": [
     "clima"
    ]
@@ -6915,6 +7556,31 @@
    "postura": {
     "etiqueta": "neutral",
     "confianza": 0.4873,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "bb7504c8248cda8a",
+   "titulo": "Protección Civil y Bomberos de Rosarito emite medidas preventivas por incendio de fábrica",
+   "url": "https://oem.com.mx/elsoldetijuana/local/incendio-consume-fabrica-en-parque-industrial-atisa-park-durante-la-madrugada-33752938",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T13:52:57+00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7244,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
@@ -10406,6 +11072,34 @@
    ]
   },
   {
+   "id": "dba11008042b9dc2",
+   "titulo": "Alerta BC por lluvias fuertes en Año Nuevo; instan a evitar traslados",
+   "url": "https://afntijuana.info/informacion_general/185900_alerta_bc_por_lluvias_fuertes_en_ano_nuevo_instan_a_evitar_traslados",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T00:00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4912,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/traslados281226y.jpg&w=500&h=250",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
    "id": "ced22b5efc26a02e",
    "titulo": "Jamie Dornan, protagonista de Cincuenta sombras, confiesa que padeció dismorfia corporal",
    "url": "https://afntijuana.info/espectaculos/185885_jamie_dornan_protagonista_de_cincuenta_sombras_confiesa_que_padecio_dismorfia_corporal",
@@ -10796,6 +11490,32 @@
    "rubros": [
     "politica"
    ]
+  },
+  {
+   "id": "701b3a280d577b27",
+   "titulo": "Del PES al Verde: se incorpora Héctor Cruz a su nuevo partido",
+   "url": "https://afntijuana.info/informacion_general/185901_del_pes_al_verde_se_incorpora_hector_cruz_a_su_nuevo_partido",
+   "dominio": "afntijuana.info",
+   "fuente": "afn",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-28",
+   "publicado": "2026-12-28T00:00:00",
+   "capturado": "2026-12-29T02:32:51+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6304,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.afnbc.com/images.php?src=imagenes/pes281226t.png&w=500&h=250",
+   "rubros": []
   },
   {
    "id": "659b96f4b6e70b01",
