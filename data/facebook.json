@@ -1,34 +1,39 @@
 {
  "esquema": 1,
- "generado": "2026-12-30T06:15:57+00:00",
+ "generado": "2026-12-30T14:27:41+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 74,
- "posts_vigentes": 12,
- "opinion": 73,
+ "comentarios_vigentes": 122,
+ "posts_vigentes": 22,
+ "opinion": 113,
  "repetidos": 0,
- "reacciones": 1,
+ "reacciones": 9,
  "por_zona": {
   "Mexicali": 2,
-  "Tijuana": 40,
-  "estatal": 13,
-  "nacional": 19
+  "Tijuana": 60,
+  "estatal": 34,
+  "nacional": 26
  },
  "por_cuenta": {
-  "blanconegro_fb": 39,
-  "blancorojo_fb": 13,
-  "ndtijuana_fb": 20,
-  "psn_fb": 2
+  "blanconegro_fb": 69,
+  "blancorojo_fb": 18,
+  "ndtijuana_fb": 31,
+  "psn_fb": 4
  },
  "por_idioma": {
-  "es": 74
+  "es": 122
  },
  "por_tema": [
   {
    "tema": "lluvias",
-   "comentarios": 5,
-   "posts": 3
+   "comentarios": 7,
+   "posts": 5
+  },
+  {
+   "tema": "cuba",
+   "comentarios": 2,
+   "posts": 2
   },
   {
    "tema": "estados unidos",
@@ -41,7 +46,12 @@
    "posts": 1
   },
   {
-   "tema": "cuba",
+   "tema": "fuertes",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "isla",
    "comentarios": 1,
    "posts": 1
   },
@@ -49,12 +59,17 @@
    "tema": "navidad",
    "comentarios": 1,
    "posts": 1
+  },
+  {
+   "tema": "trump",
+   "comentarios": 1,
+   "posts": 1
   }
  ],
  "sentimiento": {
-  "positivo": 8,
-  "negativo": 43,
-  "neutral": 22,
+  "positivo": 13,
+  "negativo": 60,
+  "neutral": 40,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
@@ -94,8 +109,32 @@
    "activa": true
   }
  ],
- "releidos": 0,
+ "releidos": 27,
  "destacados": [
+  {
+   "url": "https://www.facebook.com/reel/1196858619556862",
+   "cuenta": "blanconegro_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "La gobernadora de Baja California, Marina del Pilar, hizo un llamado urgente a las familias a planear desde ahora su regreso a casa tras las celebraciones de f…",
+   "tipo": "video",
+   "likes": 1384,
+   "comentarios": 169,
+   "compartidos": 387,
+   "reproducciones": 83383,
+   "alcance": "estatal",
+   "publicado": "2026-12-30T01:14:29+00:00",
+   "cosechados": 9,
+   "opinion": 8,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 3,
+    "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
   {
    "url": "https://www.facebook.com/reel/1715809183387232",
    "cuenta": "blanconegro_fb",
@@ -103,10 +142,10 @@
    "fecha": "2026-12-29",
    "titulo": "🌧️⚠️ “Alcalde pide permanecer en casa ante lluvias intensas de Año Nuevo”; anticipan cierre en 14 vialidades y habilitarán más de 2 mil espacios en albergues",
    "tipo": "video",
-   "likes": 302,
-   "comentarios": 57,
-   "compartidos": 85,
-   "reproducciones": 25398,
+   "likes": 1050,
+   "comentarios": 114,
+   "compartidos": 253,
+   "reproducciones": 83943,
    "alcance": "zona",
    "publicado": "2026-12-29T22:41:24+00:00",
    "cosechados": 9,
@@ -121,40 +160,16 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/reel/1173538948793925",
-   "cuenta": "blanconegro_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "🌧️”Prevén hasta 75 milímetros de lluvia durante los primeros días de enero”; el 1 será el periodo de mayor intensidad.",
-   "tipo": "video",
-   "likes": 214,
-   "comentarios": 28,
-   "compartidos": 53,
-   "reproducciones": 22672,
-   "alcance": "zona",
-   "publicado": "2026-12-29T22:26:43+00:00",
-   "cosechados": 10,
-   "opinion": 9,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 5,
-    "neutral": 4,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
    "url": "https://www.facebook.com/reel/2687160458389546",
    "cuenta": "ndtijuana_fb",
    "zona": "estatal",
    "fecha": "2026-12-30",
    "titulo": "#NDTInforma Se pronostican lluvias muy fuertes en Baja California para este fin de año.",
    "tipo": "video",
-   "likes": 142,
-   "comentarios": 24,
-   "compartidos": 18,
-   "reproducciones": 6106,
+   "likes": 702,
+   "comentarios": 102,
+   "compartidos": 124,
+   "reproducciones": 46030,
    "alcance": "estatal",
    "publicado": "2026-12-30T00:43:46+00:00",
    "cosechados": 10,
@@ -169,16 +184,86 @@
    "temas": []
   },
   {
+   "url": "https://www.facebook.com/reel/1173538948793925",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "🌧️”Prevén hasta 75 milímetros de lluvia durante los primeros días de enero”; el 1 será el periodo de mayor intensidad.",
+   "tipo": "video",
+   "likes": 565,
+   "comentarios": 45,
+   "compartidos": 87,
+   "reproducciones": 49448,
+   "alcance": "zona",
+   "publicado": "2026-12-29T22:26:43+00:00",
+   "cosechados": 10,
+   "opinion": 9,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 5,
+    "neutral": 4,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0uPuN9TPr6fwRLHz7kxrjto3ZTSiv2kaN6w4cjmo2NGureCqnLSssZZTQ842u6cRdl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "#ApoyoCiudadano Sofía Teresa Briceño Navarro, de 18 años, fue vista por última vez el 25 de diciembre en la avenida Cañón Johnson, colonia Independencia. Mide…",
+   "tipo": "imagen",
+   "likes": 447,
+   "comentarios": 156,
+   "compartidos": 549,
+   "alcance": "zona",
+   "publicado": "2026-12-30T02:33:21+00:00",
+   "cosechados": 8,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 2,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid02nQqorYBbLq9KDhGRRAfuYFBLoYyaA4M15nWitRo6HzJRfx6mswCJp2LND4SKPu6Xl",
+   "cuenta": "blanconegro_fb",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "🇲🇽🇺🇸 “Nos estamos encargando, como él lo sabe”: Sheinbaum responde a Trump tras señalamientos sobre los cárteles en México",
+   "tipo": "imagen",
+   "likes": 124,
+   "comentarios": 48,
+   "compartidos": 19,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T04:00:25+00:00",
+   "cosechados": 6,
+   "opinion": 6,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 5,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
    "url": "https://www.facebook.com/reel/2052188512137321",
    "cuenta": "blanconegro_fb",
    "zona": "Tijuana",
    "fecha": "2026-12-29",
    "titulo": "📹🚨”Instalan 144 cámaras en desarenadores para vigilar y sancionar a quienes arrojen basura”🚯🗑️",
    "tipo": "video",
-   "likes": 81,
-   "comentarios": 44,
-   "compartidos": 30,
-   "reproducciones": 5975,
+   "likes": 116,
+   "comentarios": 66,
+   "compartidos": 40,
+   "reproducciones": 10318,
    "alcance": "zona",
    "publicado": "2026-12-29T22:52:01+00:00",
    "cosechados": 10,
@@ -187,6 +272,77 @@
     "positivo": 1,
     "negativo": 4,
     "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/1993918558683697",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "🚨 “Ayuntamiento ya podrá disponer del crédito de 200 millones de pesos para atender contingencias por lluvias”",
+   "tipo": "video",
+   "likes": 72,
+   "comentarios": 61,
+   "compartidos": 46,
+   "reproducciones": 6741,
+   "alcance": "zona",
+   "publicado": "2026-12-29T23:34:33+00:00",
+   "cosechados": 8,
+   "opinion": 8,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 4,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/29251216684579838",
+   "cuenta": "psn_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "#LoVisteEnPSN | PES BC registra a Evangelina Moreno para la gubernatura de Baja California y a Juan Carlos Hank para la alcaldía de Tijuana.",
+   "tipo": "video",
+   "likes": 54,
+   "comentarios": 2,
+   "compartidos": 6,
+   "reproducciones": 1348,
+   "alcance": "zona",
+   "publicado": "2026-12-29T23:00:19+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid027oVKSqLs89qNjW2yjgFEZj5LR1gVPMbVdDc8GeKNd7LEJQTn9MRGYLiCExDZMPgzl",
+   "cuenta": "blanconegro_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-29",
+   "titulo": "Max, un chow chow blanco y peludo, nació el mismo día en que el pontífice celebra su aniversario de ordenación mientras que su nombre está inspirado del título…",
+   "tipo": "otro",
+   "likes": 48,
+   "comentarios": 27,
+   "compartidos": 41,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T22:43:22+00:00",
+   "cosechados": 7,
+   "opinion": 6,
+   "sentimiento": {
+    "positivo": 3,
+    "negativo": 2,
+    "neutral": 1,
     "sin_clasificar": 0,
     "sin_modelo_idioma": 0
    },
@@ -216,6 +372,52 @@
    "temas": []
   },
   {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid024raKMfBaECZAEvxWHBKGjWwq9dh7niys5kDkjMyQgdJFJAM2U7qyPMXi1NSfTTfWl",
+   "cuenta": "blanconegro_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-29",
+   "titulo": "La NHTSA suma 34 quejas por fallas al abrir puertas; 29 reportan ocupantes atrapados y en un incidente hubo un herido.",
+   "tipo": "otro",
+   "likes": 39,
+   "comentarios": 24,
+   "compartidos": 39,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T23:43:53+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0gNH8XCPCi2FMCTHLy2DzcfJtKwgJxVSBqWLKrzsqRKjjyXyyNrMkorYqnM8DL6gkl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "#NDTInforma Hasta un 15% de descuento se podrá obtener en el pago del predial en Tijuana a partir del 4 de enero, al liquidarlo en una sola exhibición y en lín…",
+   "tipo": "imagen",
+   "likes": 31,
+   "comentarios": 1,
+   "compartidos": 1,
+   "alcance": "zona",
+   "publicado": "2026-12-30T01:18:47+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
    "url": "https://www.facebook.com/redespsn/posts/pfbid0bFmpCxH6BeyBKp8CGhKJnxZ5oaVq9JTKRVNvJCiM4DaR4Jnc7hGyomSt87W8tcxZl",
    "cuenta": "psn_fb",
    "zona": "estatal",
@@ -239,24 +441,23 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/reel/1993918558683697",
-   "cuenta": "blanconegro_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "🚨 “Ayuntamiento ya podrá disponer del crédito de 200 millones de pesos para atender contingencias por lluvias”",
-   "tipo": "video",
-   "likes": 28,
-   "comentarios": 29,
-   "compartidos": 26,
-   "reproducciones": 2600,
-   "alcance": "zona",
-   "publicado": "2026-12-29T23:34:33+00:00",
-   "cosechados": 0,
-   "opinion": 0,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02iwna7RiWDVuznUrcF2Vfp6T54Q1gCNPBNu3gjjgpdouxjhV5WZBQJvRKiYbAHxbql&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "",
+   "tipo": "imagen",
+   "likes": 30,
+   "comentarios": 73,
+   "compartidos": 2,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T03:25:52+00:00",
+   "cosechados": 5,
+   "opinion": 5,
    "sentimiento": {
     "positivo": 0,
     "negativo": 0,
-    "neutral": 0,
+    "neutral": 5,
     "sin_clasificar": 0,
     "sin_modelo_idioma": 0
    },
@@ -286,84 +487,14 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/reel/1196858619556862",
-   "cuenta": "blanconegro_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-30",
-   "titulo": "La gobernadora de Baja California, Marina del Pilar, hizo un llamado urgente a las familias a planear desde ahora su regreso a casa tras las celebraciones de f…",
-   "tipo": "video",
-   "likes": 18,
-   "comentarios": 1,
-   "compartidos": 3,
-   "alcance": "estatal",
-   "publicado": "2026-12-30T01:14:29+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/reel/29251216684579838",
-   "cuenta": "psn_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "#LoVisteEnPSN | PES BC registra a Evangelina Moreno para la gubernatura de Baja California y a Juan Carlos Hank para la alcaldía de Tijuana.",
-   "tipo": "video",
-   "likes": 15,
-   "comentarios": 1,
-   "compartidos": 2,
-   "reproducciones": 470,
-   "alcance": "zona",
-   "publicado": "2026-12-29T23:00:19+00:00",
-   "cosechados": 1,
-   "opinion": 1,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 1,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid024raKMfBaECZAEvxWHBKGjWwq9dh7niys5kDkjMyQgdJFJAM2U7qyPMXi1NSfTTfWl",
-   "cuenta": "blanconegro_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-29",
-   "titulo": "La NHTSA suma 34 quejas por fallas al abrir puertas; 29 reportan ocupantes atrapados y en un incidente hubo un herido.",
-   "tipo": "otro",
-   "likes": 14,
-   "comentarios": 7,
-   "compartidos": 21,
-   "alcance": "nacional",
-   "publicado": "2026-12-29T23:43:53+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
    "url": "https://www.facebook.com/NdTijuana/posts/pfbid0W4gTpCUSfqpDFGFg8D9SSYudJiczJKfXCXpsUn88McFqkqqPtQqHfmjzWboKigZPl",
    "cuenta": "ndtijuana_fb",
    "zona": "estatal",
    "fecha": "2026-12-29",
    "titulo": "#NDTInforma Habilita Gobierno de BC 26 refugios y albergues ante pronóstico de lluvias",
    "tipo": "imagen",
-   "likes": 13,
-   "comentarios": 3,
+   "likes": 21,
+   "comentarios": 4,
    "compartidos": 1,
    "alcance": "estatal",
    "publicado": "2026-12-29T22:53:11+00:00",
@@ -402,6 +533,30 @@
    "temas": []
   },
   {
+   "url": "https://www.facebook.com/reel/1839209791545630",
+   "cuenta": "psn_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "#primersistemadenoticias #bajacalifornia #tijuana #mexicali #rosarito #ensenada #sanquintin #sanfelipe #tecate #marinadelpilar #marinadelpilaravila #gobierno #…",
+   "tipo": "video",
+   "likes": 13,
+   "comentarios": 2,
+   "compartidos": 0,
+   "reproducciones": 356,
+   "alcance": "zona",
+   "publicado": "2026-12-29T17:14:19+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
    "url": "https://www.facebook.com/NdTijuana/posts/pfbid02CGkenjSjEZFcTPXpqVVecMF5552daRAqHau1sngouWAbQomBtyXSiMEFUnqtXdUBl",
    "cuenta": "ndtijuana_fb",
    "zona": "nacional",
@@ -419,6 +574,52 @@
     "positivo": 0,
     "negativo": 3,
     "neutral": 2,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/redespsn/posts/pfbid02cVxemhFxQaSXDARkGq5HQqq3zQQ2mYRGjzjXs8ZGfp3ZZie2TjhuqmdSs8LPwWMel",
+   "cuenta": "psn_fb",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "#Internacional | El representante de México ante la ONU ofreció la disposición del gobierno mexicano para facilitar un diálogo diplomático entre EEUU y Cuba.",
+   "tipo": "otro",
+   "likes": 11,
+   "comentarios": 1,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T20:17:57+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid07sy5cNBnd2L1EGU7TXxPeVGHa5wHRNXp9K23a8j4F2ue6m8Lnvs7dq1yJqJekqgel",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "#NDTInforma | Tijuana alista refugios y vigilancia con drones ante fuertes lluvias previstas",
+   "tipo": "imagen",
+   "likes": 10,
+   "comentarios": 2,
+   "compartidos": 2,
+   "alcance": "zona",
+   "publicado": "2026-12-29T22:14:32+00:00",
+   "cosechados": 2,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 1,
     "sin_clasificar": 0,
     "sin_modelo_idioma": 0
    },
@@ -448,18 +649,18 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/reel/1839209791545630",
-   "cuenta": "psn_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "#primersistemadenoticias #bajacalifornia #tijuana #mexicali #rosarito #ensenada #sanquintin #sanfelipe #tecate #marinadelpilar #marinadelpilaravila #gobierno #…",
+   "url": "https://www.facebook.com/reel/1704899184701398",
+   "cuenta": "ndtijuana_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "#NDTInforma Baja California cuenta con 26 refugios temporales en los siete municipios ante el pronóstico de lluvias.",
    "tipo": "video",
-   "likes": 8,
+   "likes": 9,
    "comentarios": 0,
    "compartidos": 0,
-   "reproducciones": 255,
-   "alcance": "zona",
-   "publicado": "2026-12-29T17:14:19+00:00",
+   "reproducciones": 2850,
+   "alcance": "estatal",
+   "publicado": "2026-12-30T00:04:57+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -495,17 +696,64 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/NdTijuana/posts/pfbid07sy5cNBnd2L1EGU7TXxPeVGHa5wHRNXp9K23a8j4F2ue6m8Lnvs7dq1yJqJekqgel",
+   "url": "https://www.facebook.com/reel/1481907603923843",
+   "cuenta": "psn_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "#primersistemadenoticias #bajacalifornia #tijuana #mexicali #rosarito #ensenada #sanquintin #sanfelipe #tecate #marinadelpilar #marinadelpilaravila #gobierno #…",
+   "tipo": "video",
+   "likes": 7,
+   "comentarios": 1,
+   "compartidos": 1,
+   "reproducciones": 467,
+   "alcance": "zona",
+   "publicado": "2026-12-30T04:00:26+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0vmxKk1cebPosBEqxbuerGbrGFDo3NkndsuQHm84Yryc3zJw33gbqmx31mxWAWrPZl",
    "cuenta": "ndtijuana_fb",
    "zona": "Tijuana",
    "fecha": "2026-12-29",
-   "titulo": "#NDTInforma | Tijuana alista refugios y vigilancia con drones ante fuertes lluvias previstas",
+   "titulo": "#NDTInforma La carrera 5K del Día Internacional del Policía se pospuso para el domingo 10 de enero de 2027 ante el pronóstico de lluvias intensas en Tijuana.",
    "tipo": "imagen",
-   "likes": 6,
-   "comentarios": 2,
+   "likes": 5,
+   "comentarios": 1,
    "compartidos": 1,
    "alcance": "zona",
-   "publicado": "2026-12-29T22:14:32+00:00",
+   "publicado": "2026-12-29T21:56:11+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0kKwu8Ax9EDjezC7XecZYwCVgirpe3KVfTGeS4d4aoXoSLmAN71QUhetzPkaK4kMDl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "#NDTInforma Brigadas de Bomberos de Mexicali están listas para apoyar a Tijuana ante las lluvias, informó el coordinador estatal de Gabinete, Ariel Lizárraga.",
+   "tipo": "imagen",
+   "likes": 4,
+   "comentarios": 0,
+   "compartidos": 1,
+   "alcance": "zona",
+   "publicado": "2026-12-30T02:30:58+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -541,30 +789,6 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/reel/1704899184701398",
-   "cuenta": "ndtijuana_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-30",
-   "titulo": "#NDTInforma Baja California cuenta con 26 refugios temporales en los siete municipios ante el pronóstico de lluvias.",
-   "tipo": "video",
-   "likes": 3,
-   "comentarios": 0,
-   "compartidos": 0,
-   "reproducciones": 693,
-   "alcance": "estatal",
-   "publicado": "2026-12-30T00:04:57+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
    "url": "https://www.facebook.com/NdTijuana/posts/pfbid02zKbWfBF1Sch6RdrSXHkUrkEC28cS6AdYjYrbGh26gRwH1GxgDAHQ2CZKWcWTjPQul",
    "cuenta": "ndtijuana_fb",
    "zona": "Tijuana",
@@ -576,52 +800,6 @@
    "compartidos": 1,
    "alcance": "zona",
    "publicado": "2026-12-29T21:56:11+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02iUbLMj9XDKfshRHAAPTryW1PHLj28Pv42U5cL46rDPG449NhPCeXff4f2GxjtHM2l",
-   "cuenta": "aztecabc_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-30",
-   "titulo": "🎄 ¡Haz que tus celebraciones sean inolvidables con Dulfi!",
-   "tipo": "imagen",
-   "likes": 2,
-   "comentarios": 0,
-   "compartidos": 1,
-   "alcance": "zona",
-   "publicado": "2026-12-30T01:11:35+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/redespsn/posts/pfbid02aHCd1Wna24wQywbSKM6ckAcrnUBCqWtjbFnmcEVSYe2Ud5BT1xKN3mq572rv1a4gl",
-   "cuenta": "psn_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "#Tijuana | Los estímulos fiscales que permiten un 8% del IVA en Baja California, así como la reducción del ISR, continuarán vigentes durante 2027.",
-   "tipo": "otro",
-   "likes": 2,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "zona",
-   "publicado": "2026-12-29T16:46:52+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -680,17 +858,17 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid0W2PRLhz5LNY1uTrADR7azy9bmBKVJwoQLAkL4jEv4t8fnEzbpdSfs7qcFLBXqhufl",
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid02xHKcWvWBrhHzTZvCg3jnrGrumtuXmecjTtZeH1F7yzaRz91xVi7Cux5WbXG58w5Sl",
    "cuenta": "aztecabc_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "¿Vas a cruzar a Estados Unidos? Así están las filas en Tijuana 👀🚗",
+   "zona": "internacional",
+   "fecha": "2026-12-30",
+   "titulo": "Perro enfrenta a un leopardo y logra ahuyentarlo de una casa 🐕🐆",
    "tipo": "otro",
    "likes": 1,
    "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "zona",
-   "publicado": "2026-12-29T22:20:01+00:00",
+   "compartidos": 1,
+   "alcance": "extranjero",
+   "publicado": "2026-12-30T13:30:04+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -703,17 +881,40 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02hbhbyHSYbJLifCFRgUzYDJAfN9TggXB1zDMjvL6zetgGzVFXy4v7CRC2M14SMifrl",
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid02a46YWRriTGUTjMH8GBruWuvu1mKQiY35WXsLbZrTuMk1JCsvUJkxs5NDxu54i5pnl",
    "cuenta": "aztecabc_fb",
-   "zona": "Tijuana",
+   "zona": "estatal",
    "fecha": "2026-12-30",
-   "titulo": "⚠️ ¡El socavón sigue creciendo! Vecinos de Otay Universidad temen perder sus viviendas",
+   "titulo": "Retiran chocolates por leche no declarada en sus etiquetas 🍫⚠️",
    "tipo": "otro",
    "likes": 0,
    "comentarios": 0,
    "compartidos": 0,
-   "alcance": "zona",
-   "publicado": "2026-12-30T01:00:04+00:00",
+   "alcance": "nacional",
+   "publicado": "2026-12-30T14:20:00+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid02srgFVREiMFsoEDdnxQETUJG1FW7K4qXbdjiZAktr76wuQpg7FWZ6VUJovUtVCb7Fl",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "Objeto brillante aparece cerca del Sol en imágenes de la misión SOHO ☀️👀",
+   "tipo": "otro",
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T12:00:04+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -749,6 +950,75 @@
    "temas": []
   },
   {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid08PfyjVUV8wox8Xm9kuHnz5ERXxv6AeaVAU7d1yTBa46dC7KNswnZCX56TsCQ7dNtl",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "¿Puedes sentir miedo sin escuchar nada? El misterioso fenómeno del infrasonido 👀🔊",
+   "tipo": "otro",
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T10:30:04+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid08iZpPngbaurQtENQPDdWTzEBTzY4qLmtN4jn2TvmDp8EcEiVPJoeDR2p3hJ6rLjdl",
+   "cuenta": "aztecabc_fb",
+   "zona": "Tecate",
+   "fecha": "2026-12-30",
+   "titulo": "La enfermera habría acudido a atender un supuesto accidente en carretera y nunca regresó 🚑🌙",
+   "tipo": "otro",
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "alcance": "zona",
+   "publicado": "2026-12-30T09:00:01+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid0Ddw2E8AbaEVS2wwFvVGEBFcN73wtviydR4E7cMNmBuBSDRZAqcWmKygu6NhRJwurl",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "Un robot de cuatro patas fue captado paseando a un perro con correa 🤖🐕",
+   "tipo": "otro",
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T13:00:00+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
    "url": "https://www.facebook.com/aztecabc/posts/pfbid0RmgVat3C9cLZP3Kzc7PZcc9Strwqk9qSpcaCCGcRo7Yf4LJEqB17xqxPrQ24jVxAl",
    "cuenta": "aztecabc_fb",
    "zona": "San Diego",
@@ -770,71 +1040,64 @@
     "sin_modelo_idioma": 0
    },
    "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/redespsn/posts/pfbid07qZjBuakCNWMsTNYPLsJTgxgCgyro1NUAm78zJcyZVdFLrZbMToMBg9xjMtVfqUVl",
-   "cuenta": "psn_fb",
-   "zona": "Tijuana",
-   "fecha": "2026-12-29",
-   "titulo": "#Tijuana | El Ayuntamiento de Tijuana comunicó que reforzó las acciones de prevención con un operativo de respuesta ante las próximas lluvias",
-   "tipo": "otro",
-   "likes": 0,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "zona",
-   "publicado": "2026-12-29T20:49:44+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
   }
  ],
  "salud": [
   {
    "cuenta": "aztecabc_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: m6DnYB9wKUPR03POO, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 8,
+   "comentarios": 0,
+   "crudos": 4,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "blanconegro_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: mexuguokiOgAgTacN, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 8,
+   "comentarios": 30,
+   "crudos": 40,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "blancorojo_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: YHpPasmnaEeQcyggX, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 1,
+   "comentarios": 10,
+   "crudos": 10,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "ndtijuana_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: ZWlhtI1i8x6mcLZTO, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 8,
+   "comentarios": 13,
+   "crudos": 14,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "psn_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: mONoeo0BcbchEfdFb, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 7,
+   "comentarios": 2,
+   "crudos": 4,
+   "fuera": 0,
+   "compartidos": 1
   }
  ],
  "gasto": {
   "resultados": 250,
-  "gastado": 0,
-  "por_concepto": {}
+  "gastado": 105,
+  "por_concepto": {
+   "aztecabc_fb": 12,
+   "blanconegro_fb": 48,
+   "blancorojo_fb": 11,
+   "ndtijuana_fb": 22,
+   "psn_fb": 12
+  }
  }
 }
