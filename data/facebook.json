@@ -1,6 +1,6 @@
 {
  "esquema": 1,
- "generado": "2026-12-30T01:17:44+00:00",
+ "generado": "2026-12-30T06:15:57+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
@@ -94,7 +94,7 @@
    "activa": true
   }
  ],
- "releidos": 32,
+ "releidos": 0,
  "destacados": [
   {
    "url": "https://www.facebook.com/reel/1715809183387232",
@@ -169,29 +169,6 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02XAnYchxtMQRVedkt8ppd6VkBMfVaB7VPnwRKszhwHAk8kwGd72Sc3koEvzu4W2nRl&id=100086488503408",
-   "cuenta": "blancorojo_fb",
-   "zona": "nacional",
-   "fecha": "2026-12-29",
-   "titulo": "🚨Claudia Sheinbaum expresó en redes sociales su rechazo al ataque de Estados Unidos contra Cuba y pidió evitar nuevas acciones militares que pusieran en peligr…",
-   "tipo": "imagen",
-   "likes": 110,
-   "comentarios": 70,
-   "compartidos": 7,
-   "alcance": "nacional",
-   "publicado": "2026-12-29T03:32:46+00:00",
-   "cosechados": 10,
-   "opinion": 10,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 7,
-    "neutral": 3,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
    "url": "https://www.facebook.com/reel/2052188512137321",
    "cuenta": "blanconegro_fb",
    "zona": "Tijuana",
@@ -210,29 +187,6 @@
     "positivo": 1,
     "negativo": 4,
     "neutral": 5,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid025G49Dzp1z8iUkEDtHoxfdxZZBx2atYmn8stLzT1JUHXSBs22DRXcukBTPjEbPDNal&id=100086488503408",
-   "cuenta": "blancorojo_fb",
-   "zona": "nacional",
-   "fecha": "2026-12-29",
-   "titulo": "🇲🇽 ¡INGENIERÍA MEXICANA NIVEL DIOS! 😱 Casa de 2 pisos, cochera en el techo, Cybertruck y helicóptero... ¿y tú batallando para estacionarte? 🚁",
-   "tipo": "imagen",
-   "likes": 72,
-   "comentarios": 3,
-   "compartidos": 5,
-   "alcance": "nacional",
-   "publicado": "2026-12-29T02:32:30+00:00",
-   "cosechados": 3,
-   "opinion": 3,
-   "sentimiento": {
-    "positivo": 1,
-    "negativo": 1,
-    "neutral": 1,
     "sin_clasificar": 0,
     "sin_modelo_idioma": 0
    },
@@ -844,59 +798,43 @@
  "salud": [
   {
    "cuenta": "aztecabc_fb",
-   "estado": "ok",
-   "posts": 8,
-   "comentarios": 0,
-   "crudos": 4,
-   "fuera": 0,
-   "compartidos": 0
+   "estado": "fallo",
+   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: m6DnYB9wKUPR03POO, st",
+   "posts": 0,
+   "comentarios": 0
   },
   {
    "cuenta": "blanconegro_fb",
-   "estado": "ok",
-   "posts": 8,
-   "comentarios": 39,
-   "crudos": 40,
-   "fuera": 0,
-   "compartidos": 0
+   "estado": "fallo",
+   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: mexuguokiOgAgTacN, st",
+   "posts": 0,
+   "comentarios": 0
   },
   {
    "cuenta": "blancorojo_fb",
-   "estado": "ok",
-   "posts": 2,
-   "comentarios": 13,
-   "crudos": 13,
-   "fuera": 0,
-   "compartidos": 0
+   "estado": "fallo",
+   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: YHpPasmnaEeQcyggX, st",
+   "posts": 0,
+   "comentarios": 0
   },
   {
    "cuenta": "ndtijuana_fb",
-   "estado": "ok",
-   "posts": 8,
-   "comentarios": 20,
-   "crudos": 20,
-   "fuera": 0,
-   "compartidos": 0
+   "estado": "fallo",
+   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: ZWlhtI1i8x6mcLZTO, st",
+   "posts": 0,
+   "comentarios": 0
   },
   {
    "cuenta": "psn_fb",
-   "estado": "ok",
-   "posts": 8,
-   "comentarios": 2,
-   "crudos": 4,
-   "fuera": 0,
-   "compartidos": 0
+   "estado": "fallo",
+   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: mONoeo0BcbchEfdFb, st",
+   "posts": 0,
+   "comentarios": 0
   }
  ],
  "gasto": {
   "resultados": 250,
-  "gastado": 115,
-  "por_concepto": {
-   "aztecabc_fb": 12,
-   "blanconegro_fb": 48,
-   "blancorojo_fb": 15,
-   "ndtijuana_fb": 28,
-   "psn_fb": 12
-  }
+  "gastado": 0,
+  "por_concepto": {}
  }
 }
