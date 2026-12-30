@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from pulso.delegaciones import (
     delegaciones_en,
@@ -51,3 +52,16 @@ class DelegacionesTest(unittest.TestCase):
         self.assertEqual(delegaciones_en("Alamar"), ["Otay Centenario"])
         self.assertEqual(delegaciones_en("El Florido"), [])
         self.assertEqual(delegaciones_en("Hacienda Las Fuentes"), [])
+
+    def test_no_recompila_el_catalogo_en_cada_titular(self):
+        # 29 de diciembre de 2026: el catalogo no cabe en el cache de `re`
+        # (512) y cada titular recompilaba todas las colonias, 49 minutos por
+        # corrida. Se cuentan compilaciones y no segundos: un reloj falla en
+        # una maquina lenta y no dice por que.
+        titular = "Choque en la colonia Mariano Matamoros de Tijuana"
+        esperado = resolver_delegaciones(titular)
+        with patch("re.compile", side_effect=AssertionError("recompilo")), \
+                patch("pulso.delegaciones.cargar_catalogo",
+                      side_effect=AssertionError("releyo el catalogo")):
+            self.assertEqual(resolver_delegaciones(titular), esperado)
+        self.assertTrue(esperado)

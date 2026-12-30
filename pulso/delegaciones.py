@@ -6,8 +6,10 @@ esa pagina; este modulo tambien contiene el parser para regenerarlo sin
 depender de BeautifulSoup.
 """
 
+import functools
 import html
 import json
+import os
 import re
 from datetime import datetime
 from urllib.request import Request, urlopen
@@ -147,6 +149,47 @@ def _aliases(catalogo):
     return salida
 
 
+@functools.lru_cache(maxsize=None)
+def _patron(termino):
+    """La frase completa, compilada una sola vez.
+
+    El catalogo trae cientos de colonias y el cache interno de `re` guarda
+    512 patrones, asi que llamar a re.search con la cadena los recompilaba
+    TODOS en cada titular: ~65 ms. La corrida recalcula el historico entero, y
+    el 29 de diciembre de 2026, con 45,552 notas, eso eran 49 de los 59
+    minutos del cron, mas largos cada mes.
+    """
+    return re.compile(_TOKEN_RE.pattern.format(re.escape(termino)))
+
+
+def _busca(termino, t):
+    """La primera aparicion de `termino` como frase completa, o None.
+
+    El `in` va primero porque es condicion necesaria y descarta casi todo sin
+    tocar una expresion regular.
+    """
+    return _patron(termino).search(t) if termino in t else None
+
+
+@functools.lru_cache(maxsize=4)
+def _indice_de(ruta, mtime_ns, tamano):
+    """(aliases, entradas) del snapshot. La fecha y el tamano van en la llave
+    para que `delegaciones --actualizar` no deje servido el catalogo viejo."""
+    catalogo = cargar_catalogo(ruta)
+    return _aliases(catalogo), _entradas(catalogo)
+
+
+def _indice(catalogo=None):
+    if catalogo:
+        return _aliases(catalogo), _entradas(catalogo)
+    ruta = os.path.abspath(_config_path())
+    try:
+        st = os.stat(ruta)
+    except OSError:
+        return {}, {}
+    return _indice_de(ruta, st.st_mtime_ns, st.st_size)
+
+
 def resolver_delegaciones(texto, catalogo=None):
     """Devuelve ``[(delegacion, modo, termino)]`` de forma determinista.
 
@@ -158,14 +201,14 @@ def resolver_delegaciones(texto, catalogo=None):
     if not t:
         return []
     for termino in ("otay mesa",):
-        t = re.sub(_TOKEN_RE.pattern.format(re.escape(termino)), " ", t)
-    catalogo = catalogo or cargar_catalogo()
+        t = _patron(termino).sub(" ", t)
+    aliases, entradas = _indice(catalogo)
     encontrados = {}
     # Alias exactos de alta confianza y las delegaciones/landmarks heredados.
-    for alias, d in _aliases(catalogo).items():
-        if re.search(_TOKEN_RE.pattern.format(re.escape(alias)), t):
+    for alias, d in aliases.items():
+        if _busca(alias, t):
             encontrados[d] = ("directo", alias)
-            t = re.sub(_TOKEN_RE.pattern.format(re.escape(alias)), " ", t)
+            t = _patron(alias).sub(" ", t)
     # Compatibilidad con titulares anteriores a la existencia del snapshot.
     legacy = {
         "la presa este": "La Presa Este", "presa este": "La Presa Este",
@@ -187,19 +230,18 @@ def resolver_delegaciones(texto, catalogo=None):
     for alias, d in legacy.items():
         if d in encontrados:
             continue
-        if re.search(_TOKEN_RE.pattern.format(re.escape(alias)), t):
+        if _busca(alias, t):
             encontrados[d] = ("directo", alias)
-            t = re.sub(_TOKEN_RE.pattern.format(re.escape(alias)), " ", t)
+            t = _patron(alias).sub(" ", t)
     # Colonias oficiales. Ambiguas exactas (dos delegaciones) no se inventan.
-    for key, filas in _entradas(catalogo).items():
+    for key, filas in entradas.items():
+        m = _busca(key, t)
+        if not m:
+            continue
         delegs = {d for d, _, _ in filas}
         if len(delegs) != 1:
             continue
         d, modo, original = filas[0]
-        p = _TOKEN_RE.pattern.format(re.escape(key))
-        m = re.search(p, t)
-        if not m:
-            continue
         if modo == "omitido":
             continue
         if modo != "directo":
