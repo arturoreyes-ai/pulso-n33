@@ -1,26 +1,130 @@
 {
  "esquema": 1,
- "generado": "2026-12-30T00:27:23+00:00",
+ "generado": "2026-12-30T01:02:28+00:00",
  "plataforma": "instagram",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 0,
- "posts_vigentes": 0,
- "opinion": 0,
+ "comentarios_vigentes": 1039,
+ "posts_vigentes": 81,
+ "opinion": 905,
  "repetidos": 0,
- "reacciones": 0,
- "por_zona": {},
- "por_cuenta": {},
- "por_idioma": {},
- "por_tema": [],
+ "reacciones": 134,
+ "por_zona": {
+  "Ensenada": 61,
+  "Mexicali": 56,
+  "San Diego": 101,
+  "Tecate": 1,
+  "Tijuana": 222,
+  "internacional": 481,
+  "nacional": 117
+ },
+ "por_cuenta": {
+  "afn_ig": 42,
+  "aztecanoticias_ig": 57,
+  "bbcmundo_ig": 131,
+  "canal66_ig": 2,
+  "capitalmxl_ig": 3,
+  "cnnee_ig": 106,
+  "dwespanol_ig": 111,
+  "elensenadense_ig": 4,
+  "elmexicano_ig": 2,
+  "ensenadadigna_ig": 57,
+  "frontera_ig": 1,
+  "latinus_ig": 81,
+  "lavoz_ig": 1,
+  "mexicali686_ig": 9,
+  "nmas_ig": 35,
+  "noticiasmxl_ig": 41,
+  "radartecate_ig": 1,
+  "sd619_ig": 69,
+  "siempre_ig": 8,
+  "soltij_ig": 30,
+  "telemundo_ig": 83,
+  "tijuanainforma_ig": 1,
+  "tjnoticias_ig": 34,
+  "tjpublica_ig": 97,
+  "univisionsd_ig": 32,
+  "zeta_ig": 1
+ },
+ "por_idioma": {
+  "en": 69,
+  "es": 970
+ },
+ "por_tema": [
+  {
+   "tema": "cuba",
+   "comentarios": 66,
+   "posts": 20
+  },
+  {
+   "tema": "estados unidos",
+   "comentarios": 11,
+   "posts": 9
+  },
+  {
+   "tema": "china",
+   "comentarios": 8,
+   "posts": 3
+  },
+  {
+   "tema": "incendio",
+   "comentarios": 3,
+   "posts": 1
+  },
+  {
+   "tema": "isla",
+   "comentarios": 3,
+   "posts": 3
+  },
+  {
+   "tema": "ataque",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "militar",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "navidad",
+   "comentarios": 2,
+   "posts": 2
+  },
+  {
+   "tema": "acciones",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "diaz canel",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "esposa",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "fabrica",
+   "comentarios": 1,
+   "posts": 1
+  },
+  {
+   "tema": "lluvias",
+   "comentarios": 1,
+   "posts": 1
+  }
+ ],
  "sentimiento": {
-  "positivo": 0,
-  "negativo": 0,
-  "neutral": 0,
+  "positivo": 78,
+  "negativo": 452,
+  "neutral": 312,
   "sin_clasificar": 0,
-  "sin_modelo_idioma": 0,
-  "modelo": null,
-  "metodo": "ninguno"
+  "sin_modelo_idioma": 63,
+  "modelo": "pysentimiento/robertuito-sentiment-analysis",
+  "metodo": "modelo"
  },
  "ventana_horas": 24,
  "destacados_maximo": 15,
@@ -260,237 +364,2046 @@
    "activa": true
   }
  ],
- "releidos": 0,
- "destacados": [],
+ "releidos": 79,
+ "destacados": [
+  {
+   "url": "https://www.instagram.com/p/DhiKwraOjeG/",
+   "cuenta": "bbcmundo_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "🐦 \"¿Qué es eso?\"",
+   "tipo": "carrusel",
+   "likes": 10193,
+   "comentarios": 71,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T13:18:54+00:00",
+   "cosechados": 29,
+   "opinion": 25,
+   "sentimiento": {
+    "positivo": 5,
+    "negativo": 6,
+    "neutral": 14,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjJ-4tBB7Z/",
+   "cuenta": "bbcmundo_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "🇲🇳 Con solo 11 años, un niño nacido en Estados Unidos se ha convertido en el máximo líder budista de Mongolia.",
+   "tipo": "carrusel",
+   "likes": 8031,
+   "comentarios": 196,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T22:31:21+00:00",
+   "cosechados": 27,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 2,
+    "negativo": 13,
+    "neutral": 11,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "china",
+     "comentarios": 6
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi24ihCPlR/",
+   "cuenta": "dwespanol_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Nueva protesta contra Anglo American por la contaminación del río Mapocho en Chile",
+   "tipo": "video",
+   "likes": 7122,
+   "comentarios": 343,
+   "reproducciones": 98432,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T19:45:23+00:00",
+   "cosechados": 29,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 2,
+    "negativo": 13,
+    "neutral": 11,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi6QmnmZ8T/",
+   "cuenta": "dwespanol_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Estos son los países que Estados Unidos bombardeó en 2026",
+   "tipo": "video",
+   "likes": 3796,
+   "comentarios": 500,
+   "reproducciones": 162618,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T20:14:36+00:00",
+   "cosechados": 30,
+   "opinion": 27,
+   "sentimiento": {
+    "positivo": 8,
+    "negativo": 9,
+    "neutral": 10,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "cuba",
+     "comentarios": 6
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/DhiizElvvTr/",
+   "cuenta": "bbcmundo_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "\"Mami, están bombardeando\"",
+   "tipo": "video",
+   "likes": 3595,
+   "comentarios": 106,
+   "reproducciones": 163779,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T16:49:44+00:00",
+   "cosechados": 30,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 9,
+    "neutral": 16,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "cuba",
+     "comentarios": 4
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/DhifTFshqif/",
+   "cuenta": "telemundo_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "🐶 El papa León XIV tiene un nuevo compañero: se trata de ‘Max’, un cachorro chow chow de seis meses que recibió como regalo anónimo antes de su viaje por Latin…",
+   "tipo": "carrusel",
+   "likes": 2682,
+   "comentarios": 30,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T16:18:22+00:00",
+   "cosechados": 23,
+   "opinion": 13,
+   "sentimiento": {
+    "positivo": 8,
+    "negativo": 0,
+    "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjK4wkF4UJ/",
+   "cuenta": "dwespanol_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Putin reconoce la incursión por error de un misil ruso en Finlandia",
+   "tipo": "video",
+   "likes": 2616,
+   "comentarios": 172,
+   "reproducciones": 111902,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T22:39:53+00:00",
+   "cosechados": 30,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 15,
+    "neutral": 11,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhinBlAhNDH/",
+   "cuenta": "bbcmundo_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. ¿Son realmente una amenaza?",
+   "tipo": "video",
+   "likes": 2290,
+   "comentarios": 281,
+   "reproducciones": 118193,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T17:26:39+00:00",
+   "cosechados": 29,
+   "opinion": 28,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 18,
+    "neutral": 10,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "cuba",
+     "comentarios": 6
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjDDkFTmgr/",
+   "cuenta": "cnnee_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "#Lucero se somete a una sesión de preguntas rápidas con CNN en la que comparte sus gustos musicales, habla de su conexión con el mariachi y muestra su lado más…",
+   "tipo": "video",
+   "likes": 1790,
+   "comentarios": 58,
+   "reproducciones": 64997,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T21:31:48+00:00",
+   "cosechados": 30,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 16,
+    "negativo": 1,
+    "neutral": 9,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjF2Y7hbXu/",
+   "cuenta": "cnnee_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Organizadores en #TimesSquare realizaron la tradicional prueba de confeti para asegurarse de que todo esté listo para la emblemática celebración de #AñoNuevo e…",
+   "tipo": "video",
+   "likes": 1506,
+   "comentarios": 34,
+   "reproducciones": 201710,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T21:56:06+00:00",
+   "cosechados": 16,
+   "opinion": 15,
+   "sentimiento": {
+    "positivo": 3,
+    "negativo": 9,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjR7PTMdpx/",
+   "cuenta": "nmas_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "El actor mexicano Pablo Lyle, de 40 años, cumplió formalmente la condena penal de 5 años en una correccional estatal en Florida, Estados Unidos. Sin embargo, n…",
+   "tipo": "video",
+   "likes": 1452,
+   "comentarios": 52,
+   "reproducciones": 56030,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T23:41:35+00:00",
+   "cosechados": 26,
+   "opinion": 23,
+   "sentimiento": {
+    "positivo": 2,
+    "negativo": 17,
+    "neutral": 4,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhiqmQ5CPdm/",
+   "cuenta": "telemundo_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "La presidenta mexicana, Claudia Sheinbaum, reivindicó este martes el derecho de su país a discrepar del Gobierno de Donald Trump sobre el ataque militar estado…",
+   "tipo": "video",
+   "likes": 1256,
+   "comentarios": 395,
+   "reproducciones": 67065,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T17:57:43+00:00",
+   "cosechados": 25,
+   "opinion": 25,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 21,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "cuba",
+     "comentarios": 5
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjPJhvg1_G/",
+   "cuenta": "aztecanoticias_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "¡¿Cuba, \"una democracia plena\"?! 🧐🤨⁣",
+   "tipo": "video",
+   "likes": 972,
+   "comentarios": 127,
+   "reproducciones": 13499,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T23:17:27+00:00",
+   "cosechados": 28,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 21,
+    "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhhT5U1h5mj/",
+   "cuenta": "sd619_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "Man Arrested Following Hours-Long SWAT Standoff in Imperial Beach",
+   "tipo": "imagen",
+   "likes": 953,
+   "comentarios": 14,
+   "publicado": "2026-12-29T05:19:47+00:00",
+   "cosechados": 10,
+   "opinion": 9,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 9
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhhEDq8EqQF/",
+   "cuenta": "univisionsd_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "🚨❄️ Alerta por una nueva tormenta invernal al sur de california",
+   "tipo": "video",
+   "likes": 858,
+   "comentarios": 6,
+   "reproducciones": 48825,
+   "publicado": "2026-12-29T03:01:45+00:00",
+   "cosechados": 4,
+   "opinion": 4,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 0,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjRan4h2m0/",
+   "cuenta": "latinus_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "El Departamento de Justicia (DOJ, en inglés) informó este martes la detención de un empresario venezolano vinculado al presidente detenido Nicolás Maduro.",
+   "tipo": "imagen",
+   "likes": 644,
+   "comentarios": 11,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T23:36:20+00:00",
+   "cosechados": 9,
+   "opinion": 7,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 2,
+    "neutral": 4,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjMnG5IkT2/",
+   "cuenta": "aztecanoticias_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "¡Otra vez el Puente de la Concordia! 🚨 Usuarios de redes sociales difundieron videos de un fuerte incendio debajo del distribuidor vial, en Iztapalapa, el mism…",
+   "tipo": "video",
+   "likes": 621,
+   "comentarios": 5,
+   "reproducciones": 42524,
+   "alcance": "fuera",
+   "publicado": "2026-12-29T22:55:06+00:00",
+   "cosechados": 4,
+   "opinion": 4,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 3,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjU0o1h2vk/",
+   "cuenta": "latinus_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-30",
+   "titulo": "El secretario de Estado de Estados Unidos, Marco Rubio, habló el lunes con Raúl Guillermo Rodríguez Castro, nieto del expresidente cubano Raúl Castro (2008-201…",
+   "tipo": "imagen",
+   "likes": 507,
+   "comentarios": 6,
+   "alcance": "extranjero",
+   "publicado": "2026-12-30T00:06:06+00:00",
+   "cosechados": 4,
+   "opinion": 4,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjTRAXprGX/",
+   "cuenta": "tjnoticias_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "Alerta en la frontera: Consulado de EE. UU. advierte sobre riesgos al cruzar a México por tormenta en Año Nuevo",
+   "tipo": "video",
+   "likes": 468,
+   "comentarios": 4,
+   "reproducciones": 29195,
+   "publicado": "2026-12-29T23:53:15+00:00",
+   "cosechados": 4,
+   "opinion": 4,
+   "sentimiento": {
+    "positivo": 3,
+    "negativo": 0,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi5juOk2Dd/",
+   "cuenta": "sd619_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "Bicyclist Found Dead in Suspected Hit-and-Run in Lakeside",
+   "tipo": "carrusel",
+   "likes": 465,
+   "comentarios": 12,
+   "publicado": "2026-12-29T20:07:50+00:00",
+   "cosechados": 10,
+   "opinion": 9,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 9
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjUI1CJM3F/",
+   "cuenta": "aztecanoticias_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "💊 ¡Las enfermeras en México ya podrán recetar más de 170 medicamentos! La medida contempla fármacos de 20 grupos del Compendio Nacional de Insumos para la Salu…",
+   "tipo": "video",
+   "likes": 426,
+   "comentarios": 37,
+   "reproducciones": 14323,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T00:00:50+00:00",
+   "cosechados": 21,
+   "opinion": 20,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 12,
+    "neutral": 8,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjPdmrsV1q/",
+   "cuenta": "nmas_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "En México, actualmente existen 726 ejemplares de bisonte americano, lo que es resultado de un impulso a su protección y reproducción que inició en 2009 con la…",
+   "tipo": "video",
+   "likes": 386,
+   "comentarios": 2,
+   "reproducciones": 6954,
+   "alcance": "fuera",
+   "publicado": "2026-12-29T23:19:50+00:00",
+   "cosechados": 2,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjRUM9hkRD/",
+   "cuenta": "latinus_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "La líder del movimiento opositor cubano Damas de Blanco, Berta Soler, sufre una restricción de movimiento por un cerco de la Policía de Cuba frente a su domici…",
+   "tipo": "imagen",
+   "likes": 374,
+   "comentarios": 13,
+   "alcance": "zona",
+   "publicado": "2026-12-29T23:35:27+00:00",
+   "cosechados": 8,
+   "opinion": 6,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 3,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhg3iDUGCtk/",
+   "cuenta": "lavoz_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "NO ESTÁS SOLO 🕊️⚽️",
+   "tipo": "carrusel",
+   "likes": 332,
+   "comentarios": 0,
+   "publicado": "2026-12-29T01:11:39+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi3KbUiwX-/",
+   "cuenta": "univisionsd_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "#SEGURIDAD🚔Dos hombres murieron en un aparente caso de homicidio-suicidio tras un tiroteo en Carlsbad. El incidente desató un operativo policial que se extendi…",
+   "tipo": "video",
+   "likes": 268,
+   "comentarios": 0,
+   "reproducciones": 14267,
+   "publicado": "2026-12-29T19:47:41+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjKki-m_na/",
+   "cuenta": "nmas_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "Estados Unidos bombardeó Cuba. Cuatro cazas F-35 participaron en la operación, dirigida contra una instalación militar y un astillero naval en La Habana. Donal…",
+   "tipo": "carrusel",
+   "likes": 227,
+   "comentarios": 6,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T22:36:29+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjMgvQvOi9/",
+   "cuenta": "tjnoticias_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "Durante un recorrido de vigilancia preventiva, elementos de la Secretaría de Seguridad y Protección Ciudadana Municipal (SSPCM) detuvieron a un hombre por su p…",
+   "tipo": "imagen",
+   "likes": 209,
+   "comentarios": 2,
+   "publicado": "2026-12-29T22:53:42+00:00",
+   "cosechados": 2,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhg39ljiftL/",
+   "cuenta": "univisionsd_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "#INTERNACIONAL La presidenta de México, Claudia Sheinbaum, se pronunció sobre la situación en Cuba y expresó el rechazo de su gobierno a la intervención milita…",
+   "tipo": "video",
+   "likes": 172,
+   "comentarios": 46,
+   "reproducciones": 5714,
+   "publicado": "2026-12-29T01:16:41+00:00",
+   "cosechados": 28,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 22,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "cuba",
+     "comentarios": 5
+    }
+   ]
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjW3cjGF65/",
+   "cuenta": "tjnoticias_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "“Se escuchaban sus gritos”, relataron vecinos de la colonia Villa del Rey Primera Etapa, luego de que una mujer de la tercera edad, identificada como Pilar, mu…",
+   "tipo": "carrusel",
+   "likes": 167,
+   "comentarios": 1,
+   "publicado": "2026-12-30T00:23:56+00:00",
+   "cosechados": 1,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi_Cs2mUBe/",
+   "cuenta": "mexicali686_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "😂😂😂",
+   "tipo": "imagen",
+   "likes": 156,
+   "comentarios": 4,
+   "publicado": "2026-12-29T20:55:46+00:00",
+   "cosechados": 3,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhifCIXRSfl/",
+   "cuenta": "siempre_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "🌧️ Tijuana despedirá el 2026 y recibirá el 2027 con lluvias.",
+   "tipo": "video",
+   "likes": 146,
+   "comentarios": 1,
+   "reproducciones": 4497,
+   "publicado": "2026-12-29T16:16:54+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjAG_xN-BS/",
+   "cuenta": "tjnoticias_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "El Ayuntamiento de Tijuana reforzó las medidas de prevención y respuesta ante las lluvias con la limpieza de 34 desarenadores, la habilitación de albergues con…",
+   "tipo": "imagen",
+   "likes": 141,
+   "comentarios": 53,
+   "publicado": "2026-12-29T21:05:38+00:00",
+   "cosechados": 27,
+   "opinion": 26,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 13,
+    "neutral": 12,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjUhOmBM_y/",
+   "cuenta": "latinus_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "La presidenta nacional de Morena, Ariadna Montiel Reyes, afirmó que la Comisión Nacional de Elecciones aún no tiene una fecha para anunciar a los “Coordinadore…",
+   "tipo": "imagen",
+   "likes": 138,
+   "comentarios": 156,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T00:03:27+00:00",
+   "cosechados": 30,
+   "opinion": 25,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 12,
+    "neutral": 13,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhhQVT2mZdR/",
+   "cuenta": "mexicali686_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "🤠🔥 ¡VIRLÁN GARCÍA LLEGA AL PALENQUE DEL FEX 2027! 🔥",
+   "tipo": "imagen",
+   "likes": 132,
+   "comentarios": 0,
+   "publicado": "2026-12-29T04:48:25+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjJ8jqO7pf/",
+   "cuenta": "elmexicano_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-29",
+   "titulo": "#Mundo | El volcán Kilauea, en Hawái, registró un nuevo episodio de erupción: fuentes de lava de hasta 200 metros, una columna de ceniza y gas de 7 kilómetros…",
+   "tipo": "video",
+   "likes": 114,
+   "comentarios": 2,
+   "reproducciones": 6959,
+   "alcance": "extranjero",
+   "publicado": "2026-12-29T22:31:16+00:00",
+   "cosechados": 2,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhhUNZNy6JF/",
+   "cuenta": "capitalmxl_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "Esto se debe a un nuevo frente 🌀 mismo que va a interaccionar con una vaguada y una corriente en chorro 🌧️😲",
+   "tipo": "video",
+   "likes": 104,
+   "comentarios": 1,
+   "reproducciones": 3764,
+   "publicado": "2026-12-29T05:24:54+00:00",
+   "cosechados": 1,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjRPDjgQnp/",
+   "cuenta": "siempre_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "Una camioneta cayó en un socavón en la colonia La Gloria, en Tijuana, la tarde de este martes 29 de diciembre.",
+   "tipo": "video",
+   "likes": 89,
+   "comentarios": 8,
+   "reproducciones": 8272,
+   "publicado": "2026-12-29T23:35:32+00:00",
+   "cosechados": 7,
+   "opinion": 7,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 5,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjSL7IP46h/",
+   "cuenta": "canal66_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "Despiden con emotiva misa al secretario de hacienda, Andrés Pulido Saavedra, tras su repentino fallecimiento.",
+   "tipo": "video",
+   "likes": 88,
+   "comentarios": 2,
+   "reproducciones": 6615,
+   "publicado": "2026-12-29T23:44:05+00:00",
+   "cosechados": 2,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjX8nFhRh6/",
+   "cuenta": "lacronica_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "Las cascadas de Blackwater Falls, en la localidad montañosa de Davis, se cubrieron de nieve el lunes 28 de diciembre, dejando un impresionante paisaje invernal…",
+   "tipo": "video",
+   "likes": 70,
+   "comentarios": 0,
+   "reproducciones": 4098,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T00:34:04+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjP_S2mOjx/",
+   "cuenta": "tjnoticias_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "🌧️ Ante el pronóstico de lluvias en Baja California, el Gobierno del Estado, a través del DIF Estatal y en coordinación con los siete ayuntamientos, habilitó 2…",
+   "tipo": "carrusel",
+   "likes": 62,
+   "comentarios": 0,
+   "publicado": "2026-12-29T23:23:50+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhg7d_Ui_Zk/",
+   "cuenta": "univisionsd_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "#CLAIREMONT 🚒 Un hombre fue rescatado de una zanja de drenaje pluvial de aproximadamente 20 pies de profundidad en Clairemont, San Diego. El rescate requirió e…",
+   "tipo": "video",
+   "likes": 61,
+   "comentarios": 0,
+   "reproducciones": 5322,
+   "publicado": "2026-12-29T01:47:00+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjZHexKJBU/",
+   "cuenta": "lacronica_ig",
+   "zona": "internacional",
+   "fecha": "2026-12-30",
+   "titulo": "Una jirafa llamada Zarafa fue captada utilizando su peculiar lengua para atrapar gotas de lluvia en el zoológico de Taronga, en Sídney, Australia.",
+   "tipo": "video",
+   "likes": 59,
+   "comentarios": 0,
+   "reproducciones": 3663,
+   "alcance": "extranjero",
+   "publicado": "2026-12-30T00:44:16+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi2eUexyML/",
+   "cuenta": "siempre_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "La última posada del 2026 en Tijuana 🪅",
+   "tipo": "video",
+   "likes": 44,
+   "comentarios": 0,
+   "reproducciones": 1525,
+   "publicado": "2026-12-29T19:41:52+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi388gAWA7/",
+   "cuenta": "ksdy50_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "XOLOS CAE ANTE PUEBLA; MORA SUMA MINUTOS",
+   "tipo": "video",
+   "likes": 32,
+   "comentarios": 0,
+   "reproducciones": 802,
+   "publicado": "2026-12-29T19:54:24+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjQqFIM28x/",
+   "cuenta": "uniradio_ig",
+   "zona": "estatal",
+   "fecha": "2026-12-29",
+   "titulo": "Por las lluvias, Protección Civil da recomendaciones con altavoces en drones en la colonia Gabilondo de Tijuana",
+   "tipo": "video",
+   "likes": 31,
+   "comentarios": 0,
+   "reproducciones": 1702,
+   "publicado": "2026-12-29T23:30:12+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhiy_s1CSCz/",
+   "cuenta": "univisionsd_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "#INTERNACIONAL 🐶 ¡El papa León XIV tiene un nuevo compañero! Se trata de Max, un cachorro de raza Chow Chow que recibió como regalo de un donante anónimo y que…",
+   "tipo": "video",
+   "likes": 26,
+   "comentarios": 0,
+   "reproducciones": 501,
+   "publicado": "2026-12-29T19:11:26+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjYmCLCDrg/",
+   "cuenta": "frontera_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "🚨Vinculan a proceso a hombre por posesión de más de 447 kilos de pepino de mar y portación de armas",
+   "tipo": "carrusel",
+   "likes": 25,
+   "comentarios": 1,
+   "publicado": "2026-12-30T00:39:08+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjOgqaNIGQ/",
+   "cuenta": "canal66_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "90% DE PROBABILIDAD DE LLUVIA PARA AÑO NUEVO EN #MEXICALI",
+   "tipo": "video",
+   "likes": 20,
+   "comentarios": 0,
+   "reproducciones": 2106,
+   "publicado": "2026-12-29T23:11:10+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjYrSFRyGg/",
+   "cuenta": "canal66_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-30",
+   "titulo": "“Se escuchaban sus gritos”: muere calcinada adulta mayor durante incendio en Mexicali",
+   "tipo": "video",
+   "likes": 19,
+   "comentarios": 0,
+   "reproducciones": 1279,
+   "publicado": "2026-12-30T00:40:29+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjIT1ZRrV8/",
+   "cuenta": "canal66_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "Con una semana de retraso, comenzaron a pagar la nómina y aguinaldos a policías en Ensenada.",
+   "tipo": "video",
+   "likes": 17,
+   "comentarios": 0,
+   "reproducciones": 2833,
+   "publicado": "2026-12-29T22:20:05+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjYE1kAmPq/",
+   "cuenta": "eltijuanense_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "CAMIONETA CAE EN SOCAVÓN EN LA GLORIA; VECINOS PIDEN ATENCIÓN DE LAS AUTORIDADES",
+   "tipo": "video",
+   "likes": 16,
+   "comentarios": 0,
+   "reproducciones": 1812,
+   "publicado": "2026-12-30T00:34:54+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjG6ApFWPY/",
+   "cuenta": "ksdy50_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "Transporte gratis en San Diego para recibir 2027",
+   "tipo": "video",
+   "likes": 13,
+   "comentarios": 0,
+   "reproducciones": 720,
+   "publicado": "2026-12-29T22:05:29+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi7pBaDsrK/",
+   "cuenta": "ksdy50_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "GARCÍA Y LÓPEZ: ORGULLO LATINO EN LAS VEGAS",
+   "tipo": "video",
+   "likes": 12,
+   "comentarios": 0,
+   "reproducciones": 540,
+   "publicado": "2026-12-29T20:26:41+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjbPpXGFBj/",
+   "cuenta": "telemundo_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "El actor mexicano fue trasladado al centro de detención migratoria de Krome, en Miami, debido a que su visa de turista había vencido. En 2023 fue sentenciado a…",
+   "tipo": "carrusel",
+   "likes": 8,
+   "comentarios": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T01:02:11+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhirjhaoItR/",
+   "cuenta": "lavoz_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "🚧🗣 La zanja de gran tamaño ubicada entre las calles Michoacán y Mérida, en la colonia Pueblo Nuevo, ya fue tapada y reencarpetada por personal de la Comisión E…",
+   "tipo": "carrusel",
+   "likes": 7,
+   "comentarios": 1,
+   "publicado": "2026-12-29T18:05:28+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi46_JFD_y/",
+   "cuenta": "ksdy50_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-29",
+   "titulo": "Donald Trump calificó a Cuba como una “amenaza directa” tras ordenar ataques militares contra La Habana. Mientras tanto, Miguel Díaz-Canel encabezó una marcha…",
+   "tipo": "video",
+   "likes": 7,
+   "comentarios": 0,
+   "reproducciones": 601,
+   "publicado": "2026-12-29T20:02:54+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjLB8oRFcM/",
+   "cuenta": "canal66_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "Con un 4rm4 punzocortante, fue herido un guardia de seguridad en la estación de la Cespm de calle Novena en Mexicali.",
+   "tipo": "video",
+   "likes": 7,
+   "comentarios": 0,
+   "reproducciones": 1432,
+   "publicado": "2026-12-29T22:42:23+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjWbGYnala/",
+   "cuenta": "elmexicano_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "#Nacional l 🔮 Edwin Jazziel, conocido como el \"Unicornio Negro\" y Brujo Mayor de Catemaco, perdió la vida tras un ataque armado en Los Tuxtlas, Veracruz. Era u…",
+   "tipo": "imagen",
+   "likes": 7,
+   "comentarios": 0,
+   "alcance": "fuera",
+   "publicado": "2026-12-30T00:20:04+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjYHz9ma2E/",
+   "cuenta": "mexicali686_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-30",
+   "titulo": "🚨 ¡MEXICALI, MAÑANA INICIA LA PREVENTA, PERFUME DE GARDENIA! 🚨",
+   "tipo": "imagen",
+   "likes": 7,
+   "comentarios": 0,
+   "publicado": "2026-12-30T00:34:55+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjXd-3xUdK/",
+   "cuenta": "uniradio_ig",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "Festeja donde puedas quedarte: la lluvia más fuerte llega el 1 de enero a Tijuana y San Diego",
+   "tipo": "video",
+   "likes": 6,
+   "comentarios": 0,
+   "reproducciones": 353,
+   "publicado": "2026-12-30T00:29:57+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjZAbHCEoj/",
+   "cuenta": "lacronica_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-30",
+   "titulo": "🌧️🚨California despliega más de mil elementos de emergencia ante llegada de tormentas invernales",
+   "tipo": "imagen",
+   "likes": 5,
+   "comentarios": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-30T00:42:45+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhhC55pAQU1/",
+   "cuenta": "tijuanainforma_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-29",
+   "titulo": "Si vas a celebrar este Año Nuevo, organiza tu traslado con anticipación.",
+   "tipo": "video",
+   "likes": 4,
+   "comentarios": 0,
+   "reproducciones": 1008,
+   "publicado": "2026-12-29T02:51:24+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjUJF9DFAd/",
+   "cuenta": "zeta_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "Fallece la actriz, Eve Brenner a los 101 años de edad",
+   "tipo": "imagen",
+   "likes": 3,
+   "comentarios": 0,
+   "publicado": "2026-12-30T00:00:08+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjVzTsgeL5/",
+   "cuenta": "sintesis_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "El conjunto de Arizona Wildcats consiguió adueñarse del Holiday Bowl tras su victoria 24-14 ante Duke en el juego celebrado en Snapdragon Stadium de San Diego.…",
+   "tipo": "video",
+   "likes": 3,
+   "comentarios": 0,
+   "reproducciones": 126,
+   "publicado": "2026-12-30T00:15:42+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjXfiwycVT/",
+   "cuenta": "uniradio_ig",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "Humberto López Cravioto asume el mando del 28 Batallón de Infantería en Tijuana",
+   "tipo": "video",
+   "likes": 3,
+   "comentarios": 0,
+   "reproducciones": 61,
+   "publicado": "2026-12-30T00:30:09+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjQs-Rh8WF/",
+   "cuenta": "elmexicano_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "#Fama | El actor mexicano Pablo Lyle, de 40 años, salió de prisión en Florida tras más de cuatro años de reclusión. Según la base de datos estatal de reos, que…",
+   "tipo": "imagen",
+   "likes": 2,
+   "comentarios": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T23:30:06+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjV1LsGXQA/",
+   "cuenta": "lavoz_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-30",
+   "titulo": "⚾ El talento beisbolero de San Luis Río Colorado tiene presencia en uno de los circuitos más importantes del país, con cuatro peloteros locales que forman part…",
+   "tipo": "imagen",
+   "likes": 2,
+   "comentarios": 0,
+   "publicado": "2026-12-30T00:14:54+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjXlW_RH0V/",
+   "cuenta": "uniradio_ig",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "Viudas de policías de Rosarito cierran el año sin recibir el apoyo que solicitaron al Ayuntamiento",
+   "tipo": "video",
+   "likes": 2,
+   "comentarios": 0,
+   "reproducciones": 101,
+   "publicado": "2026-12-30T00:30:27+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjasR9smtB/",
+   "cuenta": "uniradio_ig",
+   "zona": "estatal",
+   "fecha": "2026-12-30",
+   "titulo": "La gobernadora de Baja California, Marina del Pilar, hizo un llamado urgente a las familias a planear desde ahora su regreso a casa tras las celebraciones de f…",
+   "tipo": "video",
+   "likes": 2,
+   "comentarios": 0,
+   "reproducciones": 9,
+   "publicado": "2026-12-30T00:58:14+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhi_rDKGRYr/",
+   "cuenta": "lavoz_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "💧 El Distrito de Riego 014 y los productores de los valles de San Luis Río Colorado y Mexicali aún esperan los apoyos prometidos por la Federación y los gobier…",
+   "tipo": "carrusel",
+   "likes": 1,
+   "comentarios": 0,
+   "publicado": "2026-12-29T21:01:16+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjLpylGAW_/",
+   "cuenta": "lavoz_ig",
+   "zona": "Mexicali",
+   "fecha": "2026-12-29",
+   "titulo": "🗑⚠️ Así es como luce actualmente este canal del fraccionamiento Villas del Rey, ubicado entre las calles Yelmo y Vista Hermosa.",
+   "tipo": "carrusel",
+   "likes": 0,
+   "comentarios": 0,
+   "publicado": "2026-12-29T22:45:57+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjNRkNyaQ_/",
+   "cuenta": "elmexicano_ig",
+   "zona": "nacional",
+   "fecha": "2026-12-29",
+   "titulo": "#Mundo | Tras la reunión de emergencia del Consejo de Seguridad de la ONU, la mayoría de las delegaciones cuestionó el 4taque milit4r de Estados Unidos contra…",
+   "tipo": "imagen",
+   "likes": 0,
+   "comentarios": 0,
+   "alcance": "nacional",
+   "publicado": "2026-12-29T23:00:08+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjVWgShPxn/",
+   "cuenta": "elvigia_ig",
+   "zona": "Ensenada",
+   "fecha": "2026-12-30",
+   "titulo": "Ayuntamiento de Ensenada comienza a pagar adeudos a burócratas #elvigia #Ensenada",
+   "tipo": "video",
+   "likes": 0,
+   "comentarios": 0,
+   "reproducciones": 324,
+   "publicado": "2026-12-30T00:11:31+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjXESKCBNA/",
+   "cuenta": "elvigia_ig",
+   "zona": "Ensenada",
+   "fecha": "2026-12-30",
+   "titulo": "El regidor Jesús Martínez Romero se reunió con comerciantes establecidos de San Quintín para conocer las principales necesidades y problemáticas que enfrenta e…",
+   "tipo": "imagen",
+   "likes": 0,
+   "comentarios": 0,
+   "publicado": "2026-12-30T00:25:43+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjZ23EBE6v/",
+   "cuenta": "elmexicano_ig",
+   "zona": "Tijuana",
+   "fecha": "2026-12-30",
+   "titulo": "#Tijuana l 🌧️ Comerciantes de la Zona Centro prevén una caída de más de 80 por ciento en sus ventas por el pronóstico de lluvias, debido a la menor afluencia d…",
+   "tipo": "imagen",
+   "likes": 0,
+   "comentarios": 0,
+   "alcance": "zona",
+   "publicado": "2026-12-30T00:50:05+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjZ9kMBpP3/",
+   "cuenta": "elvigia_ig",
+   "zona": "Ensenada",
+   "fecha": "2026-12-30",
+   "titulo": "Morena convoca a movilización en apoyo a Cuba para el 3 de enero #elvigia #Nacional #morena",
+   "tipo": "video",
+   "likes": 0,
+   "comentarios": 0,
+   "reproducciones": 26,
+   "publicado": "2026-12-30T00:51:23+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjZVCvjuxK/",
+   "cuenta": "elvigia_ig",
+   "zona": "Ensenada",
+   "fecha": "2026-12-30",
+   "titulo": "Baja California registró 87 trasplantes de órganos y tejidos durante 2026, con lo que suman 593 procedimientos en la actual administración estatal, informó la…",
+   "tipo": "imagen",
+   "likes": 0,
+   "comentarios": 0,
+   "publicado": "2026-12-30T00:45:27+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/Dhjaur4BSMv/",
+   "cuenta": "elvigia_ig",
+   "zona": "Ensenada",
+   "fecha": "2026-12-30",
+   "titulo": "#AVANCE 🚨 Piden anticipar regreso a casa por lluvias de Año Nuevo",
+   "tipo": "video",
+   "likes": 0,
+   "comentarios": 0,
+   "reproducciones": 42,
+   "publicado": "2026-12-30T00:57:54+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.instagram.com/p/DhjbBaeiUBr/",
+   "cuenta": "ksdy50_ig",
+   "zona": "San Diego",
+   "fecha": "2026-12-30",
+   "titulo": "GULLS CAEN ANTE TUCSON EN TIEMPO EXTRA",
+   "tipo": "video",
+   "likes": 0,
+   "comentarios": 0,
+   "reproducciones": 11,
+   "publicado": "2026-12-30T01:00:49+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  }
+ ],
  "salud": [
   {
    "cuenta": "afn_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 42,
+   "crudos": 42
   },
   {
    "cuenta": "aztecanoticias_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 57,
+   "crudos": 60,
+   "fuera": 0
   },
   {
    "cuenta": "bbcmundo_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 131,
+   "crudos": 136,
+   "fuera": 0
   },
   {
    "cuenta": "canal66_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 2,
+   "crudos": 6
   },
   {
    "cuenta": "capitalmxl_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 3,
+   "crudos": 6
   },
   {
    "cuenta": "cnnee_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 106,
+   "crudos": 131,
+   "fuera": 0
   },
   {
    "cuenta": "dwespanol_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 112,
+   "crudos": 112,
+   "fuera": 0
   },
   {
    "cuenta": "elensenadense_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 4,
+   "crudos": 7
   },
   {
    "cuenta": "elmexicano_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 2,
+   "crudos": 6,
+   "fuera": 0
   },
   {
    "cuenta": "eltijuanense_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 5
   },
   {
    "cuenta": "elvigia_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 5
   },
   {
    "cuenta": "ensenadadigna_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 59,
+   "crudos": 63
   },
   {
    "cuenta": "frontera_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 1,
+   "crudos": 5
   },
   {
    "cuenta": "ksdy50_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 5
   },
   {
    "cuenta": "lacronica_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 1,
+   "fuera": 0
   },
   {
    "cuenta": "latinus_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 81,
+   "crudos": 83,
+   "fuera": 0
   },
   {
    "cuenta": "lavoz_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 1,
+   "crudos": 5
   },
   {
    "cuenta": "mexicali686_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 10,
+   "crudos": 12
   },
   {
    "cuenta": "nmas_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 35,
+   "crudos": 38,
+   "fuera": 0
   },
   {
    "cuenta": "noticiasmxl_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 41,
+   "crudos": 43
   },
   {
    "cuenta": "radartecate_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 1,
+   "crudos": 5
   },
   {
    "cuenta": "sd619_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 69,
+   "crudos": 73
   },
   {
    "cuenta": "siempre_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 8,
+   "crudos": 11
   },
   {
    "cuenta": "sintesis_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 5
   },
   {
    "cuenta": "soltij_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 30,
+   "crudos": 42
   },
   {
    "cuenta": "telemundo_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 93,
+   "crudos": 107,
+   "fuera": 0
   },
   {
    "cuenta": "tijuanainforma_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 1,
+   "crudos": 6
   },
   {
    "cuenta": "tjnoticias_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 34,
+   "crudos": 38
   },
   {
    "cuenta": "tjpublica_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 98,
+   "crudos": 102
   },
   {
    "cuenta": "uniradio_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 0,
+   "crudos": 5
   },
   {
    "cuenta": "univisionsd_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 32,
+   "crudos": 38
   },
   {
    "cuenta": "zeta_ig",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~instagram-scraper/run-sync-get-dataset-items HTTP 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 5,
+   "comentarios": 1,
+   "crudos": 5
   }
  ],
  "gasto": {
   "resultados": 5300,
-  "gastado": 0,
-  "por_concepto": {}
+  "gastado": 1368,
+  "por_concepto": {
+   "afn_ig": 47,
+   "aztecanoticias_ig": 65,
+   "bbcmundo_ig": 141,
+   "canal66_ig": 11,
+   "capitalmxl_ig": 11,
+   "cnnee_ig": 136,
+   "dwespanol_ig": 117,
+   "elensenadense_ig": 12,
+   "elmexicano_ig": 11,
+   "eltijuanense_ig": 10,
+   "elvigia_ig": 10,
+   "ensenadadigna_ig": 68,
+   "frontera_ig": 10,
+   "ksdy50_ig": 10,
+   "lacronica_ig": 6,
+   "latinus_ig": 88,
+   "lavoz_ig": 10,
+   "mexicali686_ig": 17,
+   "nmas_ig": 43,
+   "noticiasmxl_ig": 48,
+   "radartecate_ig": 10,
+   "sd619_ig": 78,
+   "siempre_ig": 16,
+   "sintesis_ig": 10,
+   "soltij_ig": 47,
+   "telemundo_ig": 112,
+   "tijuanainforma_ig": 11,
+   "tjnoticias_ig": 43,
+   "tjpublica_ig": 107,
+   "uniradio_ig": 10,
+   "univisionsd_ig": 43,
+   "zeta_ig": 10
+  }
  }
 }
