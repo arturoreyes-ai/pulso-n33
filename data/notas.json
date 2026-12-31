@@ -1,8 +1,931 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10846,
+ "total": 10881,
  "notas": [
+  {
+   "id": "c50f6ff216b8617c",
+   "titulo": "Sonora fortalece su presencia en el turismo de cruceros y buceo, afirma Durazo",
+   "url": "https://www.elimparcial.com/son/sonora/2026/12/31/sonora-fortalece-su-presencia-en-el-turismo-de-cruceros-y-buceo-afirma-durazo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T14:22:20+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5173,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/QNTWZEVMJ5GOLOK432TCQDVWUA.jpg?auth=673b69f502d12c160c1b299904bcfb591ad3d3481217697e3ec29335c96ea5b7&smart=true&width=1920&height=1080",
+   "rubros": [
+    "economia",
+    "turismo"
+   ]
+  },
+  {
+   "id": "41499a096fe111e4",
+   "titulo": "Fuerzas federales detienen en Mazatlán, Sinaloa, a Pedro Arturo “N”, presunto jefe regional de “Los Chapos”",
+   "url": "https://zetatijuana.com/2026/12/fuerzas-federales-detienen-en-mazatlan-sinaloa-a-pedro-arturo-n-presunto-jefe-regional-de-los-chapos/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T14:18:36+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5604,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "55f55b51960aed09",
+   "titulo": "La funcionaria encargada de vigilar el manejo de los recursos públicos en Nuevo León presentó su renuncia, mientras el gobierno de Samuel García enfrenta señalamientos de la ASF por una presunta triangulación millonaria hacia empresas y un despacho relacionado con su familia",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/la-funcionaria-encargada-de-vigilar-el-manejo-de-los-recursos-publicos-en-nuevo-leon-presento-su-renuncia-mientras-el-gobierno-de-samuel-garcia-enfrenta-senalamientos-de-la-asf-por-una-presunta-triangulacion-millonaria-hacia-empresas-y-un-despacho-relacionado-con-su-familia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T14:17:27+00:00",
+   "capturado": "2026-12-31T06:14:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8239,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/QO5RO3WJRJDLJMKFYPR6Y7TIGA.png?auth=1017d692fe4c4c7bfe2c3e3c29cfb28b7d84219c5ee33603639ab19dd33b6fda&smart=true&width=1920&height=1080",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "d432bae2a0f023ca",
+   "titulo": "Estudio publicado por el INE revela información sobre las campañas y cómo pueden ser manejadas",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/estudio-publicado-por-el-ine-revela-informacion-sobre-las-campanas-y-como-pueden-ser-manejadas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T14:13:07+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7078,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WT6HOW3VOJAXPIEDPL2T466JIY.jpg?auth=b614767defcfe7ced90a1b2e09654da357aa037742318f4250e867feff594806&smart=true&width=1200&height=780",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "4474eb67d18e18ca",
+   "titulo": "Teatro, danza y ballet en 2026",
+   "url": "https://www.elimparcial.com/columnas/2026/12/31/teatro-danza-y-ballet-en-2026/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:57:12+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.765,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/XV77H2NIZZFJTBKCM66O433O3I.jpg?auth=ebf79755e338c86b429d9f23abdba4559d509dc3cf3991ac6014ac0f261beb2d&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "3543f3b2504a1df1",
+   "titulo": "Detienen a “El Circo”, presunto jefe regional de Los Chapos en el sur de Sinaloa, e investigan su posible participación en la coordinación de ataques vinculados con homicidios recientes en Mazatlán",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/detienen-a-el-circo-presunto-jefe-regional-de-los-chapos-en-mazatlan-por-su-posible-relacion-con-la-coordinacion-de-ataques-vinculados-con-homicidios-recientes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:53:59+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.596,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/L7KB3L7AJJCGTDUMLMXQ6KFXYQ.jpg?auth=155c13979d28142c204e47d8072365fff4d25f8bc0da84e6ce88684734249733&smart=true&width=1200&height=750",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "0f392afbf3ccaf2b",
+   "titulo": "Nahle vs. Castagne",
+   "url": "https://www.elimparcial.com/columnas/2026/12/31/nahle-vs-castagne/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:51:16+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6255,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/RM3GTSJP2BFYNBSB2K4NVQ4F7U.jpg?auth=60986ea83ca7cbbc9a56ab95177f49591db6d7bc83c3b97f66c18cd644ffde6f&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "623e90c94721e50e",
+   "titulo": "Charla de fin de año",
+   "url": "https://www.elimparcial.com/columnas/2026/12/31/charla-de-fin-de-ano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:37:13+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7225,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/62C4MOU7VRASZCJK5MYQUHTYPQ.jpg?auth=51a13477d62955955da8458d06fb612fa31eb67a00af9cf219eb398b77b0e6b5&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "914e97ce3331839b",
+   "titulo": "“No soy funcionario público”: José Ramón López Beltrán, hijo de AMLO, defiende sus viajes de lujo tras ser captado en Ámsterdam y responde a las críticas por la austeridad de Morena",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/no-soy-funcionario-publico-jose-ramon-lopez-beltran-hijo-de-amlo-defiende-sus-viajes-de-lujo-tras-ser-captado-en-amsterdam-y-responde-a-las-criticas-por-la-austeridad-de-morena/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:32:17+00:00",
+   "capturado": "2026-12-30T23:46:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8225,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/UVHQLJPBKJFYPGTH2UKAC4AZMA.jpg?auth=f4ba1ac47bd178bb462c983c08f7bbe4e7c68c181fa25b12cb6a586048fd16f9&smart=true&width=1200&height=750",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "f5ba58b32c54b436",
+   "titulo": "Secretaría de Marina desplegó un helicóptero de origen ruso en la frontera de Tamaulipas con Estados Unidos para reforzar la vigilancia tras las advertencias de Donald Trump contra los cárteles",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/marina-despliega-helicoptero-de-origen-ruso-en-la-frontera-de-tamaulipas-con-estados-unidos-para-reforzar-la-vigilancia-tras-las-advertencias-de-donald-trump-contra-los-carteles/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:31:59+00:00",
+   "capturado": "2026-12-30T23:46:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5589,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/6K4KESFU2FGEXM7ZZ4GAMGWEPM.jpg?auth=20db5ecdd561940195677f845fa9f218b690e9bd1403d39095e0fc3685cbc0b1&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "3287f78b53d485eb",
+   "titulo": "No todo fue malo en el mundo en 2026",
+   "url": "https://www.elimparcial.com/columnas/2026/12/31/no-todo-fue-malo-en-el-mundo-en-2026/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:25:42+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6751,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/H32WWH7NCJANBPAUBKBPF2OJK4.jpg?auth=5c71b8c0386e578b20e53f27bcc0d14ee8363597e838f9d6615bfd237497baec&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "237d0ed554a73c3e",
+   "titulo": "Pese al despliegue de 25 mil agentes federales y ante la crisis de violencia que ‘azota’ a Sinaloa, Somos exige al Senado declarar la desaparición de poderes en enero de 2027: ¿Qué establece la Constitución y cómo podría dar paso a un gobierno provisional y nuevas elecciones?",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/pese-al-despliegue-de-25-mil-agentes-federales-y-ante-la-crisis-de-violencia-que-azota-a-sinaloa-somos-exige-al-senado-declarar-la-desaparicion-de-poderes-en-enero-de-2027-que-establece-la-constitucion-y-como-podria-dar-paso-a-un-gobierno-provisional-y-nuevas-elecciones/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T13:17:05+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.591,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/JSP7IQBFZNHBFKIDVTOYICIR3Y.jpg?auth=f638f5600fdf66e7b290d120b22736f89f146b462ee3e6c5aeb3ff0adfe10356&smart=true&width=1200&height=750",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "0ca3082876b56556",
+   "titulo": "Aumenta al 65% la probabilidad de caída de nieve en Sonora durante el primer fin de semana de 2027 y Protección Civil pide extremar precauciones en la carretera Agua Prieta–Janos",
+   "url": "https://www.elimparcial.com/son/hermosillo/2026/12/30/aumenta-al-65-la-probabilidad-de-caida-de-nieve-en-sonora-durante-el-primer-fin-de-semana-de-2027-y-proteccion-civil-pide-extremar-precauciones-en-la-carretera-agua-prietajanos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T12:53:38+00:00",
+   "capturado": "2026-12-30T23:46:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4789,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/SPUHODNQRJFRZFVPXQDCDGXKYQ.jpg?auth=382764555d4f1e18ab872069e68a84b90d5f679ffabcbed309e72584b0d9813d&smart=true&width=1448&height=1086",
+   "rubros": []
+  },
+  {
+   "id": "5875c9a2770bdde2",
+   "titulo": "Remesas aumentan en municipios fronterizos de Sonora y bajan en Hermosillo y Cajeme; suman un total de 548 millones de dólares",
+   "url": "https://www.elimparcial.com/dinero/2026/12/30/remesas-aumentan-en-municipios-fronterizos-de-sonora-y-bajan-en-hermosillo-y-cajeme-suman-un-total-de-548-millones-de-dolares/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T12:53:25+00:00",
+   "capturado": "2026-12-30T23:46:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5946,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/F3QBGAKZABC5RBE6ZG72CSDBIU.jpg?auth=08209f821eb86cdf9ecee13746bb11f3dfb20bec21e8d83735a524643ca51aeb&smart=true&width=1200&height=780",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "fad4e5cc043aeaf9",
+   "titulo": "Precio del dólar sube con fuerza ante el peso mexicano y así cotiza este jueves 31 de diciembre",
+   "url": "https://www.elimparcial.com/dinero/2026/12/31/precio-del-dolar-sube-con-fuerza-ante-el-peso-mexicano-y-asi-cotiza-este-jueves-31-de-diciembre/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T12:48:13+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5654,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/TU42HBA4QRFWTAS4U4XMGYTMUQ.jpg?auth=6b93be3a73bf7f677fa99f0170c915aff3582a6f3a8b9cee90f2798f6462b0af&smart=true&width=1200&height=750",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "65ac2164df3d9723",
+   "titulo": "México activa asistencia consular en Cuba tras ataques en La Habana: 124 llamadas atendidas",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/mexico-activa-asistencia-consular-en-cuba-tras-ataques-en-la-habana-124-llamadas-atendidas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T12:32:08+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6958,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/P6BPIE5JMBESHOA5TQCHNW4KEA.jpg?auth=b063b81937a32f8e3ed9a2d599b831159cf0f827ba47b71b43353f97a74e0ad4&smart=true&width=2048&height=1418",
+   "rubros": []
+  },
+  {
+   "id": "64974eaaf9487894",
+   "titulo": "Sedena envía 100 elementos de Fuerzas Especiales a Mazatlán para reforzar la seguridad tras una escalada de violencia en el puerto, donde autoridades federales y estatales desplegaron otros 2 mil 900 agentes para contener los hechos delictivos",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/sedena-envia-100-elementos-de-fuerzas-especiales-a-mazatlan-para-reforzar-la-seguridad-tras-una-escalada-de-violencia-en-el-puerto-donde-autoridades-federales-y-estatales-desplegaron-otros-2-mil-900-agentes-para-contener-los-hechos-delictivos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T12:28:24+00:00",
+   "capturado": "2026-12-31T06:14:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5322,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZROMYJL7CFDMXATVYGXBURCUK4.jpeg?auth=66d9f04a38aa303f3bfcb20f03dd3609fb9c3b207c8dce8f1cdb9d835607dd21&smart=true&width=1274&height=768",
+   "rubros": []
+  },
+  {
+   "id": "65b06fba8e235d9e",
+   "titulo": "Impugnarán el fallo de expresidente de Panamá Ricardo Martinelli tras recibir condena de 120 meses de prisión y una multa de 11.25 millones de dólares",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/ricardo-martinelli-recibe-condena-de-120-meses-de-prision-en-panama-por-el-caso-odebrecht/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:48:21+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6529,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NTTI525Z7NCQDFRBHEVONSP44A.JPG?auth=e08ac5612e6fb739dc5ea67342f4477616a24c4b083e104ace5efb7c2d9a5aca&smart=true&width=5500&height=3667",
+   "rubros": []
+  },
+  {
+   "id": "18c2906483b3b704",
+   "titulo": "EEUU prohíbe los autos chinos al menos hasta 2042 y así podría verse afectado el mercado mexicano",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/eeuu-prohibe-los-autos-chinos-al-menos-hasta-2042-y-asi-podria-verse-afectado-el-mercado-mexicano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:37:25+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.611,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/IF5YTYDBUZGTRC2MAQY4XANNRA.JPG?auth=9dc3d223b7c1e223c8becb70fefc1babe04aec5568c2925e86608ea9cb9a7666&smart=true&width=7838&height=5226",
+   "rubros": []
+  },
+  {
+   "id": "c868ad60f57010f3",
+   "titulo": "Draft de refuerzos LMP 2027: Así quedaron los ocho equipos para los Playoffs; Naranjeros elige a Chavez Young y Águilas a Collin Wiles",
+   "url": "https://www.elimparcial.com/deporte/2026/12/31/draft-de-refuerzos-lmp-2027-asi-quedaron-los-ocho-equipos-para-los-playoffs-naranjeros-elige-a-chavez-young-y-aguilas-a-collin-wiles/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:26:39+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8366,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/7TVP3WHMUBD6VDVHORM6MOWLYE.jpg?auth=5060a50fdce67b3b11d51df5f1818194045f3bcf10bed01cac40321688ef6e22&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "72463770785dd35f",
+   "titulo": "El presidente de Colombia pide a Donald Trump apoyo para capturar a los jefes del ELN que, según su gobierno, permanecen en Cuba, y plantea entregarlos a las autoridades colombianas o extraditarlos a Estados Unidos si enfrentan procesos judiciales en ese país",
+   "url": "https://www.elimparcial.com/mundo/2026/12/30/el-presidente-de-colombia-pide-a-donald-trump-apoyo-para-capturar-a-los-jefes-del-eln-que-segun-su-gobierno-permanecen-en-cuba-y-plantea-entregarlos-a-las-autoridades-colombianas-o-extraditarlos-a-estados-unidos-si-enfrentan-procesos-judiciales-en-ese-pais/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:25:20+00:00",
+   "capturado": "2026-12-31T06:14:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7783,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/5YGH6L4LYVHG3BWVFEHCRZMOH4.png?auth=84334131c7c8587ef8597f753edd4314be7afefcf91ad47c965a52b913d2276b&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "3112bf2adcec07cd",
+   "titulo": "Autoridades decomisan más de cinco toneladas de pirotecnia en los mercados de Sonora y La Merced, en Ciudad de México, donde encontraron artefactos de alto riesgo que podían provocar explosiones, incendios y lesiones durante las celebraciones de Año Nuevo",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/autoridades-decomisan-mas-de-cinco-toneladas-de-pirotecnia-en-los-mercados-de-sonora-y-la-merced-en-ciudad-de-mexico-donde-encontraron-artefactos-de-alto-riesgo-que-podian-provocar-explosiones-incendios-y-lesiones-durante-las-celebraciones-de-ano-nuevo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:25:02+00:00",
+   "capturado": "2026-12-31T06:14:18+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.723,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HBWUJXCPZZHXRIIS2Q7LCV3VSA.png?auth=95008abb7e1edabf14838610c17031a156476b73942fbb29a73627f3aa3bd746&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "82ecde9d7cbc3849",
+   "titulo": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "url": "https://www.kpbs.org/news/international/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T11:13:35+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/62f917b/2147483647/strip/false/crop/3816x3816+954+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+   "rubros": []
+  },
+  {
+   "id": "c82c7a5dc6ea6c5c",
+   "titulo": "¿Quiénes fueron los líderes de bateo y pitcheo de la LMP 2026-2027? Dayson Croes, Nick Margevicius y Jon Singleton se coronan como los reyes del Pacífico",
+   "url": "https://www.elimparcial.com/deporte/2026/12/31/quienes-fueron-los-lideres-de-bateo-y-pitcheo-de-la-lmp-2026-2027-dayson-croes-nick-margevicius-y-jon-singleton-se-coronan-como-los-reyes-del-pacifico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T10:32:45+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.623,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/DBUXMQCYYZBIBKZWDRC5WZCHUQ.jpg?auth=6047bf3b4177a8a04122a01c0b7f112ea4deb118a85b61e21d79fc932675b267&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "69f9cffa921591af",
+   "titulo": "50 wonderful things from 2026",
+   "url": "https://www.kpbs.org/news/arts-culture/2026/12/31/50-wonderful-things-from-2026",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T10:00:00+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/317e219/2147483647/strip/false/crop/11248x11248+7658+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb4%2F95%2F23d2e62041edb8a952f467096642%2Fcomposite2026.jpg",
+   "rubros": []
+  },
+  {
+   "id": "5c5af80bc72b33b9",
+   "titulo": "4 tiny tweaks to help you get back into an old hobby",
+   "url": "https://www.kpbs.org/news/2026/12/31/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T10:00:00+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/3c98898/2147483647/strip/false/crop/2000x2000+500+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2F2a%2Faa443b794241adbd6a860f6cf730%2F05-lk-tryagain-extra-3000x2000.png",
+   "rubros": []
+  },
+  {
+   "id": "4979fa0ee640f2b2",
+   "titulo": "Caught on Film: Our Favorite Photos of 2026",
+   "url": "https://voiceofsandiego.org/2026/12/31/caught-on-film-our-favorite-photos-of-2026/",
+   "dominio": "voiceofsandiego.org",
+   "fuente": "voiceofsd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T10:00:00+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://voiceofsandiego.org/wp-content/uploads/2026/01/philipunitt-1-1024x683.jpg",
+   "rubros": []
+  },
+  {
+   "id": "263a625ebeba9144",
+   "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "url": "https://www.kpbs.org/news/international/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T09:56:52+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/41acc8e/2147483647/strip/false/crop/5760x5760+1440+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+   "rubros": []
+  },
+  {
+   "id": "6d26b5f5c0d506ad",
+   "titulo": "Naranjeros de Hermosillo remonta en extrainnings, deja tendidos a los Jaguares de Nayarit y asegura el liderato general de la LMP",
+   "url": "https://www.elimparcial.com/deporte/2026/12/31/naranjeros-de-hermosillo-remonta-en-extrainnings-deja-tendidos-a-los-jaguares-de-nayarit-y-asegura-el-liderato-general-de-la-lmp/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T08:53:02+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4729,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HXZKET6JX5DJBHJUTC3HXY6LUY.jpg?auth=be427be66f54e170ef6535b55ea3a667b8358b3bcc5177e07debef44164e9513&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "8273eaf18d87fed4",
+   "titulo": "Servicio Universal de Salud inicia en México este 1 de enero de 2027; abrirán más de mil 300 consultorios gratuitos y atenderán urgencias sin importar la derechohabiencia",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/servicio-universal-de-salud-inicia-en-mexico-este-1-de-enero-de-2027-abriran-mas-de-mil-300-consultorios-gratuitos-y-atenderan-urgencias-sin-importar-la-derechohabiencia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T08:27:27+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6194,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KGUOWWRAKFGWDEOIURU3F2VKRA.jpg?auth=6c3c74efc678d441b8055990e29268fb4e047326e35c59289fd591ec889c4d64&smart=true&width=650&height=380",
+   "rubros": []
+  },
+  {
+   "id": "7413904b114057ba",
+   "titulo": "Intensifican jornadas de vacunación infantil",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaDhDSzRXcE50Q3h1a2ZDWDR0RnpoZzNoU2JNWjMyWnI4bFlpWDU3UDJHazU2U09yZWpYTTJQWExyMW9RQXgzMVlOaTQwa2ZlSGIyVTRHeW03U1hsWjhPYnJUaDBrTEpEamoxMDFJM3dHZGFVZTlmLXpleHBHVS1yMGlGTGVha1BRRVMwODBpM19mNi1YOU5hMFBPV0ZWbVBvdHc?oc=5",
+   "dominio": "elvigia.net",
+   "fuente": "elvigia",
+   "zona_medio": "Ensenada",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T08:00:00+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5795,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "980a688363892479",
+   "titulo": "ONU alerta por más de 4 mil 400 migrantes muertos o desaparecidos en rutas marítimas durante 2026; el Mediterráneo concentra las cifras más altas",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/onu-alerta-por-mas-de-4-mil-400-migrantes-muertos-o-desaparecidos-en-rutas-maritimas-durante-2026-el-mediterraneo-concentra-las-cifras-mas-altas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T07:53:53+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8149,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HUN4ZQUKRBFPBGPBMGCSSCKTPQ.png?auth=34d08d1ca1294aad57a21be908041f61156921be2f0546a0be8f80b36d8163b5&smart=true&width=6000&height=4000",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "d34ac81614fd5edd",
+   "titulo": "Invierte SIDURT más de mil 335 millones de pesos en obra pública en Baja California durante 2026",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmV0cVM3aDVMM3djZlZ2TGlLNTE4OW5INWJVY1hkRS14UzBxckF4Q2wwSE1ORXk5M2hzSjVWMnMzX3RMbWZZMnJ1NTFuMXBQZDY3TXAwaVpWd2VFd2c4VWxZVUxNX3RFbUZXbllTc3RYU2dmeUktN3owc0drVlY5eWROTExrRW10aFRDbHpNSXJzdFFyU1pwazFINVFCbHBHMlBDWlc4bmRSbFhqVE5uY2xDTXgwcGJCSlN3SXhIdFlZY2dYSXMxaGNSSQ?oc=5",
+   "dominio": "elportavoznoticias.com.mx",
+   "fuente": "gn-c1d6f8717505",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T07:42:20+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4413,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "5b1c85eab84d98c5",
+   "titulo": "Lula acusa a Estados Unidos de inventar amenazas militares de Cuba y advierte que América Latina “no es patio trasero de nadie”",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/lula-acusa-a-estados-unidos-de-inventar-amenazas-militares-de-cuba-y-advierte-que-america-latina-no-es-patio-trasero-de-nadie/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T07:30:07+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6994,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/O6MEASL35BBPRC7N6DCARU4EHI.png?auth=a65b14840bece461f66328b0d409adef1a75a1a91227dcf984696eb1bdefa865&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "cd979125b6a29e77",
+   "titulo": "Playoffs LMP 2027: Así quedaron los cruces de la primera ronda, cuándo empiezan y cuál es el calendario de juegos de la Liga Mexicana del Pacífico",
+   "url": "https://www.elimparcial.com/deporte/2026/12/31/playoffs-lmp-2027-asi-quedaron-los-cruces-de-la-primera-ronda-cuando-empiezan-y-cual-es-el-calendario-de-juegos-de-la-liga-mexicana-del-pacifico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T07:13:53+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8139,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/CY2G7QZF5RG7POZFASZIX675KI.jpg?auth=29d0c13dad297b984152c0e415c25c232c7f599f2060e9d12b2155f8660d54ba&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "4505c2e4fcd16ad5",
+   "titulo": "How the U.S.-Mexico border looks heading into 2027",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb1RDTHpmV012T1ZRR2dyUGFybXpXaHlGbl9EalB1M243dGNkS2RER0tyaklxeFk1X3huT1lzWnoxMl9tRzZGczRpRFVJVlJMdzlMWjl5dldFbU1HTFJWdnNUQUl3OHRFTlROSlZ2UThkRGctcDVmNHR4YWlVWVE2ZTZMaXZVbzjSAYcBQVVfeXFMT29UQ0x6ZldNdk9WUUdnclBhcm16V2h5Rm5fRGpQdTNuN3RjZEtkREdLcmpJcXhZNV94bk9Zc1p6MTJfbUc2RnM0aURVSVZSTHc5TFo5eXZXRW1NR0xSVnZzVEFJdzh0RU5UTkpWdlE4ZERnLXA1ZjR0eGFpVVlRNmU2TGl2VW84?oc=5",
+   "dominio": "wwlp.com",
+   "fuente": "gn-98cab6968c6a",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T06:33:40+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "d8ff154338b0a708",
+   "titulo": "Claudia Sheinbaum despide 2026 con el gesto viral del “six-seven” y da la bienvenida a 2027",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/claudia-sheinbaum-despide-2026-con-el-gesto-viral-del-six-seven-y-da-la-bienvenida-a-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T06:18:59+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5084,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/VPCSYMX6RZHOJKFG2HBI4RCKKI.png?auth=bda63a8f6bb310f3802be7a80c73c39f60266f83a3ef142ae7f36fd2040f09ae&smart=true&width=1620&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "fcf1a6b6baed0ad9",
+   "titulo": "Jaguares de Nayarit vs Naranjeros de Hermosillo: Resultado final y minuto a minuto del último juego de la temporada regular de la LMP 2026-2027",
+   "url": "https://www.elimparcial.com/deporte/2026/12/30/jaguares-de-nayarit-vs-naranjeros-de-hermosillo-en-vivo-sigue-el-minuto-a-minuto-del-ultimo-juego-de-la-temporada-regular-de-la-lmp-2026-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T06:12:28+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7193,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ESUIUVIAEJEUVGPKHCDN6OP33E.jpg?auth=a2324d97996a82d0a0e154df5b19316922e73d48c9e4cafe843e75a8b4646e94&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
   {
    "id": "302688ee9a9dc314",
    "titulo": "Jaguares de Nayarit vs Naranjeros de Hermosillo EN VIVO: Sigue el minuto a minuto del último juego de la temporada regular de la LMP 2026-2027",
@@ -48,6 +971,33 @@
    "postura": {
     "etiqueta": "neutral",
     "confianza": 0.6517,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "616cdec6b670fe8a",
+   "titulo": "Calles rotas, filas de horas y una tormenta en puerta: así recibe Tijuana el 2027",
+   "url": "https://www.uniradioinforma.com/sociedad/calles-rotas-filas-horas-una-tormenta-puerta-asi-recibe-tijuana-2027-n921783",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T06:00:00-07:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9411,
     "metodo": "modelo",
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
@@ -242,6 +1192,25 @@
    "rubros": [
     "clima"
    ]
+  },
+  {
+   "id": "de4402bbf4a2b788",
+   "titulo": "Llaman a prevenir inundaciones evitando tirar basura en la vía pública",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0MGppRTJROF9FS0I5RnZoLVRuYUhDSnNfbmw5R0gxTjBzRUhWek9zYWxLcGlwejlyOVhj?oc=5",
+   "dominio": "t.co",
+   "fuente": "gn-d8ecf352ffa8",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T05:06:50+00:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": []
   },
   {
    "id": "40bbbca3e3ade77c",
@@ -632,30 +1601,6 @@
    ]
   },
   {
-   "id": "3112bf2adcec07cd",
-   "titulo": "Autoridades decomisan más de cinco toneladas de pirotecnia en los mercados de Sonora y La Merced, en Ciudad de México, donde encontraron artefactos de alto riesgo que podían provocar explosiones, incendios y lesiones durante las celebraciones de Año Nuevo",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/autoridades-decomisan-mas-de-cinco-toneladas-de-pirotecnia-en-los-mercados-de-sonora-y-la-merced-en-ciudad-de-mexico-donde-encontraron-artefactos-de-alto-riesgo-que-podian-provocar-explosiones-incendios-y-lesiones-durante-las-celebraciones-de-ano-nuevo/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T04:27:51+00:00",
-   "capturado": "2026-12-31T06:14:18+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.723,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/HBWUJXCPZZHXRIIS2Q7LCV3VSA.png?auth=95008abb7e1edabf14838610c17031a156476b73942fbb29a73627f3aa3bd746&smart=true&width=1920&height=1080",
-   "rubros": []
-  },
-  {
    "id": "6549a1d030bf9d2f",
    "titulo": "Auxilian a migrante en situación de riesgo en puente del Ferrocarril",
    "url": "https://www.elimparcial.com/mxl/policiaca/2026/12/30/auxilian-a-migrante-en-situacion-de-riesgo-en-puente-del-ferrocarril/",
@@ -680,30 +1625,6 @@
    "rubros": [
     "seguridad"
    ]
-  },
-  {
-   "id": "64974eaaf9487894",
-   "titulo": "Sedena envía 100 elementos de Fuerzas Especiales a Mazatlán para reforzar la seguridad tras una escalada de violencia en el puerto, donde autoridades federales y estatales desplegaron otros 2 mil 900 agentes para contener los hechos delictivos",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/sedena-envia-100-elementos-de-fuerzas-especiales-a-mazatlan-para-reforzar-la-seguridad-tras-una-escalada-de-violencia-en-el-puerto-donde-autoridades-federales-y-estatales-desplegaron-otros-2-mil-900-agentes-para-contener-los-hechos-delictivos/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T04:22:47+00:00",
-   "capturado": "2026-12-31T06:14:18+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.5322,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/ZROMYJL7CFDMXATVYGXBURCUK4.jpeg?auth=66d9f04a38aa303f3bfcb20f03dd3609fb9c3b207c8dce8f1cdb9d835607dd21&smart=true&width=1274&height=768",
-   "rubros": []
   },
   {
    "id": "fade572d44897437",
@@ -808,30 +1729,6 @@
    "rubros": []
   },
   {
-   "id": "72463770785dd35f",
-   "titulo": "El presidente de Colombia pide a Donald Trump apoyo para capturar a los jefes del ELN que, según su gobierno, permanecen en Cuba, y plantea entregarlos a las autoridades colombianas o extraditarlos a Estados Unidos si enfrentan procesos judiciales en ese país",
-   "url": "https://www.elimparcial.com/mundo/2026/12/30/el-presidente-de-colombia-pide-a-donald-trump-apoyo-para-capturar-a-los-jefes-del-eln-que-segun-su-gobierno-permanecen-en-cuba-y-plantea-entregarlos-a-las-autoridades-colombianas-o-extraditarlos-a-estados-unidos-si-enfrentan-procesos-judiciales-en-ese-pais/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T04:12:48+00:00",
-   "capturado": "2026-12-31T06:14:18+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.7783,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/5YGH6L4LYVHG3BWVFEHCRZMOH4.png?auth=84334131c7c8587ef8597f753edd4314be7afefcf91ad47c965a52b913d2276b&smart=true&width=1920&height=1080",
-   "rubros": []
-  },
-  {
    "id": "6991ac8423ae6973",
    "titulo": "Pirotecnia deja a dos menores con lesiones de consideración durante Navidad en BC",
    "url": "https://www.elimparcial.com/mxl/mexicali/2026/12/30/pirotecnia-deja-a-dos-menores-con-lesiones-de-consideracion-durante-navidad-en-bc/",
@@ -904,6 +1801,32 @@
    "rubros": [
     "seguridad"
    ]
+  },
+  {
+   "id": "34107eb516181b7a",
+   "titulo": "Ensenada rompe récord con 1.5 millones de cruceristas, el doble de los que espera San Diego",
+   "url": "https://www.uniradioinforma.com/sociedad/ensenada-rompe-record-15-millones-cruceristas-doble-espera-san-diego-n921476",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada",
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T04:00:00-07:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7638,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
   },
   {
    "id": "b24944dc2ec5fe2a",
@@ -1039,32 +1962,6 @@
    ]
   },
   {
-   "id": "55f55b51960aed09",
-   "titulo": "La funcionaria encargada de vigilar el manejo de los recursos públicos en Nuevo León presentó su renuncia, mientras el gobierno de Samuel García enfrenta señalamientos de la ASF por una presunta triangulación millonaria hacia empresas y un despacho relacionado con su familia",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/la-funcionaria-encargada-de-vigilar-el-manejo-de-los-recursos-publicos-en-nuevo-leon-presento-su-renuncia-mientras-el-gobierno-de-samuel-garcia-enfrenta-senalamientos-de-la-asf-por-una-presunta-triangulacion-millonaria-hacia-empresas-y-un-despacho-relacionado-con-su-familia/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T03:37:15+00:00",
-   "capturado": "2026-12-31T06:14:18+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.8239,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/QO5RO3WJRJDLJMKFYPR6Y7TIGA.png?auth=1017d692fe4c4c7bfe2c3e3c29cfb28b7d84219c5ee33603639ab19dd33b6fda&smart=true&width=1920&height=1080",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "170b4c9249a1a27a",
    "titulo": "Profepa asegura 896 plantas silvestres en una propiedad de Mérida, Yucatán, donde encontró orquídeas, bromelias y dos especies endémicas en peligro de extinción, luego de que los responsables no acreditaran su procedencia legal ni presentaran permisos para tenerlas",
    "url": "https://www.elimparcial.com/mexico/2026/12/30/profepa-asegura-896-plantas-silvestres-en-una-propiedad-de-merida-yucatan-donde-encontro-orquideas-bromelias-y-dos-especies-endemicas-en-peligro-de-extincion-luego-de-que-los-responsables-no-acreditaran-su-procedencia-legal-ni-presentaran-permisos-para-tenerlas/",
@@ -1126,7 +2023,7 @@
    "delegaciones": [],
    "alcance": "zona",
    "fecha": "2026-12-31",
-   "publicado": "2026-12-31T03:08:37+00:00",
+   "publicado": "2026-12-31T03:07:05+00:00",
    "capturado": "2026-12-31T06:14:18+00:00",
    "figuras": [],
    "postura": {
@@ -1402,32 +2299,6 @@
    "rubros": []
   },
   {
-   "id": "5875c9a2770bdde2",
-   "titulo": "Remesas aumentan en municipios fronterizos de Sonora y bajan en Hermosillo y Cajeme; suman un total de 548 millones de dólares",
-   "url": "https://www.elimparcial.com/dinero/2026/12/30/remesas-aumentan-en-municipios-fronterizos-de-sonora-y-bajan-en-hermosillo-y-cajeme-suman-un-total-de-548-millones-de-dolares/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T02:31:04+00:00",
-   "capturado": "2026-12-30T23:46:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5946,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/F3QBGAKZABC5RBE6ZG72CSDBIU.jpg?auth=08209f821eb86cdf9ecee13746bb11f3dfb20bec21e8d83735a524643ca51aeb&smart=true&width=1200&height=780",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "06592a2678882b59",
    "titulo": "Sonora será azotada por tormenta invernal y Frente Frío 16 que provocarán lluvias, vientos y hasta posibles nevadas",
    "url": "https://www.elimparcial.com/mexico/2026/12/30/sonora-sera-azotada-por-tormenta-invernal-y-frente-frio-16-que-provocaran-lluvias-vientos-y-hasta-posibles-nevadas/",
@@ -1452,30 +2323,6 @@
    "rubros": [
     "clima"
    ]
-  },
-  {
-   "id": "0ca3082876b56556",
-   "titulo": "Aumenta al 65% la probabilidad de caída de nieve en Sonora durante el primer fin de semana de 2027 y Protección Civil pide extremar precauciones en la carretera Agua Prieta–Janos",
-   "url": "https://www.elimparcial.com/son/hermosillo/2026/12/30/aumenta-al-65-la-probabilidad-de-caida-de-nieve-en-sonora-durante-el-primer-fin-de-semana-de-2027-y-proteccion-civil-pide-extremar-precauciones-en-la-carretera-agua-prietajanos/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T02:30:28+00:00",
-   "capturado": "2026-12-30T23:46:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.4789,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/SPUHODNQRJFRZFVPXQDCDGXKYQ.jpg?auth=382764555d4f1e18ab872069e68a84b90d5f679ffabcbed309e72584b0d9813d&smart=true&width=1448&height=1086",
-   "rubros": []
   },
   {
    "id": "323834f8842cea3a",
@@ -2164,6 +3011,33 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/6LQ5QDW5NVAPFBAMADNFQLGU4Q.jpeg?auth=8a14cfc53634d96b86bbbaf072f324a0e9df51d4861086dd54bc068ac119c82c&smart=true&width=1600&height=1200",
    "rubros": [
     "clima"
+   ]
+  },
+  {
+   "id": "0ff9569c9119a7a1",
+   "titulo": "VIDEO.- Viudas de policías de Rosarito cierran el año sin recibir el apoyo que solicitaron al Ayuntamiento",
+   "url": "https://www.uniradioinforma.com/reportajes-especiales/video-viudas-policias-rosarito-cierran-ano-recibir-apoyo-solicitaron-ayuntamiento-n921851",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Playas de Rosarito"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T01:00:00-07:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7242,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
    ]
   },
   {
@@ -3158,6 +4032,33 @@
    ]
   },
   {
+   "id": "39f50bce3f2c0b29",
+   "titulo": "Llaman en Baja California a proteger a seres sintientes ante lluvias y frente frío",
+   "url": "https://www.uniradioinforma.com/sociedad/llaman-baja-california-proteger-seres-sintientes-lluvias-frente-frio-n921772",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2026-12-30",
+   "publicado": "2026-12-30T23:00:00-07:00",
+   "capturado": "2026-12-31T14:29:26+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4783,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
    "id": "cc0c7c39a2de2d11",
    "titulo": "Ordena Gobierno de Ensenada cierre obligatorio de establecimientos con actividades no esenciales ante lluvias intensas",
    "url": "https://www.uniradioinforma.com/gobierno/ordena-gobierno-ensenada-cierre-obligatorio-establecimientos-actividades-esenciales-lluvias-intensas-n922139",
@@ -3239,7 +4140,7 @@
    "delegaciones": [],
    "alcance": "zona",
    "fecha": "2026-12-30",
-   "publicado": "2026-12-30T22:54:45+00:00",
+   "publicado": "2026-12-30T22:54:48+00:00",
    "capturado": "2026-12-30T23:46:43+00:00",
    "figuras": [],
    "postura": {
@@ -5118,6 +6019,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b35c4c497f96.jpg",
    "rubros": [
     "seguridad"
    ]
@@ -5249,6 +6151,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2026/12/6b35c1d67c91f.jpg",
    "rubros": [
     "politica",
     "clima"
@@ -5347,32 +6250,6 @@
    "postura": null,
    "imagen": "https://cdn.kpbs.org/dims4/default/ccd5e25/2147483647/strip/false/crop/1333x1333+334+0/resize/600x600!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2F25%2F3c%2Fbb96bd014f0d8e7d86e35ad4298e%2F010625-session-first-day-fg-cm-06.jpg",
    "rubros": []
-  },
-  {
-   "id": "914e97ce3331839b",
-   "titulo": "“No soy funcionario público”: José Ramón López Beltrán, hijo de AMLO, defiende sus viajes de lujo tras ser captado en Ámsterdam y responde a las críticas por la austeridad de Morena",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/no-soy-funcionario-publico-jose-ramon-lopez-beltran-hijo-de-amlo-defiende-sus-viajes-de-lujo-tras-ser-captado-en-amsterdam-y-responde-a-las-criticas-por-la-austeridad-de-morena/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-30",
-   "publicado": "2026-12-30T19:33:57+00:00",
-   "capturado": "2026-12-30T23:46:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.8225,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/UVHQLJPBKJFYPGTH2UKAC4AZMA.jpg?auth=f4ba1ac47bd178bb462c983c08f7bbe4e7c68c181fa25b12cb6a586048fd16f9&smart=true&width=1200&height=750",
-   "rubros": [
-    "politica"
-   ]
   },
   {
    "id": "f7cd9ee58f788083",
@@ -5541,6 +6418,7 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
+   "imagen": "https://statics.uniradioinforma.com/2023/12/6584e451559d3.jpeg",
    "rubros": [
     "economia"
    ]
@@ -7236,30 +8114,6 @@
    "figuras": [],
    "postura": null,
    "imagen": "https://i0.wp.com/inewsource.org/wp-content/uploads/2026/12/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C683&ssl=1",
-   "rubros": []
-  },
-  {
-   "id": "f5ba58b32c54b436",
-   "titulo": "Secretaría de Marina desplegó un helicóptero de origen ruso en la frontera de Tamaulipas con Estados Unidos para reforzar la vigilancia tras las advertencias de Donald Trump contra los cárteles",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/marina-despliega-helicoptero-de-origen-ruso-en-la-frontera-de-tamaulipas-con-estados-unidos-para-reforzar-la-vigilancia-tras-las-advertencias-de-donald-trump-contra-los-carteles/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2026-12-30",
-   "publicado": "2026-12-30T16:54:36+00:00",
-   "capturado": "2026-12-30T23:46:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5589,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/6K4KESFU2FGEXM7ZZ4GAMGWEPM.jpg?auth=20db5ecdd561940195677f845fa9f218b690e9bd1403d39095e0fc3685cbc0b1&smart=true&width=1200&height=750",
    "rubros": []
   },
   {
