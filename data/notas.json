@@ -1,8 +1,3074 @@
 {
  "esquema": 1,
  "ventana_dias": 30,
- "total": 10811,
+ "total": 10924,
  "notas": [
+  {
+   "id": "bb0b69c276704baa",
+   "titulo": "Severe thunderstorm warning issued for San Diego County",
+   "url": "https://www.kpbs.org/news/public-safety/2027/01/01/severe-thunderstorm-warning-issued-for-san-diego-county",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:42:35+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/84f2ab2/2147483647/strip/false/crop/4284x4284+714+0/resize/600x600!/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2F9b%2Fb7%2Fa84cc47e404683734222cef2af29%2Fimg-3026.jpg",
+   "rubros": []
+  },
+  {
+   "id": "4505bc974ebad906",
+   "titulo": "El “huachicol fiscal”, un tema espinoso",
+   "url": "https://www.elimparcial.com/mexico/2027/01/01/el-huachicol-fiscal-un-tema-espinoso/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:42:05+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.812,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/YV5B75FIONEJTC4IRDHUHW7ZQY.jpg?auth=f66de4af60eed7fad87efef2bfa0de04511dcf8caf373f1509a23118758e5fec&smart=true&width=1600&height=1065",
+   "rubros": []
+  },
+  {
+   "id": "b0dff83598f4e226",
+   "titulo": "Golpea el crimen al sector minero",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/golpea-el-crimen-al-sector-minero/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:41:50+00:00",
+   "capturado": "2026-12-31T23:32:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9288,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/3AD2C5HUTNH7DNW6BLDPKMWNPE.jpg?auth=36da14f5f6a06ea97510016387b5c37e8460adaaedf529131873180f3b67bac1&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "ad88508de19c8a58",
+   "titulo": "Cuba admite que fabricaba drones en instalación bombardeada por Estados Unidos, donde había hasta 30 dispositivos aéreos y alrededor de 50 navales, pero asegura que eran para su defensa y no para atacar territorio estadounidense",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/cuba-admite-que-fabricaba-drones-en-instalacion-bombardeada-por-estados-unidos-donde-habia-hasta-30-dispositivos-aereos-y-alrededor-de-50-navales-pero-asegura-que-eran-para-su-defensa-y-no-para-atacar-territorio-estadounidense/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:40:47+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.618,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/JARCUPVP2FFJRPLALY24WCA3DM.jpg?auth=f1d94c9162f77ded53bdca2199d201816821c408f582c11cac5bb7e469329d43&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "b9177b3249c3317e",
+   "titulo": "SEMAR asegura más de 44 toneladas de cocaína en operaciones marítimas durante 2026",
+   "url": "https://zetatijuana.com/2027/01/semar-asegura-mas-de-44-toneladas-de-cocaina-en-operaciones-maritimas-durante-2026/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:40:41+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5928,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "183e1eabc53cffc7",
+   "titulo": "Muere Arthur Sales a los 24 años tras sufrir un golpe en la cabeza durante un entrenamiento; hace 16 días disputó la final de la Copa Intercontinental ante el PSG",
+   "url": "https://www.elimparcial.com/deporte/2027/01/01/muere-arthur-sales-a-los-24-anos-tras-sufrir-un-golpe-en-la-cabeza-durante-un-entrenamiento-hace-16-dias-disputo-la-final-de-la-copa-intercontinental-ante-el-psg/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:37:41+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6094,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/7AO4JEQ4CFANXGNMNV6VG43X3M.jpg?auth=58ede5db73a36d18799838a1ed2d83d810af1e5aa575fb52ed8b4225690f126f&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "a4424cded32d2d77",
+   "titulo": "Eduin Caz despide el 2026 con reflexión sobre las malas noticias y pide paz para el nuevo año",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/eduin-caz-despide-el-2026-con-reflexion-sobre-las-malas-noticias-y-pide-paz-para-el-nuevo-ano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:37:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4844,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZS55YC4E6ZALXLLYTO4332JJPU.jpeg?auth=097654f3c81b2f2ff6052ed8cc1f66a4c1dce04570554bda5ea238f3b755e6bd&smart=true&width=1344&height=756",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "f2dee294b7e56966",
+   "titulo": "Nacen Lindane y Martha Ailani en las primeras horas de 2027 en Mexicali",
+   "url": "https://www.elimparcial.com/mxl/mexicali/2027/01/01/nacen-lindane-y-martha-ailani-en-las-primeras-horas-de-2027-en-mexicali/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:33:22+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5794,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/SC2AZ5BYJRE63GV55BW5ZRQS7U.jpeg?auth=ed12aa662bba43fa03d2db6806fabded924aea5d07b10a4404013271b5b4fc4a&smart=true&width=1086&height=1448",
+   "rubros": []
+  },
+  {
+   "id": "47fe53d2329761c2",
+   "titulo": "Lluvias, tormentas eléctricas y fuertes vientos marcarán el inicio de año en Tijuana",
+   "url": "https://www.elimparcial.com/tij/tijuana/2027/01/01/lluvias-tormentas-electricas-y-fuertes-vientos-marcaran-el-inicio-de-ano-en-tijuana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:25:37+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4533,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WFWBBIYJL5FLLEJX777DCIN35I.jpg?auth=54b5070301507e5617a63405b51dffcd26d524f8f2993547898b428c5b86c8e4&smart=true&width=1500&height=1000",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "e47c4c13c62cf3e4",
+   "titulo": "Tijuana podría recibir hasta 135 milímetros de lluvia y vientos de 95 km/h",
+   "url": "https://www.elimparcial.com/tij/tijuana/2027/01/01/tijuana-podria-recibir-hasta-135-milimetros-de-lluvia-y-vientos-de-95-kmh/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:23:29+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.682,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FEENN4WK2NEGRFB2XZE5DAYUTE.jpeg?auth=ed62aa481bba7a3be9d17f49b4de12c473a394b200871b6706ca5fcf1c5a9446&smart=true&width=1280&height=720",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "bc11cb7026ee07d4",
+   "titulo": "Salud, trabajo, convivencia familiar y fe están entre los principales propósitos de los hermosillenses para este 2027",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/salud-trabajo-convivencia-familiar-y-fe-estan-entre-los-principales-propositos-de-los-hermosillenses-para-este-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:19:19+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.8288,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/OUOYZWXR75ARNITWRMPBT4PHUM.jpg?auth=dd401fbc1edcf4d28b2f00fa703611eaabaa5b14ce9621a5fe765ecc11ab108b&smart=true&width=1672&height=941",
+   "rubros": []
+  },
+  {
+   "id": "3a6ed352794c61c5",
+   "titulo": "Bomberos y policías auxilian a mujer en labor de parto tras falla mecánica en Valle de Mexicali",
+   "url": "https://www.elimparcial.com/mxl/policiaca/2027/01/01/bomberos-y-policias-auxilian-a-mujer-en-labor-de-parto-tras-falla-mecanica-en-valle-de-mexicali/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:12:44+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6538,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/LPT7WFDPI5HWDJ3M7QGDUI3RTQ.jpeg?auth=fbac1b2f73eaec1388da24f8389835e2cfbbbfc49198e6269e3507dcb23a0555&smart=true&width=1200&height=1600",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "c9e0f192299ba2a9",
+   "titulo": "Long Beach Mom's Murder: Boyfriend Caught at Border",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUtWdDhTS3dDVHh6aE1vajNoY3VyZzNRTnhYZEtzSTdST2ZsZlFFT3FPRC1xal9oOGViajhzNDlzanNfUzJqd1hWRmdaOEVXVDcwWTZSZ3lEUGhLWWxiU3J0OXdvM2d6YkdSTVBHZFJpZ1UtRkFUVjJtZzZoY3F0cGIxbFBjOEhhbGpFd3o1b0s4eTYwd0xfcDN0cWxpd2U1VXhfam1iVlEtNU5uV3ctc29VYjc?oc=5",
+   "dominio": "hoodline.com",
+   "fuente": "gn-8a489297fa14",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:10:54+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "3ffc9406ac4ac683",
+   "titulo": "Sonora registra 3,509 casos de dengue y cinco muertes en 2026, con Hermosillo como el municipio más afectado",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/sonora-registra-3509-casos-de-dengue-y-cinco-muertes-en-2026-con-hermosillo-como-el-municipio-mas-afectado/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:10:13+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4766,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/YETRN4645NEVPKSDKT3Z2WCSQQ.png?auth=92b01bd5fb3d4723fcb546dcd9f31ba624caaee302a6622c8cc7924536c8fe8d&smart=true&width=1515&height=1001",
+   "rubros": []
+  },
+  {
+   "id": "d14e6dfde6f85d51",
+   "titulo": "Sonora registró un crecimiento económico desigual en 2026: repuntaron las exportaciones, pero el campo, la construcción y el comercio enfrentaron desafíos",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/la-economia-de-sonora-muestra-senales-de-recuperacion-pero-persisten-retos-en-sectores-productivos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:09:56+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6706,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/EKZAHFVK3ZA7RJQI7CAIGYQ66Q.jpg?auth=2c8ce07ee69db1ad54c0d2e1776831a781cc30bb0cde49956100d81e760095ab&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "c65d22a3712f3a7d",
+   "titulo": "Instalan tianguis navideño en Cuernavaca; regresará el 3 de enero por Día de Reyes",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlJJU3ZnM0gwNy1xRHVZcTNFZEE5MWllUy11cUxadkpkSEhmejNzZ3h4VUVGQkY4MnU5ZW1MdU93bHJMcmlZbTdPbURVak40cER3eFRmNVlhV3V1dXlQQThjdHExR1poalhKbzlmZllrMDRQNzBhV1A4VTU3U0dGRHJBVThJUk9fNzFUNVJKZGt0QlFwQmdYQ2MyT1pXb3V0alQ0OWlCUm1mY2dDcXo1V2w2Y9IBuAFBVV95cUxQUlJMaUNOV2taOXYzN3BXREtNYjh5YlphcEJwelNtT2JTRUpDYnp0VzZRR2xzY0c1b1pPMmhmMXNJX3ExWGJBcUltNE5YaXptdjJibER6Vlo4dzR6RlE0YXJTcWk4OHJ0NUstZWxLZGZGMzZsUEJxMERCZnptVlhSMGpIMzRqMzZHQkl4eXhjbzM1Z2FTRnJLY2lmTmluY3hMUlVKMlFlQjBQZkQ3d1ZQZjRCdEhNR1dy?oc=5",
+   "dominio": "diariodemorelos.com",
+   "fuente": "gn-82f33712a155",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:07:24+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5739,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "5f1b0907d38b9697",
+   "titulo": "Panaderías de Hermosillo ganan terreno frente a grandes cadenas y reportan aumentos de hasta 30% en ventas decembrinas",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/panaderias-de-hermosillo-ganan-terreno-frente-a-grandes-cadenas-y-reportan-aumentos-de-hasta-30-en-ventas-decembrinas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:06:12+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5566,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NUUTIARJ5ZBL5MT24TRK5KY724.jpg?auth=eddbcdb1d7919c865edb9e80370e9c0190d275a1da18010dde3587058dcbb0eb&smart=true&width=1280&height=960",
+   "rubros": []
+  },
+  {
+   "id": "cc2ad4259353a79c",
+   "titulo": "Baja California arranca 2027 con tres nacimientos",
+   "url": "https://zetatijuana.com/2027/01/baja-california-arranca-2027-con-tres-nacimientos/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T19:02:16+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6902,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "3d689715e9f901c4",
+   "titulo": "Habilitan dos refugios temporales en Ensenada ante intensificación de lluvias",
+   "url": "https://zetatijuana.com/2027/01/habilitan-dos-refugios-temporales-en-ensenada-ante-intensificacion-de-lluvias/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:56:45+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.58,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "56d6ab836e7368e3",
+   "titulo": "Los Oscar 2027 ya tienen fecha: ¿cuándo serán y quién conducirá la ceremonia?",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/los-oscar-2027-ya-tienen-fecha-cuando-seran-y-quien-conducira-la-ceremonia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:54:22+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7517,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/73TAH6CTK5F57DRVQG6ACSCXUA.jpg?auth=197bef287a687aa61eed1710df7a05971278c80404a0e0f439a4230fbfe7855d&smart=true&width=1920&height=1080",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "0b608149d1c79e78",
+   "titulo": "Familias sonorenses encuentran sustento en la venta de leña en Hermosillo, con precios de entre 100 y 150 pesos por bulto",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/familias-sonorenses-encuentran-sustento-en-la-venta-de-lena-en-hermosillo-con-precios-de-entre-100-y-150-pesos-por-bulto/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:54:17+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6537,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/XGJ7NM3NQ5ACVDZBNIQVNUF5QQ.jpg?auth=81d585602234a22f097f3b509336216a3332d9c2094e0af627ad1a1ed9a46e4c&smart=true&width=1200&height=750",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "d5610d81810c896c",
+   "titulo": "63 Packages of Meth Hidden in Trailer Seized at San Ysidro Port of Entry",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFNDVVNPYXMtLWFiUjBJQngtUFRENUxkbDNuQmlsUUtRVFVUTXlQeHg3RlMxOXE4NkpPbGt2c1VRSHE1ZGl0bDQ4dzJSb3R6N2ZHcG85LWJiSEdqZ3BYMHJsS2hwa2FnOTNaczBra0JQTlRsSG1qamYyYkJuNlVhajItSndmekJYRVlvZ1g2OWRiZkxpc0JxLVlKQlBxSnVpUVRNT1hrWUhyMzhnOHc?oc=5",
+   "dominio": "sandiegored.com",
+   "fuente": "gn-dc1580cd9943",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:50:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "38e57335e983d144",
+   "titulo": "Lotería Nacional prepara sorteo de 54 millones de pesos para el Día de Reyes tras registrar varios premios en Sonora",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/loteria-nacional-prepara-sorteo-de-54-millones-de-pesos-para-el-dia-de-reyes-tras-registrar-varios-premios-en-sonora/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:49:07+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5296,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/EJGJXNFN25H7XKL5K3SNBUNWSY.jpg?auth=d4c0b88b0d366abb6162eb242203754c22828822766ab896c7801e0d160fda16&smart=true&width=4608&height=2592",
+   "rubros": []
+  },
+  {
+   "id": "711895400d339212",
+   "titulo": "GAESA bajo la lupa: la familia de la general cubana y la pista de México",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjVCSXNKZ0dLRUlXeUlWTWJPOFRpVGFVdjFfOTd2LUJCN2FPWkNYX3pJNnZaeHlaWkpJY3BtZFBqZEkxbEFpT2x3MGpySXVlYS1HaDVhYmZrQTRWN3VGU2dUckRHaVlFU0ktRUk2el9vSlZ4TkU4UnQwakk2M2hSOElGQWJEOHh0dTFreXAyMklxUDVtSDYwNTB2aVlxZDBlTVRhTTM0SHVuZw?oc=5",
+   "dominio": "unomasuno.com.mx",
+   "fuente": "gn-2e78384f67ad",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:47:41+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6598,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "55ddc2ceb2f32a4b",
+   "titulo": "Yatzil, nacida en el IMSS de Iztacalco, es la primera bebé de México en 2027",
+   "url": "https://zetatijuana.com/2027/01/yatzil-nacida-en-el-imss-de-iztacalco-es-la-primera-bebe-de-mexico-en-2027/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:47:11+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5973,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "960c1ef910a8087d",
+   "titulo": "INE inicia 2027 sin presidenta definitiva tras la renuncia de Guadalupe Taddei y aumenta la incertidumbre sobre quién dirigirá el organismo durante las elecciones del 6 de junio",
+   "url": "https://www.elimparcial.com/mexico/2027/01/01/ine-inicia-2027-sin-presidenta-definitiva-tras-la-renuncia-de-guadalupe-taddei-y-aumenta-la-incertidumbre-sobre-quien-dirigira-el-organismo-durante-las-elecciones-del-6-de-junio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:37:50+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8832,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FHYT7762HRAQTJRHVWH3LVGKEU.jpg?auth=b772ac14e026dc180fd0f99c902138d9e0a24571644503e72df8a2531f92d7b9&smart=true&width=1200&height=750",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "b0543116eadcfae3",
+   "titulo": "Colombia inicia 2027 con un atentado atribuido al ELN en Pamplona que deja dos civiles muertos y pone a prueba la estrategia de seguridad del gobierno de Abelardo de la Espriella",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/colombia-inicia-2027-con-un-atentado-atribuido-al-eln-en-pamplona-que-deja-dos-civiles-muertos-y-pone-a-prueba-la-estrategia-de-seguridad-del-gobierno-de-abelardo-de-la-espriella/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:37:38+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8175,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/47ZMZ3I65VCY7I3GFF2BSBITNM.jpg?auth=3a124da731ca9140ae8ed151082ea1f10fa48b7dde14d1bb2af11ce5934338d2&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "5c68e4f0f3180d95",
+   "titulo": "Trump cree que la familia Castro abandonará Cuba y Raúl Castro rompe el silencio tras el ataque de Estados Unidos con un llamado a la unidad",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/trump-cree-que-la-familia-castro-abandonara-cuba-y-raul-castro-rompe-el-silencio-tras-el-ataque-de-estados-unidos-con-un-llamado-a-la-unidad/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:37:24+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.566,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/SJQZRD3MGFGEVJYWKYR3LN7HGA.jpg?auth=083a557036f9abbe65b67380a5fb95110c0ea05eff671b7334c170ddc67c3e15&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "cc038b423676f1ea",
+   "titulo": "Tras más de un siglo sin modificaciones, a partir del 1 de enero de 2027 deberá aplicarse el primer recorte de dos horas a la jornada laboral de 40 horas en México y restándole 2 horas al inicio de cada año manteniendo intactos el sueldo, las vacaciones y las prestaciones, aunque no impone dos días de descanso obligatorios",
+   "url": "https://www.elimparcial.com/dinero/2026/12/30/tras-mas-de-un-siglo-sin-modificaciones-a-partir-del-1-de-enero-de-2027-debera-aplicarse-el-primer-recorte-de-dos-horas-a-la-jornada-laboral-de-40-horas-en-mexico-y-restandole-2-horas-al-inicio-de-cada-ano-manteniendo-intactos-el-sueldo-las-vacaciones-y-las-prestaciones-aunque-no-impone-dos-dias-de-descanso-obligatorios/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:36:48+00:00",
+   "capturado": "2026-12-30T23:46:43+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7548,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/HWXBRWAYCBGWNNZSTXIUK7FCC4.jpg?auth=229311f04cc5bc1ef61e56d3bb5c9e05590393e95ee3265df08859cae278d682&smart=true&width=1920&height=1200",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "441258ee047a4fae",
+   "titulo": "María José, primera bebé del 2027 en el IMSS Sonora",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/maria-jose-primera-bebe-del-2027-en-el-imss-sonora/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:35:13+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6222,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/6WPDJG6SSNBRPCVBABGJKS36NQ.jpg?auth=bab81b07d002e65e715b31a05694b42ffd6637dc64b4875ecead7a3f8741e2d1&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "47fdac444fcabc70",
+   "titulo": "Endrick sufre una fractura y será operado justo cuando buscaba salir del Real Madrid y el AC Milan pretendía ficharlo",
+   "url": "https://www.elimparcial.com/deporte/2027/01/01/endrick-sufre-una-fractura-y-sera-operado-justo-cuando-buscaba-salir-del-real-madrid-y-el-ac-milan-pretendia-ficharlo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:29:42+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6605,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WGX4JTG62VDNJF3VSAZEPPMEIA.jpg?auth=838cb6fda3a3c25d401b9112be3fa1a5581b63d3fa336f7d63b3ee7380423dda&smart=true&width=1920&height=1080",
+   "rubros": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "bbe3bb926d1572e0",
+   "titulo": "Padre de familia y dos hijos fueron torturados y asesinados en Tecate, Baja California",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnpIUm1vMGxZMi1NMFJmamwydWxnN09GQjVVdUdTbVBDX29DenctR3U1LXg0S2RRSnNXQUFHaEpSY0FlbmdzRi1HYlRXZmRWTzdpTmt5blZpNU5ENnByek9WSnFHVXRaQkhQMFlDaGNyQTE4VV8wakxFeHRkVDBJbDZjLTN5UHZtaWtwbzR4VXhac3Y5NEJra1BHbjRFVU9MdXI5MWgyMll4STMwSzRTa2w3andFc1FMVEVVUA?oc=5",
+   "dominio": "unomasuno.com.mx",
+   "fuente": "gn-2e78384f67ad",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:22:59+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.752,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "e8bca5a2299ade50",
+   "titulo": "Cohete falla en Año Nuevo en Baja California y cae cerca de una familia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUk5ZEhTS2pCalBTeXE0c2F3bFdRVGs1ZUZPelRQS2FReXVUQmVRTXdydWpZeUc5bDRrNHZVMVVuci12UHZXVTZFVjA2SzdhZlVvaW1GUkVJOVFkaF9UTDZ4enRFS3F1aDd5a29acEpGZFVNN3FGUXN5RU0xVG1NMFFRQ1VfTWFxZXdnejNoUi1zTmVrRlM4?oc=5",
+   "dominio": "rcgmedia.mx",
+   "fuente": "gn-cd7df2a85c87",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:12:26+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7717,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": []
+  },
+  {
+   "id": "e2402e77c152531c",
+   "titulo": "MTS: Transit central to economic development in region, even as agency faces financial crossroads",
+   "url": "https://timesofsandiego.com/transportation/2027/01/01/mts-report-transit-economic-development-san-diego/",
+   "dominio": "timesofsandiego.com",
+   "fuente": "timessd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:05:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://i0.wp.com/timesofsandiego.com/wp-content/uploads/2026/02/STOCK-Thomas-Murphy-8.jpg?fit=1024%2C576&ssl=1",
+   "rubros": []
+  },
+  {
+   "id": "2dd46189124e59e2",
+   "titulo": "Subcomandate Moisés se pronuncia contra el «monstruo» del capitalismo",
+   "url": "https://jornadabc.com.mx/02_secundarias/subcomandate-moises-se-pronuncia-contra-el-monstruo-del-capitalismo/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:00:44+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5195,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "3ae87bc6b22aea21",
+   "titulo": "We recaptured 2026 for you — Sacbee journalists revisit their stories from the past year",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QU3ljV2dmY1l5S2xSaWJhMVVUNFpINkQ1UUV6dUNOVzN4eEEzd29qR2w5amZZNWtkNFpaQWNQVlE0NUtSZ0FkemM4RWQ2TkdnMF93eFNQM3JYcEo3OGVLTndZN1pnQdIBZkFVX3lxTE9rM1VZVnl6azBBU0FVTzdkYzQ3ZkMzeTdXNFBqTjdYMUREbUF4WVlucnFMMGF0cmd6MFpBOTdfSWxoTzc4c0hlUTh3TU5NSDU4bmJtUTNrVEpkeUNhRHphbnYtcXR4UQ?oc=5",
+   "dominio": "sacbee.com",
+   "fuente": "gn-83da8e82d7a6",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T18:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "932fa02810e42755",
+   "titulo": "Nace en Ciudad Obregón la primera bebé de 2027 de IMSS Bienestar Sonora",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/nace-en-ciudad-obregon-la-primera-bebe-del-2027-de-imss-bienestar-en-sonora/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:47:58+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4231,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/IC6757MTKZHALNQWGQPG3JU7K4.jpg?auth=5f9255878ebc25ed2b07674c54fdd4b289715c3a3cb5d09415dc85b9379779cf&smart=true&width=1200&height=750",
+   "rubros": []
+  },
+  {
+   "id": "c32cc2f4934bcae6",
+   "titulo": "Tijuana inicia el 2027 con calles vacías y sin filas en la garita",
+   "url": "https://jornadabc.com.mx/02_secundarias/tijuana-inicia-el-2027-con-calles-vacias-y-sin-filas-en-la-garita/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:40:27+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5632,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "78a92b4104a3733c",
+   "titulo": "Boyfriend, 2 women with whom he shares children, charged with murder of a 22-year-old woman he also has child with",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSTZQVC1LVWgxZFNBdG5JR09iOG9ldWowMGgtQ21vRHkxOW8xVnZXWllEdXFQU0YwcURCc1Z5U25lODlzTzlYSUtpY2xmTlBfYjI3MzloZFM5SHVuRERpS0RIeGcwVWFyam04WFlsNnZfZHhUNlB2NG05R1NrMkM3bkl2MHRRTkxNR08wd2VwN1I2YXpnNEpVNjZBUHZVcVc2VDVvWDZhd2dkMlMwdXNRY1lqcnRXdUZLMzE3czhvcnBpbHdvSGFvMjFFQzh3N2ltUGhfSVFySFfSAd4BQVVfeXFMTk9nR1oyUzFmNVc0MmM4M3ZZN19SQkVrN2VUeFRkejIzWWNfQXN2UFZQYW5ONTJRVGFuWlpEb1JaZ2pYdTc2YkY5Tnp5dlRTbVJnTnh5V1p3bkdhWkhaal93WW90Q1R5aExwREEzcVRvdm5DSWNGXzZiTUl4bG5QSVh0WS1SbEItT1dtTFdfUDRIeVMtVWpJNV9hZXRKeFVCc0ZoVElQa3BsRUlocHZZbjBkdG43bnBoM2FCTEpTSlpjZG5HS3U4VTRPVDBhWnoxUjU0Y3lKaUxwM0pzeGJn?oc=5",
+   "dominio": "myfox8.com",
+   "fuente": "gn-f2d3be5e3cef",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:34:03+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "1d7dcb7415fcda10",
+   "titulo": "Lily Phillips demuestra la diferencia entre un orgasmo real y uno fingido en un podcast",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/lily-phillips-demuestra-la-diferencia-entre-un-orgasmo-real-y-uno-fingido-en-un-podcast/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:29:06+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6983,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FWZTDIIRFNDF7E6RO2FKCQ5CFA.jpeg?auth=1b77efa34f16005a17594fcaa0ff0e7057c6b19fc21cee6d105f8df78340f532&smart=true&width=828&height=461",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "3336ebbc885c745f",
+   "titulo": "Mexicali recibirá el Año Nuevo con posibles tormentas eléctricas y vientos fuertes",
+   "url": "https://www.elimparcial.com/mxl/mexicali/2027/01/01/mexicali-recibira-el-ano-nuevo-con-posibles-tormentas-electricas-y-vientos-fuertes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:29:01+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6211,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/OVXQUVSOZ5DIHJVQ7MGRINFR6A.jpg?auth=7ee13189d5033f1c920feea97fccb29f2f4675a83e9dc7da85e01c810a2e24e8&smart=true&width=4495&height=2997",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "e81ec631e876d00b",
+   "titulo": "Muere conductor tras chocar contra poste y palmera en bulevar Lázaro Cárdenas",
+   "url": "https://www.elimparcial.com/mxl/policiaca/2027/01/01/muere-conductor-tras-chocar-contra-poste-y-palmera-en-bulevar-lazaro-cardenas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:24:41+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7071,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/E3KACLV47ZDY3JP5WUB64WURTU.jpeg?auth=abcfc4c155c6c4e177e5db9f01d7ae01f14d727269be963472dff290d6c29e21&smart=true&width=1599&height=1280",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "940810e97d94d199",
+   "titulo": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "url": "https://www.kpbs.org/news/national/2027/01/01/new-years-storm-batters-california-with-more-drenching-rains-and-a-blizzard-in-the-mountains",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:24:12+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/7b69cc7/2147483647/strip/false/crop/5333x5333+1334+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "8695146738135fef",
+   "titulo": "El 2027 debe ser de trabajo y resultados a favor de las familias de Sonora: Toño Astiazarán",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/el-2027-debe-ser-de-trabajo-y-resultados-a-favor-de-las-familias-de-sonora-tono-astiazaran/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:19:44+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5398,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/V4KLKSGFDZDVVNAN2IDGPRMGUI.jpeg?auth=b690abc91088fc5f06ab4d4d2f76f226aba204ff48cd4f1329dd8fe743953f6c&smart=true&width=1280&height=960",
+   "rubros": []
+  },
+  {
+   "id": "a2c2f094d90c2c3c",
+   "titulo": "Hombre Muere Durante Incendio en una Vivienda en San Nicolás, Nuevo León",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX2xoLWxUbUNpOTBvaWstNTROUDV3SXJmRDBGMmFveS1uT0VVc2c5a1BzNkxqNDNhWjFsNkc3NjRmMXJ0RXRUMzFycnduYTE0TF9UTXhJLWF5QXZfV0M5MDBjcWNXaklHU3dZYTRoRW5vUGk3MUdiSm8wNU1fYmFzQUpUWTk5NGV5allodlhpRVo4Y1BIVmc5d1k2WlhQaGlodkhlWFFsNm9yM3dBTkdfTDdiLTREX2pZd2pOZUk3RkpkNmliTkRV?oc=5",
+   "dominio": "nmas.com.mx",
+   "fuente": "gn-df1d301d141c",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:18:09+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5187,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "b3558edd5a695330",
+   "titulo": "Tijuana amanece con poco tráfico ante llegada de tormenta invernal",
+   "url": "https://www.elimparcial.com/tij/tijuana/2027/01/01/tijuana-amanece-con-poco-trafico-ante-llegada-de-tormenta-invernal/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:16:14+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4575,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/S5DQ6IMCQVHOFDJ34NUNRHZ4YE.jpeg?auth=50c7109c3a578a6bf5963ddee788c66a574077f44c31bfb7a5a104471a859265&smart=true&width=1280&height=853",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "23fd9bf24d0c0742",
+   "titulo": "Bomberos de Hermosillo reciben el 2027 lejos de sus familias y refuerzan sus guardias para proteger a la comunidad ante el riesgo de incendios por pirotecnia",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/bomberos-de-hermosillo-reciben-el-2027-lejos-de-sus-familias-y-refuerzan-sus-guardias-para-proteger-a-la-comunidad-ante-el-riesgo-de-incendios-por-pirotecnia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:10:59+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6002,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/F2WLRWSIS5GWBJPY5C47D44K7A.jpg?auth=646b8d69a806b56b60567614285cb59e899c5782b1d7a9e066eec620a8fbf54f&smart=true&width=4000&height=3000",
+   "rubros": []
+  },
+  {
+   "id": "e30430d2778ea2f0",
+   "titulo": "Tercera tormenta invernal dejará lluvias intensas y nieve en Baja California",
+   "url": "https://www.elimparcial.com/tij/tijuana/2027/01/01/tercera-tormenta-invernal-dejara-lluvias-intensas-y-nieve-en-baja-california/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:02:35+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5421,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4EG4JLLDJZBCPPTRUZCSHVNAB4.jpeg?auth=b18fc5fcb39047d509bd61081f8736079277a3340c11931eb67b8b893f74f657&smart=true&width=1200&height=528",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "c66b9a811a1e575a",
+   "titulo": "Así será la dinámica de estreno de los capítulos de Harry Potter: qué día y a qué hora verlos en México",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/asi-sera-la-dinamica-de-estreno-de-los-capitulos-de-harry-potter-que-dia-y-a-que-hora-verlos-en-mexico/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T17:00:36+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.8493,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4GGXHQC52VH4XEE7ICTZSMJTKY.jpeg?auth=812c2c074aaf6ad1e6b36534c9c7a6c7c6c43bc251f75d8de9dc3bfca0aa9ee2&smart=true&width=1920&height=1080",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "91ed4c146791dd3c",
+   "titulo": "Hermosillo suspende la recolección de basura este 1 de enero, pero habilita cinco centros de transferencia gratuitos de 10:00 a 13:00 horas",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/hermosillo-suspende-la-recoleccion-de-basura-este-1-de-enero-pero-habilita-cinco-centros-de-transferencia-gratuitos-de-1000-a-1300-horas/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:59:46+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7804,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/GGVAIXMK6BEKZPBINAIOWA2E3Y.jpg?auth=4fbbb1c69363a4ebddd0aa2e8b6f77be0cd638fe4258f52878b2200fad784cd2&smart=true&width=6000&height=4000",
+   "rubros": []
+  },
+  {
+   "id": "5e9e6e90d56f4fa5",
+   "titulo": "Mujer halló maniatados y asesinados a sus hijos y a su exesposo en pleno Año Nuevo, en Tecate",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTQtV1U2bjdPMnMwUk5Ya0hjWGRoSzN2R3B2VmVqaFFiZ2hjSlNzUnVRTURVa3NUYVV3eVpzczRVWFJoUmJRcVBRdW50eUMxeGhfd0tQWVI5dk9YOWlJUWNSWlZPWEJJSnpWT3dWR1Z1Ry1OZlBmMldlSUtUNHh0TlpXVEFZeThnZGxqV0RnWU5JX1ZCMnhwMnV0NUNSbjJVaG15akwwc1IxVmhyQzhtRFhKalBqaThjeVhwNFE4OEFDMnVRNF82c3lldEhUbXZk0gHrAUFVX3lxTE53MlpZd0JNSnZZRnc2b0d0UWF1LUkxRGxwMmM3Q0dQTllBYlpRVDZXVWdSVzdsVHZ6ekFIT2gxaDZGTzV2RFpqMXpMUWFjU0ZhWXEyT2hBNVlDc2JqMkpTbnpaQWluX1JPcVY3eXUwMWN4R1hDWlJHNzBOWlJzOEVEUDhaTkhWb0tDckRBendDcnNZS2FMX25HN05pVW9EVE1oZWNLbzRHdTRGNnpwbTFsZlZBbEN1cWxmUWJhc1lGMWZGVHd3cFN2TjNObVlvclRnamV4TnBiVlpBaWxGMVpzNGRoRkhFMTBNcDg?oc=5",
+   "dominio": "infobae.com",
+   "fuente": "gn-250e3d3bf1ff",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:52:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8392,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "00601a29645d4223",
+   "titulo": "Lluvias muy fuertes a intensas este viernes en la costa de Baja California por la tercera tormenta invernal",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbXVWOFpzQWxDeHNnT2RVRGotbDZDVGZ3ZEs5akZQM05JUWhsZ3RGajNSMHZoM3BqeHQxeVZJQmtJejN0V0d0TXM5ZHUzRk5OMUdXRDdycktwOGlZSzRqelFtM1RZbVhZTFppSzg0VVc5WkFuOXhBTEszUUtvTHdQQUxJdU9USGFsSUU3RkNOaTFlaTBHOGVpSVpOTU9QazVkSnRhRFRoUmpDakVOaXNjZVJyb3RfeHVVRTFpT2pzMEpGN0ZXdW1CVkpCbU5rNjFZYzFrdTZ0NkFfaFRUN3BXcEVEaXQ?oc=5",
+   "dominio": "periodismonegro.mx",
+   "fuente": "gn-daac788a7e24",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:48:25+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4488,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "de9c524b804761be",
+   "titulo": "La Torre, el Caballero de Oros y La Rueda de la Fortuna: las cartas que Cellegrini le sacó a Unicornio Negro meses antes de su muerte, ¿fueron un presagio?",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/la-torre-el-caballero-de-oros-y-la-rueda-de-la-fortuna-las-cartas-que-cellegrini-le-saco-a-unicornio-negro-meses-antes-de-su-muerte-fueron-un-presagio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:38:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.678,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/ZPLGSUGYXZHIZLSAEYBQO4ZWPY.jpeg?auth=78b6beb849370e5b7bed72f3c1f3ea124678007e48c830c58c7e16ef9bdda401&smart=true&width=1344&height=756",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "0d82ab2d91ef33d2",
+   "titulo": "Hombre muere tras incendio en cuarto de renta en San Nicolás; investigan posible causa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmh5di1vZDFMLXpiS0RXd1EySTlMTmNMdFlVZFZNOE9HNFBDQldmMkVfZXdyOGtyczRabkdoMWRZa2ljTzZ5a3JucE5mbXlMN0VUSzViekJXcWx4b2xpMHZzUU1WN1VrUlgxOVFVOUNZbU9DcjRCVmdnT0tTQ0Z1cE1venRyQS1pb3p5aFdLOXlzYTY5QW5Mb05pbk5tZFRF0gGgAUFVX3lxTE84RlNpN2tEUVotMkw3cGctTmd2ZURPR2ZuMnotU0ZELVBrdHBqbV9lczVGbDdzMzFteVhtT2pvNVZiaFhCQ3E5Q25aclVnMndIQi16VnNMd3l2bnRBT3haS2Q4b1pYU1g4OHVoVEN6VnNRdDdRekJaVkxsOHRGYXN1ZThEZ1hTU2lvY2IwME53YW9QNGZVeW5yV3hzd05YMkI?oc=5",
+   "dominio": "telediario.mx",
+   "fuente": "gn-4d223ab78d51",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:28:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4705,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "79a7d106c604f20b",
+   "titulo": "Dólar hoy, 1 de enero de 2027, sube frente al peso mexicano y arranca el año fortalecido: así cotiza el tipo de cambio este viernes",
+   "url": "https://www.elimparcial.com/dinero/2027/01/01/dolar-hoy-1-de-enero-de-2027-sube-frente-al-peso-mexicano-y-arranca-el-ano-fortalecido-asi-cotiza-el-tipo-de-cambio-este-viernes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:24:11+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6549,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FANVAKRVQVDRZL5RK7NKLVEGKY.jpg?auth=6b3e7b69ea3bb83077859dc1c6363472be7732b784b60e330729e1bf1c76aa82&smart=true&width=1200&height=750",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "d587cce37342fc15",
+   "titulo": "Economía de Sonora se recupera impulsada por el agro, la construcción y el comercio",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/economia-de-sonora-se-recupera-impulsada-por-el-agro-la-construccion-y-el-comercio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:21:54+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.6564,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/LWPJCQSMTNARZM3F3IVT7FZFEY.jpg?auth=7201c23e00e37f7cb593cda2ba97ea39907c8788fb1513e28a9ba3ab1710815c&smart=true&width=1672&height=941",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "1e7cb3ae4e6001c9",
+   "titulo": "Gobernador Alfonso Durazo destaca avances de Sonora en 2026 y refrenda su compromiso con el bienestar en 2027",
+   "url": "https://www.elimparcial.com/son/sonora/2027/01/01/gobernador-alfonso-durazo-destaca-avances-de-sonora-en-2026-y-refrenda-su-compromiso-con-el-bienestar-en-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:21:42+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.5928,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/VDXZ627SYZFANDKHIUBUOPOLFA.jpg?auth=31bc43b59993450ef942b4da7cd8e05b732eeef0c59f3f9a90f65d2b0c669584&smart=true&width=1280&height=853",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "081623b1d21ca2f7",
+   "titulo": "Hermosillo tendrá hasta 90% de probabilidad de lluvia este sábado 2 de enero",
+   "url": "https://www.elimparcial.com/son/hermosillo/2027/01/01/hermosillo-tendra-hasta-90-de-probabilidad-de-lluvia-este-2-de-enero/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:21:08+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7415,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FSLAA3QU4ZC3FC6BBHENQ25M2I.jpeg?auth=14037dd5fda93e347c937d9d41a99c1857cde17ba6299cc3487258549fb3b5a5&smart=true&width=1600&height=960",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "11370922d1058145",
+   "titulo": "Horóscopos 2027 según el Tarot: ¿qué le espera a cada signo del zodiaco este año?",
+   "url": "https://www.elimparcial.com/espectaculos/2027/01/01/horoscopos-2027-segun-el-tarot-que-le-espera-a-cada-signo-del-zodiaco-este-ano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:18:58+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7956,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/MRCMK5CSBZDERPTZHAEUYG7G4E.png?auth=88fdadab92afed4f9ded98aa48f716161160132ad1f0102d5364e9a996601c94&smart=true&width=1536&height=1024",
+   "rubros": [
+    "espectaculos"
+   ]
+  },
+  {
+   "id": "f03de29c487c4756",
+   "titulo": "Mientras en México el salario mínimo sube a 348.12 pesos diarios a partir del 1 de enero de 2027 tras la confirmación de Claudia Sheinbaum, en Estados Unidos figuras demócratas ya proponen llevar el pago federal a 500.50 pesos por hora rumbo a 2028",
+   "url": "https://www.elimparcial.com/dinero/2026/12/31/mientras-en-mexico-el-salario-minimo-sube-a-34812-pesos-diarios-a-partir-del-1-de-enero-de-2027-tras-la-confirmacion-de-claudia-sheinbaum-en-estados-unidos-figuras-democratas-ya-proponen-llevar-el-pago-federal-a-50050-pesos-por-hora-rumbo-a-2028/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:11:00+00:00",
+   "capturado": "2026-12-31T23:32:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6645,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/FZYGLAT3XFFX5JNOXJIQEMZ63Y.jpg?auth=48ac5eb9418a832095d31c7b1d7e77be0252ac653005fea91274c82ea5509788&smart=true&width=1920&height=1080",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "fac336ed645757f0",
+   "titulo": "Aprueba Cabildo de Tijuana condonación de multas y recargos municipales",
+   "url": "https://jornadabc.com.mx/bajacalifornia/aprueba-cabildo-de-tijuana-condonacion-de-multas-y-recargos-municipales/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:06:50+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5236,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "7ee886919a15d231",
+   "titulo": "Asesinan a balazos a un hombre en la colonia Lagunitas antes de Año Nuevo",
+   "url": "https://www.elimparcial.com/tij/policiaca/2027/01/01/asesinan-a-balazos-a-un-hombre-en-la-colonia-lagunitas-antes-de-ano-nuevo/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [
+    "San Antonio de los Buenos"
+   ],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:06:23+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.582,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4E6ZZGRSRJDRVAAT66YYLYINL4.jpeg?auth=12f9e0a434836448e0a51fa529ced814eca3db4635c7833fa17fc133b8005b55&smart=true&width=1280&height=853",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "e96692bda4d30321",
+   "titulo": "These new California laws take effect Jan. 1",
+   "url": "https://timesofsandiego.com/politics/2027/01/01/new-california-laws-jan-1/",
+   "dominio": "timesofsandiego.com",
+   "fuente": "timessd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://i0.wp.com/timesofsandiego.com/wp-content/uploads/2027/01/010625-Session-First-Day-FG-CM-06.jpg?fit=1024%2C683&ssl=1",
+   "rubros_categoria": [
+    "politica"
+   ],
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "5117100fe09fb64a",
+   "titulo": "Arizona Concours d’Elegance 2027: una exhibición de autos clásicos y de colección en Scottsdale",
+   "url": "https://www.elimparcial.com/son/arizona/2027/01/01/arizona-concours-delegance-2027-una-exhibicion-de-autos-clasicos-y-de-coleccion-en-scottsdale/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T16:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.6783,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/AP37YI44YBAD3MOW4C7RXDDFUQ.jpg?auth=efdfd4c34e996911d8fc5ec4e3868104dafcff84fe1abd0f31ebe52c674248fa&smart=true&width=1080&height=1350",
+   "rubros": []
+  },
+  {
+   "id": "b7b2bc37f3aa2e88",
+   "titulo": "Pensión IMSS enero 2027: ¿cuándo depositan el primer pago del año a los pensionados?",
+   "url": "https://jornadabc.com.mx/02_secundarias/pension-imss-enero-2027-cuando-depositan-el-primer-pago-del-ano-a-los-pensionados/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:59:45+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7901,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "3b1eeb26203186a6",
+   "titulo": "GNP Seguros confirma incidente de seguridad y suspende temporalmente algunos servicios digitales",
+   "url": "https://jornadabc.com.mx/principales/gnp-seguros-confirma-incidente-de-seguridad-y-suspende-temporalmente-algunos-servicios-digitales/",
+   "dominio": "jornadabc.com.mx",
+   "fuente": "jornadabc",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:51:38+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4896,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "e6988e37c9186971",
+   "titulo": "Muere hombre de 58 años en incendio de vivienda en San Nicolás, NL",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzRaOThBQVd5dG9nSnhscnItYnZsZE9jSjAzN0VjaG0tNDR6U1pvTG1LSHE1dHpzdVZTR29Qd0MwTUlBbDI3RHo4YVhpQUVIeXdrM096SVRuWTYzcUxxMFo5TFFxLU0zLXZlRG5OY2luZEJsU1loa0gtVHZvWmZmaXZGOTZZQVZGeFNMX2Z0Q1VtYjDSAZMBQVVfeXFMTmM0Wjk4QUFXeXRvZ0p4bHJyLWJ2bGRPY0owMzdFY2htLTQ0elNab0xtS0hxNXR6c3VWU0dvUHdDME1JQWwyN0R6OGFYaUFFSHl3azNPeklUblk2M3FMcTBaOUxRcS1NMy12ZURuTmNpbmRCbFNZaGtILVR2b1pmZml2Rjk2WUFWRnhTTF9mdENVbWIw?oc=5",
+   "dominio": "amp.milenio.com",
+   "fuente": "gn-168efcf455f8",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:48:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5591,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "fa55b3b1417b37b5",
+   "titulo": "Provoca aparatoso choque al dar vuelta sin precaución en la Vicente Guerrero",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVBnOG1iZ2xFZU95ZkdTdUtPWlM1RU1xX09ZeUtqSXlyOWVxVlZ2eGNmbDN4N2RncFZxUTdQMXlSSjFJaGpyNTF3VVpDQ1hqc3ZCXzJBejBWamVPX29HWGQzeFlwUGRQaVRLSTI5ZUliMUNrZ0JONGdpUmNQZk1CRmlWSFoxNjRtRGFKVlhPNWUxTVJiSEZj?oc=5",
+   "dominio": "zocalo.com.mx",
+   "fuente": "gn-1b0999eb8d50",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:39:32+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7701,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "4758f8fb498eaf47",
+   "titulo": "Buenos deseos para 2027",
+   "url": "https://www.elimparcial.com/tij/columnas/2027/01/01/buenos-deseos-para-2027/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:31:41+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5063,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "bd88201afa61e6aa",
+   "titulo": "Claudia Sheinbaum ordenó reforzar la seguridad en Mazatlán con 3 mil 100 elementos del Ejército y la Guardia Nacional, incluidos 100 integrantes del Cuerpo de Fuerzas Especiales conocidos como “Murciélagos, para contener la crisis de seguridad después de que reportes locales documentaran hasta 25 homicidios en menos de 48 horas, incluidos ataques contra familias y menores",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/claudia-sheinbaum-ordeno-reforzar-la-seguridad-en-mazatlan-con-3-mil-100-elementos-del-ejercito-y-la-guardia-nacional-incluidos-100-integrantes-del-cuerpo-de-fuerzas-especiales-conocidos-como-murcielagos-para-contener-la-crisis-de-seguridad-despues-de-que-reportes-locales-documentaran-hasta-25-homicidios-en-menos-de-48-horas-incluidos-ataques-contra-familias-y-menores/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T15:06:03+00:00",
+   "capturado": "2026-12-31T23:32:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6345,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/COVOCN3MEZAOJFCZYTTPFSMKBA.jpg?auth=b8651c9e20fced0c27adf74e7721b1334fcf4de67a0b77847d3f8c2e3255a8fe&smart=true&width=1920&height=1200",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "2b93f46b3ad5e1f7",
+   "titulo": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "url": "https://www.kpbs.org/news/arts-culture/2027/01/01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:44:40+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/16c6bce/2147483647/strip/false/crop/3333x3333+834+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
+   "rubros": []
+  },
+  {
+   "id": "82f242c34b11ae11",
+   "titulo": "Asciende a 12.8 MDP multas por faltas de Aseo Público en 2026",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/asciende-a-12-8-mdp-multas-por-faltas-de-aseo-publico-en-2026-33793190",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:41:14+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4798,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "c73db5f86073f2f5",
+   "titulo": "Inicia año Lago Mead con su nivel más bajo de un 1 de enero de los últimos 10 años",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/inicia-ano-lago-mead-con-su-nivel-mas-bajo-de-un-1-de-enero-de-los-ultimos-10-anos-33792804",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:37:51+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.9467,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "fa05e1ea1e46b336",
+   "titulo": "Cohete impactó el pómulo de una menor de edad en Valle de Puebla",
+   "url": "https://oem.com.mx/lavozdelafrontera/policiaca/cohete-impacto-el-pomulo-de-una-menor-de-edad-en-valle-de-puebla-33792851",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:31:40+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6896,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "2159bbf5e5be67cd",
+   "titulo": "Piden a habitantes de zonas de riesgo en Ensenada acudir a refugios antes de las lluvias",
+   "url": "https://oem.com.mx/elsoldetijuana/local/pide-evacuar-zonas-de-riesgo-antes-de-que-se-intensifiquen-las-lluvias-en-ensenada-33793081",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:29:27+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5499,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "46972633fd5cb0a8",
+   "titulo": "Muere hombre en incendio en cuarto de renta en San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzRrbUxuUkRHNXlWQWstVTdnbzhmN0xGVGdjdThzeTFLOHAyUHJ4UnNEa2NJaGgwMFh0OEdXd2RUYjc0UkZoOTV6TWJXX3RGZGZ6ckFCT2NTeDB4Y2hXeDBVei15VDNzc01aOGFsdWVQZkw3VlR4eFhTWjhLMzhqV2pLZFgyRzRveEtZX3ZZY00yaWdpSW1JTkhucmpDTExFUVJHbjJNWdIBrAFBVV95cUxNYklUMkZUV0w3N2NmSDNtRlpEcEl5QUR6SzdtU2ZQT0JGdDRCZzJMb2VVTkVHZmYtcEJ6UnBlU3hZR0F5RWFtU2F2cjZsNmVYWHJwRk5OZ0tnMm81Ukp5UXNSWnlIVTNpbDlKSHVEX3ZDVW5pVGtZcUc2cFRSeXg4MHQwdmQ5OXRPSEtxd1U5OXdjRlhaNmxyaXlwZV9xVEt3bkVjU0FuYkRVMzBG?oc=5",
+   "dominio": "posta.com.mx",
+   "fuente": "gn-ee5cb549cf29",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:23:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5448,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "a7b0b6f0bb25cf8d",
+   "titulo": "Worst of winter storm expected to hit San Diego Friday with some areas already flooding",
+   "url": "https://timesofsandiego.com/community/2027/01/01/winter-storm-san-diego-friday-rainfall-flooding/",
+   "dominio": "timesofsandiego.com",
+   "fuente": "timessd",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:15:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://i0.wp.com/timesofsandiego.com/wp-content/uploads/2019/12/Screen-Shot-2019-12-26-at-8.46.37-PM.png?fit=1024%2C572&ssl=1",
+   "rubros_categoria": [
+    "clima"
+   ],
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "8d889490c05dac47",
+   "titulo": "El mundo recibe el 2027 con espectaculares fuegos artificiales",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/el-mundo-recibe-el-2027-con-espectaculares-fuegos-artificiales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:05:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.7104,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/CAEOYLV2WVAV7J3RXYI2H4Y3TA.JPG?auth=668e2a9c1a7c718637e7cb62825f1eacd12c1010652b80d84d887d04828c09b9&smart=true&width=5500&height=3666",
+   "rubros": []
+  },
+  {
+   "id": "031b9e374cd9f5da",
+   "titulo": "Sismo de magnitud 3.8 sacude la zona sureste de San Felipe, Baja California",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbG53SkZJZnRoblY1SkVVMkNpQV9PLXdtU0h3Y0tmWVdnYi1GZ1lzb1pQX0Z5eTFPOUY1Zld4OWRSbnVyMUprY2VEM2xvZnVtbFVfaHBIR19SWXpiS251VVpSX25QWFk0TGFZQnhmY2gybU5nLUNFUzg2Rmc3dGRrR3hjbWg4aWlzeGR1VWx2NGRFUVRMVENmMXNFcG55XzBoVk1ycjdyVEdSSEdUMHROVWhvS2h5SUZqNDBDaHZ4TS1IVWVVRnM3Rw?oc=5",
+   "dominio": "heraldodemexico.com.mx",
+   "fuente": "gn-507c32aa93b3",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Felipe"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T14:03:42+00:00",
+   "capturado": "2026-09-16T18:29:15+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4927,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanfelipe",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "823352f1ad594585",
+   "titulo": "Multarán con hasta 25 UMAs (2 mil 932 pesos) a todas las camionetas que continúen aplicando esta práctica tan común en las carreteras federales",
+   "url": "https://www.elimparcial.com/mexico/2026/12/30/multaran-con-hasta-25-umas-2-mil-932-pesos-a-todas-las-camionetas-que-continuen-aplicando-esta-practica-tan-comun-en-las-carreteras-federales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:59:33+00:00",
+   "capturado": "2026-10-21T17:12:17+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6094,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/RHHSYPL24ZBANI4W37OUGTX6VY.jpg?auth=be5a6b878bf46a2597ee087798c278ecfb360863bf199102cbc437c8c3dc3b93&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "be9e907c828edb03",
+   "titulo": "La SEP cambió el calendario escolar frente al ciclo anterior para que los alumnos de educación básica de todo México regresen a clases no hasta la segunda semana de enero, sino el jueves 7 de enero de 2027, ya que eliminó el taller intensivo para docentes",
+   "url": "https://www.elimparcial.com/mexico/2026/12/23/la-sep-cambio-el-calendario-escolar-frente-al-ciclo-anterior-para-que-los-alumnos-de-educacion-basica-de-todo-mexico-regresen-a-clases-no-hasta-la-segunda-semana-de-enero-sino-el-jueves-7-de-enero-de-2027-ya-que-elimino-el-taller-intensivo-para-docentes/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:57:33+00:00",
+   "capturado": "2026-12-23T22:56:09+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6014,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/6PZZMUUBHBDAJHAGP5TPOIVM5M.jpg?auth=95749f369169b6fd715f8934cc7ea92672760d61fc45811c39d0a327eb561854&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "c42431e47bee05fa",
+   "titulo": "Las personas que piden perdón por todo no siempre lo hacen por buena educación, sino por una respuesta de apaciguamiento aprendida para evitar conflictos y buscar aprobación, explica la psicología",
+   "url": "https://www.elimparcial.com/estilos/2026/12/31/las-personas-que-piden-perdon-por-todo-no-siempre-lo-hacen-por-buena-educacion-sino-por-una-respuesta-de-apaciguamiento-aprendida-para-evitar-conflictos-y-buscar-aprobacion-explica-la-psicologia/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:57:06+00:00",
+   "capturado": "2026-12-31T23:32:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.4951,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/7FOK2PIMSRGORBKVS4G4PUIV7E.jpg?auth=d6179ada218f1744666dcb725115c0208b34df969350946d7a459970530179b3&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "ef793f389930384d",
+   "titulo": "Frente Frío 16 lleva lluvias intensas, vientos de 90 km/h y oleaje de hasta 6 metros en BC",
+   "url": "https://oem.com.mx/elsoldetijuana/local/frente-frio-16-lleva-lluvias-intensas-vientos-de-90-km-h-y-oleaje-de-hasta-6-metros-en-bc-33792934",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:55:12+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4653,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "1645da78c30107b3",
+   "titulo": "El año que creciste un poco menos",
+   "url": "https://www.elimparcial.com/columnas/2027/01/01/el-ano-que-creciste-un-poco-menos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:54:28+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4831,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "3b0e008d79ecfed6",
+   "titulo": "Los museos del segundo semestre de 2026",
+   "url": "https://www.elimparcial.com/columnas/2027/01/01/los-museos-del-segundo-semestre-de-2026/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:50:50+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7974,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "0db6db923cbbad6c",
+   "titulo": "¡Un nuevo año!",
+   "url": "https://www.elimparcial.com/columnas/2027/01/01/un-nuevo-ano/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:47:20+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "favorable",
+    "confianza": 0.676,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "d3a0c9490064facf",
+   "titulo": "Madre encuentra asesinados a sus dos hijos y a su exesposo dentro de su casa",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZko4NlE4dlhIenJiek9fTFRtMi1sNzlheFBrb3Q1TExFaTVqakNiUzh2QTdoc28zQXFOYndrQWFZWVJuclFkUjBEVVYzOTBJbTl2ckRQcG5lUWhvd1NWSnNNTmdOaWdDZl9KVF9kWHRmZmhKcVphaUZ5TGRvTzN5WWVad3lmcGRySHlkc2tBN3VPVUFfOGllamRkLXRIUVBXam15Z1ctem9weDhJVnc?oc=5",
+   "dominio": "xeu.mx",
+   "fuente": "gn-00de85ddcd5d",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:47:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6268,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "d1533b9feb6823f5",
+   "titulo": "“Llegó la cuesta de enero”",
+   "url": "https://www.elimparcial.com/columnas/2027/01/01/llego-la-cuesta-de-enero/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:39:44+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.68,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "a140c4c836cf1904",
+   "titulo": "Pronostican lluvias y fuertes vientos para este viernes",
+   "url": "https://oem.com.mx/elsoldetijuana/local/pronostican-lluvias-y-fuertes-vientos-para-este-viernes-33792706",
+   "dominio": "oem.com.mx",
+   "fuente": "soltij",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:34:13+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5877,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "44923d758822309a",
+   "titulo": "Dictadura y gusanos",
+   "url": "https://www.elimparcial.com/columnas/2027/01/01/dictadura-y-gusanos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:33:28+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7041,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "704b416d5a165ca4",
+   "titulo": "Cerro de la Campana",
+   "url": "https://www.elimparcial.com/son/columnas/2027/01/01/cerro-de-la-campana/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T13:27:29+00:00",
+   "capturado": "2026-09-04T15:24:36+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5054,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/T3D4QQN4M5HP5L2GXSSLKIUFQQ.jpg?auth=374576b1d0ae44a2c36e4ce4ddcb3dff7fd99b4b3bd1f16e31867b3ec209d510&smart=true&width=1200&height=630",
+   "rubros": []
+  },
+  {
+   "id": "8f5da34d1c1071b5",
+   "titulo": "CCSPBC pide garantizar la participación ciudadana en decisiones de seguridad pública",
+   "url": "https://www.uniradioinforma.com/sociedad/ccspbc-pide-garantizar-participacion-ciudadana-decisiones-seguridad-publica-n922242",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:44:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5665,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "48cacdf7e7c0e8a0",
+   "titulo": "Exhorta SSPCM a extremar precauciones y evitar riesgos durante los traslados",
+   "url": "https://www.uniradioinforma.com/gobierno/exhorta-sspcm-extremar-precauciones-evitar-riesgos-durante-traslados-n922240",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:42:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5854,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "bf8a8108c6ae0a5c",
+   "titulo": "Vinculan a proceso a hombre por robo con violencia en Chapultepec Alamar",
+   "url": "https://www.uniradioinforma.com/policiaca/vinculan-proceso-hombre-robo-violencia-chapultepec-alamar-n922238",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [
+    "Otay Centenario"
+   ],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:39:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4981,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "5352183d28854837",
+   "titulo": "Presentan 6 ciudadanos intención de competir como candidatos independientes a munícipes: IEEBC",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/presentan-6-ciudadanos-intencion-de-competir-como-candidatos-independientes-a-municipes-ieebc-33791895",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:37:38+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5321,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "fbad84049cbaaeb6",
+   "titulo": "Activa Gobierno de Ensenada Centro de Operaciones de Emergencias por lluvias",
+   "url": "https://www.uniradioinforma.com/gobierno/activa-gobierno-ensenada-centro-operaciones-emergencias-lluvias-n922236",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:35:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.509,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica",
+    "clima"
+   ]
+  },
+  {
+   "id": "7ea0b1147a172992",
+   "titulo": "Habilitan dos refugios temporales en Ensenada ante lluvias intensas",
+   "url": "https://www.uniradioinforma.com/gobierno/habilitan-dos-refugios-temporales-ensenada-lluvias-intensas-n922234",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:34:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6073,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "politica",
+    "clima"
+   ]
+  },
+  {
+   "id": "763542e17601dd54",
+   "titulo": "Rescatan a trabajador que cayó al interior de un silo en Tijuana",
+   "url": "https://www.uniradioinforma.com/sociedad/rescatan-trabajador-cayo-interior-silo-tijuana-n922232",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:32:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5653,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "916783b876f41e63",
+   "titulo": "Celebran el nacimiento de los primeros bebés de 2027 en Baja California",
+   "url": "https://www.uniradioinforma.com/gobierno/celebran-nacimiento-primeros-bebes-2027-baja-california-n922230",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "estatal"
+   ],
+   "delegaciones": [],
+   "alcance": "estatal",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:28:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5509,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2027/01/6b37fea11613e.jpg",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "ee99955353a9124f",
+   "titulo": "Baja California amanece bajo la lluvia y Ensenada prevé olas de hasta 5.5 metros",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHE1VGozWGlLZUNGcTdxX1ZXOVF6cmxnVGJJdDVnSU0tWVVwdTNZR2Y0Rnh0OUdVbXFEUXhfNEdxMkpMQVowbXViRDR4dUZtbGVGaHZoaWVKVlYwZGxoZXN5aFJic1lCYjU3TG5leE1KaV9iVlZEc05RczliQm5nTUpmUGZSRVB1aGpEYzVGQjVCRlBGdldkTW95dzh1WHEwZ3dHUXQ3aDFSN1VoVVhQZzJiMFNUZ0RXRnJZczZ1YzhaUlN0V2o2RWFwQQ?oc=5",
+   "dominio": "debate.com.mx",
+   "fuente": "gn-9ec3d3bd2463",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:22:20+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6548,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "57daebf2ebfba700",
+   "titulo": "Registra Mexicali calidad del aire buena la mañana de este 1 de enero",
+   "url": "https://oem.com.mx/lavozdelafrontera/local/registra-mexicali-calidad-del-aire-buena-la-manana-de-este-1-de-enero-33791882",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:18:28+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4812,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
+  {
+   "id": "ed9f7e34825e2f45",
+   "titulo": "Donald Trump va contra “comunistas” ligados a Cuba y organizaciones vinculadas al gobierno cubano, ordena evaluar sanciones penales",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/donald-trump-va-contra-comunistas-ligados-a-cuba-y-organizaciones-vinculadas-al-gobierno-cubano-ordena-evaluar-sanciones-penales/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:05:49+00:00",
+   "capturado": "2027-01-01T06:48:41+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.484,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/EYUO2TBABZDXNBI5ZW7QNGM4X4.jpg?auth=e57be740efd42d75e6373c8fcf7ac9dab4cc883ab39fa7c6c6c15711e4a12b06&smart=true&width=1200&height=680",
+   "rubros": []
+  },
+  {
+   "id": "5130f8e131ecc241",
+   "titulo": "Por el asesinato de colaboradores de Clara Brugada, detienen al “Z” como presunto autor material del doble homicidio",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/por-el-asesinato-de-colaboradores-de-clara-brugada-detienen-al-z-como-presunto-autor-material-del-doble-homicidio/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:05:15+00:00",
+   "capturado": "2026-12-31T23:32:52+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.621,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/Y4MHWU6LK5DJRDCATZPSIWOGRY.jpg?auth=c28f1b68753fc9fb46db267deee2c6d048f08e42aa7ebd4047747ddf7772db89&smart=true&width=1920&height=1200",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "13a88b31e26b2e36",
+   "titulo": "Donald Trump teme que Cuba ataque su residencia en Miami",
+   "url": "https://www.elimparcial.com/mundo/2026/12/31/donald-trump-teme-que-cuba-ataque-su-residencia-en-miami/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:04:42+00:00",
+   "capturado": "2027-01-01T06:48:41+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5959,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/NZFCKO5YN5EGPPK3HEBZ6HP6YM.jpg?auth=03fbd412de954f3d3895a8a5c5983961b24cba119886bbc8aeea455379826605&smart=true&width=1920&height=1200",
+   "rubros": []
+  },
+  {
+   "id": "e9fc8e92fe41ce54",
+   "titulo": "Hacienda deja en 0% el estímulo fiscal del IEPS a gasolinas Magna y Premium del 1 al 8 de enero de 2027; el diésel baja su apoyo a 33.95% y registra la mayor alza en cuota efectiva frente a los precios de cierre de 2026 y la actualización anual",
+   "url": "https://www.elimparcial.com/mexico/2026/12/31/hacienda-deja-en-0-el-estimulo-fiscal-del-ieps-a-gasolinas-magna-y-premium-del-1-al-8-de-enero-de-2027-el-diesel-baja-su-apoyo-a-3395-y-registra-la-mayor-alza-en-cuota-efectiva-frente-a-los-precios-de-cierre-de-2026-y-la-actualizacion-anual/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:04:07+00:00",
+   "capturado": "2027-01-01T06:48:41+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5047,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/4X6ONAE7NBFOBPHC6D7A4JPKXU.jpg?auth=407d7c9afda8241ec9f364a43aa639f7ce939b77ba041cf208c4c11ec73f67cd&smart=true&width=1920&height=1152",
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "16125ee1ed4208db",
+   "titulo": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
+   "url": "https://www.kpbs.org/news/arts-culture/2027/01/01/the-joy-of-cooking-enters-the-public-domain-with-banter-and-prohibition-era-cocktails",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T12:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/aea62fa/2147483647/strip/false/crop/1669x1669+0+666/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2F3e%2Fc12afe8e47bfa48b0ce5309eb832%2Firma-w-1943-joy.jpg",
+   "rubros": []
+  },
+  {
+   "id": "0c741f55bd862bc8",
+   "titulo": "Baja California Sur | State in Mexico, Baja California Peninsula",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01blJiSkRnTERlRW1Xd0xTSjNRbEstTE83czNpM2hKMFN3V3hQenFwZjgwVGs4eGNaUkx3QzNXR0tLY204SWVmOC04eWhKaFpJUkUwS3BMREdsMDByQnFkS1RB?oc=5",
+   "dominio": "britannica.com",
+   "fuente": "gn-b1c4632830c0",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:59:53+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
+   "id": "5fa04fc267bb61de",
+   "titulo": "A partir de la 1 de la tarde se intensificarán las lluvias en Ensenada; llaman a resguardarse",
+   "url": "https://www.uniradioinforma.com/gobierno/a-partir-1-tarde-intensificaran-lluvias-ensenada-llaman-resguardarse-n922228",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:51:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5627,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2027/01/6b37f6af8c868.jpg",
+   "rubros": [
+    "politica",
+    "clima"
+   ]
+  },
+  {
+   "id": "ba87a7e8b64c6377",
+   "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "url": "https://www.kpbs.org/news/arts-culture/2027/01/01/pope-urges-peace-and-salvation-for-world-dominated-by-worship-of-power",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:50:49+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/a5219d0/2147483647/strip/false/crop/3405x3405+851+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
+   "rubros": []
+  },
+  {
+   "id": "94a6a18c30fc389a",
+   "titulo": "Muere joven tras impactar su vehículo contra una palma sobre Lázaro Cárdenas",
+   "url": "https://oem.com.mx/lavozdelafrontera/policiaca/muere-joven-tras-impactar-su-vehiculo-contra-una-palma-en-lazaro-cardenas-33791525",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:30:32+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.6909,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "667e8945e206af11",
+   "titulo": "Activan Plan Marina en Baja California; alertan por alto oleaje en Ensenada por Frente Frío 16",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlNXNXRxTkI0NnlnZ0VfVDlPRDRnOE15R0RNMmRWMC15U3JnYWtHWFVvWXFBNGV2WWFia3hrUEpPZlN5N2x5ZFQxVVNJSGk4eF84dFlOQ2ExOVVwWnI1Sy1iSmFFd3RXQnR1NVhrT01uRXMzeHlISHJtRlBWREM0UHg5bEdXQQ?oc=5",
+   "dominio": "grupoanimal.mx",
+   "fuente": "gn-208187d76ea7",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Ensenada"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:16:09+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.491,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "f64227179892f3f3",
+   "titulo": "Lluvias en Tijuana: Identifican 14 puntos con riesgo de cierre vial e inundación",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamxnNTJJRWZJQUNrbHFWdEJ2ZnRPTl96UUxrOHJWdDRHc3c5d2lucnczTC03X3VZOC1aSkFnMlhaYnVpUHpiRjZ0WWRIUmo2bGxnekRVbGFhWi10TDhDSy1KdFBWUmVKVzF3aWVYRlFHd0NXaHRuaVJWOXplYkd4X0ozbkNxOWhpUmF1QW9pQW13U2dIbU11bFJnV0g3UC1ySGt2d0RVUUtHVXFa?oc=5",
+   "dominio": "grupoanimal.mx",
+   "fuente": "gn-208187d76ea7",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:03:11+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.552,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_rosarito",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "1e5e0e772aac329b",
+   "titulo": "Cómo conseguir empleo en Mexicali 2027: Consejos prácticos para destacar en tu primera entrevista",
+   "url": "https://oem.com.mx/lavozdelafrontera/tendencias/como-conseguir-empleo-en-mexicali-2027-consejos-practicos-para-destacar-en-tu-primera-entrevista-31394072",
+   "dominio": "oem.com.mx",
+   "fuente": "lavoz",
+   "zona_medio": "Mexicali",
+   "zonas": [
+    "Mexicali"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T11:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.6339,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "economia"
+   ]
+  },
+  {
+   "id": "d2b4597202d68ef6",
+   "titulo": "Una persona muerta tras incendiarse vivienda en San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU9GalFqd2g3aWNtQnhBQmxva1diVkhWV0sxRjE1VklCcTY5WXpDaURORnpYdTRKNHBuTWtYQ1pNbEd0NUNyNkFGclJIUmp4WTlfUjVUYmFqcGZONW5jU3RxTUtyUW9mYU9Wb0FacHVXX3ZySWRLdTVGajdNU0VyUkQtZXJ0WU9GZXVESEtMbkFKMnB1T01ORDJPUzVBVjg0b2R2VnItNDBiT3M?oc=5",
+   "dominio": "elhorizonte.mx",
+   "fuente": "gn-cf84c1e7e819",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T10:59:10+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.5584,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "826460b6a84faaf2",
+   "titulo": "Reportan saldo blanco en Hermosillo durante operativo de seguridad de fin de año",
+   "url": "https://www.uniradioinforma.com/gobierno/reportan-saldo-blanco-hermosillo-durante-operativo-seguridad-fin-ano-n922220",
+   "dominio": "uniradioinforma.com",
+   "fuente": "uniradio",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "fuera",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T10:34:00-07:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.526,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://statics.uniradioinforma.com/2027/01/6b37e130b726b.jpg",
+   "rubros": [
+    "politica"
+   ]
+  },
+  {
+   "id": "76556f45e073f893",
+   "titulo": "A new 'Baywatch,' Season 3 of 'The Pitt' and more TV coming in January",
+   "url": "https://www.kpbs.org/news/arts-culture/2027/01/01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+   "dominio": "kpbs.org",
+   "fuente": "kpbs",
+   "zona_medio": "San Diego",
+   "zonas": [
+    "San Diego"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T10:00:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "imagen": "https://cdn.kpbs.org/dims4/default/5dcade2/2147483647/strip/false/crop/1280x1280+320+0/resize/600x600!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F68%2Fd5ca9a3f4699b330e0ff6ecc1301%2Fnoah-wyle.jpg",
+   "rubros": []
+  },
+  {
+   "id": "a2974cc4ce251175",
+   "titulo": "Trump reactiva una ley anticomunista de 1954 para investigar a personas y organizaciones vinculadas al gobierno de Cuba en Estados Unidos",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/trump-reactiva-una-ley-anticomunista-de-1954-para-investigar-a-personas-y-organizaciones-vinculadas-al-gobierno-de-cuba-en-estados-unidos/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T08:45:03+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.7067,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/XXAN7J57JFDL7AJ25DTKPGEVVU.png?auth=2714a290bb82c0afaa3a95a335e781cddc453d1d49e3efa4f13c0ac34413ea07&smart=true&width=1920&height=1080",
+   "rubros": []
+  },
+  {
+   "id": "b41e83ce4099cc5e",
+   "titulo": "Garantiza Sheinbaum seguridad social a jornaleros de San Quintín",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vX3VrV1NEZ0hkcTVoVEFoeHQwZElZUUdRVEs5Zk9MN3NhWk42dWoySXZQaF9nMUFRXzA2bjlsLXNJSFFuSE5jcjlTblpSblZqMkhCWkZB?oc=5",
+   "dominio": "zonanorte.mx",
+   "fuente": "gn-8b7bdd41befc",
+   "zona_medio": "estatal",
+   "zonas": [
+    "San Quintín"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T08:41:43+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.4394,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_sanquintin",
+   "rubros": []
+  },
+  {
+   "id": "b1f576bfa5a45421",
+   "titulo": "Zar antidrogas de Trump advierte que EEUU podría atacar a los cárteles en México por tierra, mar y aire si el gobierno no combate al crimen organizado",
+   "url": "https://www.elimparcial.com/mexico/2027/01/01/zar-antidrogas-de-trump-advierte-que-eeuu-podria-atacar-a-los-carteles-en-mexico-por-tierra-mar-y-aire-si-el-gobierno-no-combate-al-crimen-organizado/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T08:30:13+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7972,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/Y57XFM4IQVEXXMW7W7DEIXJUJI.jpg?auth=21a5be0e7720e88c606ee7681732e42b00e101e77ede1f1b02f3ea333edce0b8&smart=true&width=1200&height=750",
+   "rubros": [
+    "seguridad"
+   ]
+  },
+  {
+   "id": "76b03d20e5b7e099",
+   "titulo": "Tornado EF0 sorprende a Altadena, California; vuelca remolque y derriba árboles durante tormenta",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/tornado-ef0-sorprende-a-altadena-california-vuelca-remolque-y-derriba-arboles-durante-tormenta/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T07:52:34+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.4877,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/WZZB44FVU5DFVJTAJTLNWXOK2Y.png?auth=825145feb64ac7bfee4e733e2a39ee82bd0fde14534173b062cb6945f69ab042&smart=true&width=387&height=243",
+   "rubros": [
+    "clima"
+   ]
+  },
+  {
+   "id": "01e79b3f3af4444d",
+   "titulo": "Cuba niega negociaciones con Estados Unidos tras el ataque en La Habana, aunque reconoce que ambos gobiernos mantienen comunicación",
+   "url": "https://www.elimparcial.com/mundo/2027/01/01/cuba-niega-negociaciones-con-estados-unidos-tras-el-ataque-en-la-habana-aunque-reconoce-que-ambos-gobiernos-mantienen-comunicacion/",
+   "dominio": "elimparcial.com",
+   "fuente": "imparcial",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T07:38:54+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.5623,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "imagen": "https://www.elimparcial.com/resizer/v2/KH4LMPS355EFRFSUC3QEAPKHY4.jpg?auth=df1bf568d34c86c1195c85803a9e80847677b5b21ce3655fd9c5f301345f13e5&smart=true&width=3000&height=2000",
+   "rubros": []
+  },
+  {
+   "id": "49d9834cb09fd026",
+   "titulo": "Crónica política desmitifica la consulta popular y la militarización",
+   "url": "https://zetatijuana.com/2026/12/cronica-politica-desmitifica-la-consulta-popular-y-la-militarizacion/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T07:00:08+00:00",
+   "capturado": "2027-01-01T06:48:41+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.8199,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": []
+  },
   {
    "id": "69c4c269424fee66",
    "titulo": "Localizan con vida en Zacatecas a joven de Puerto Peñasco que desapareció tras viajar a Guadalajara",
@@ -76,31 +3142,6 @@
    "rubros": [
     "politica"
    ]
-  },
-  {
-   "id": "49d9834cb09fd026",
-   "titulo": "Crónica política desmitifica la consulta popular y la militarización",
-   "url": "https://zetatijuana.com/2026/12/cronica-politica-desmitifica-la-consulta-popular-y-la-militarizacion/",
-   "dominio": "zetatijuana.com",
-   "fuente": "zeta",
-   "zona_medio": "Tijuana",
-   "zonas": [
-    "Tijuana"
-   ],
-   "delegaciones": [],
-   "alcance": "zona",
-   "fecha": "2027-01-01",
-   "publicado": "2027-01-01T05:00:08+00:00",
-   "capturado": "2027-01-01T06:48:41+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.8199,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "rubros": []
   },
   {
    "id": "f609da48e425b75f",
@@ -226,6 +3267,25 @@
    "rubros": []
   },
   {
+   "id": "00f9191a601aa213",
+   "titulo": "Texas candidates split on border enforcement, immigration and Big Bend wall",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcE5yV0NJN05xRTZwV1MtNll3c25UV184MjkyajVmZjhKQzVoYmR5SF9fUGtxYUZyRFAxbERsWG94MmFsMzlKTk92b3A3Rkh2RzBFN2ktb0dYT2pOUzVzTXFKVU93XzZRdktqbUJSeDRPUWh6MVFMNVBvNDZkSmx4X2xsalFvM0VyT0ZCUkVPWE9vSlBpeDdDOURyRUI4RGRoY1plV3JnV2wwUjBkMDRyQU52RVlyazFVS1g2Sm9BWHF5S2RlaTVvYWtCcEVXcVUyQlpLVS1XSkJteE4xNjA5WF9IM3RpN3Bmb3d1Zm0wNWhzYTg?oc=5",
+   "dominio": "news4sanantonio.com",
+   "fuente": "gn-695174b93394",
+   "zona_medio": "estatal",
+   "zonas": [],
+   "delegaciones": [],
+   "alcance": "nacional",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T04:31:55+00:00",
+   "capturado": "2026-10-27T05:02:34+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
+  },
+  {
    "id": "b2a1eca131909547",
    "titulo": "Conductor presuntamente ebrio vuelca camioneta Audi en bulevar Fundadores de Tijuana",
    "url": "https://www.elimparcial.com/tij/policiaca/2026/12/31/conductor-presuntamente-ebrio-vuelca-camioneta-audi-en-bulevar-fundadores-de-tijuana/",
@@ -339,7 +3399,7 @@
   {
    "id": "cb4b5f5ded212cf1",
    "titulo": "Gobierno de BC despliega 4 mil 777 elementos ante lluvias de Año Nuevo",
-   "url": "https://jornadabc.com.mx/principales/gobierno-de-bc-despliega-4-mil-777-elementos-ante-lluvias-de-ano-nuevo/",
+   "url": "https://jornadabc.com.mx/bajacalifornia/gobierno-de-bc-despliega-4-mil-777-elementos-ante-lluvias-de-ano-nuevo/",
    "dominio": "jornadabc.com.mx",
    "fuente": "jornadabc",
    "zona_medio": "Tijuana",
@@ -989,30 +4049,6 @@
    "rubros": []
   },
   {
-   "id": "ed9f7e34825e2f45",
-   "titulo": "Donald Trump va contra “comunistas” ligados a Cuba y organizaciones vinculadas al gobierno cubano, ordena evaluar sanciones penales",
-   "url": "https://www.elimparcial.com/mundo/2026/12/31/donald-trump-va-contra-comunistas-ligados-a-cuba-y-organizaciones-vinculadas-al-gobierno-cubano-ordena-evaluar-sanciones-penales/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2027-01-01",
-   "publicado": "2027-01-01T01:51:20+00:00",
-   "capturado": "2027-01-01T06:48:41+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.484,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/EYUO2TBABZDXNBI5ZW7QNGM4X4.jpg?auth=e57be740efd42d75e6373c8fcf7ac9dab4cc883ab39fa7c6c6c15711e4a12b06&smart=true&width=1200&height=680",
-   "rubros": []
-  },
-  {
    "id": "12c71fdbde49e72c",
    "titulo": "Identifican 14 puntos que podrían inundarse en Tijuana",
    "url": "https://jornadabc.com.mx/principales/identifican-14-puntos-que-podrian-inundarse-en-tijuana/",
@@ -1035,30 +4071,6 @@
     "modelo": "pysentimiento/robertuito-sentiment-analysis",
     "version": "0.2.0"
    },
-   "rubros": []
-  },
-  {
-   "id": "13a88b31e26b2e36",
-   "titulo": "Donald Trump teme que Cuba ataque su residencia en Miami",
-   "url": "https://www.elimparcial.com/mundo/2026/12/31/donald-trump-teme-que-cuba-ataque-su-residencia-en-miami/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2027-01-01",
-   "publicado": "2027-01-01T01:33:24+00:00",
-   "capturado": "2027-01-01T06:48:41+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.5959,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/NZFCKO5YN5EGPPK3HEBZ6HP6YM.jpg?auth=03fbd412de954f3d3895a8a5c5983961b24cba119886bbc8aeea455379826605&smart=true&width=1920&height=1200",
    "rubros": []
   },
   {
@@ -1187,32 +4199,6 @@
    "origen": "busqueda_web",
    "descubierta_por": "bq_tecate",
    "rubros": []
-  },
-  {
-   "id": "bd88201afa61e6aa",
-   "titulo": "Claudia Sheinbaum ordenó reforzar la seguridad en Mazatlán con 3 mil 100 elementos del Ejército y la Guardia Nacional, incluidos 100 integrantes del Cuerpo de Fuerzas Especiales conocidos como “Murciélagos, para contener la crisis de seguridad después de que reportes locales documentaran hasta 25 homicidios en menos de 48 horas, incluidos ataques contra familias y menores",
-   "url": "https://www.elimparcial.com/mexico/2026/12/31/claudia-sheinbaum-ordeno-reforzar-la-seguridad-en-mazatlan-con-3-mil-100-elementos-del-ejercito-y-la-guardia-nacional-incluidos-100-integrantes-del-cuerpo-de-fuerzas-especiales-conocidos-como-murcielagos-para-contener-la-crisis-de-seguridad-despues-de-que-reportes-locales-documentaran-hasta-25-homicidios-en-menos-de-48-horas-incluidos-ataques-contra-familias-y-menores/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "fuera",
-   "fecha": "2027-01-01",
-   "publicado": "2027-01-01T01:04:51+00:00",
-   "capturado": "2026-12-31T23:32:52+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.6345,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/COVOCN3MEZAOJFCZYTTPFSMKBA.jpg?auth=b8651c9e20fced0c27adf74e7721b1334fcf4de67a0b77847d3f8c2e3255a8fe&smart=true&width=1920&height=1200",
-   "rubros": [
-    "seguridad"
-   ]
   },
   {
    "id": "f43c02208bc47dec",
@@ -1446,32 +4432,6 @@
    "rubros": []
   },
   {
-   "id": "e9fc8e92fe41ce54",
-   "titulo": "Hacienda deja en 0% el estímulo fiscal del IEPS a gasolinas Magna y Premium del 1 al 8 de enero de 2027; el diésel baja su apoyo a 33.95% y registra la mayor alza en cuota efectiva frente a los precios de cierre de 2026 y la actualización anual",
-   "url": "https://www.elimparcial.com/mexico/2026/12/31/hacienda-deja-en-0-el-estimulo-fiscal-del-ieps-a-gasolinas-magna-y-premium-del-1-al-8-de-enero-de-2027-el-diesel-baja-su-apoyo-a-3395-y-registra-la-mayor-alza-en-cuota-efectiva-frente-a-los-precios-de-cierre-de-2026-y-la-actualizacion-anual/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2027-01-01",
-   "publicado": "2027-01-01T00:31:27+00:00",
-   "capturado": "2027-01-01T06:48:41+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5047,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/4X6ONAE7NBFOBPHC6D7A4JPKXU.jpg?auth=407d7c9afda8241ec9f364a43aa639f7ce939b77ba041cf208c4c11ec73f67cd&smart=true&width=1920&height=1152",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "465b5aa7a855d154",
    "titulo": "Raúl Barrón se retira del beisbol y se despide de Naranjeros tras 11 temporadas para trabajar en el Gobierno de Estados Unidos",
    "url": "https://www.elimparcial.com/deporte/2026/12/31/raul-barron-se-retira-del-beisbol-y-se-despide-de-naranjeros-tras-11-temporadas-para-trabajar-en-el-gobierno-de-estados-unidos/",
@@ -1495,6 +4455,35 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/6EXXSVPNNFBVDNTH66YFDYYKP4.jpg?auth=2d430e471b284dceacab94c7cf400201b1d3f52cad0fb529d898a8b11c602a57&smart=true&width=1920&height=1080",
    "rubros": [
     "deportes"
+   ]
+  },
+  {
+   "id": "ac930a825b785e87",
+   "titulo": "Madre encuentra asesinados a sus dos hijos y a su exesposo dentro de su casa en Tecate, Baja California",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbV9LVWlwMjhrR0M4ek4waG1OVHhXUXpoY2FBZzJxZE4xYlhaajNydHZYa1d0MWRuR1UyVHZqSVpLRG1YQnJVX01JeTZpNVQ0NFVZWE91ZEl4TkZlWjhvczlkRDBEa1dBNElqV19kRkRaZ1pzQlZHeUJ4eGhGellmU1BVNExQaXhSWVFDT2p0bW5sRFUwZXlPTkNPMG5mS2JYazNB0gGjAUFVX3lxTFA3amVsWWtLTnUxNTVBT0J1UWRsYnAtdmtTZ2taYkdaQ244a2Ftb0FmZU9fZzZpUWdreWlfNVJEbWlLM2ZOV3BSbV9vUnROOVVicmYtU0NFc0ZvTmk5UHpJTzU2bFBJZE1WTVRneFZ1eUZVck9YSTRaQXJTcDJuQTdNbHlTZUhqNl9iYVU1UjlZd25CdWQzWlRjYmpENHloR3BGZlE?oc=5",
+   "dominio": "milenio.com",
+   "fuente": "gn-0b69025e2d99",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tecate"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2027-01-01",
+   "publicado": "2027-01-01T00:06:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "adversa",
+    "confianza": 0.7203,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_tecate",
+   "rubros": [
+    "seguridad"
    ]
   },
   {
@@ -1880,8 +4869,35 @@
     "version": "0.2.0"
    },
    "origen": "busqueda_web",
-   "descubierta_por": "bq_sanfelipe",
+   "descubierta_por": "bq_rosarito",
    "rubros": []
+  },
+  {
+   "id": "cef1ca98639c63a3",
+   "titulo": "Desarenadores de Tijuana cuentan con el 92% de su capacidad para las próximas lluvias",
+   "url": "https://zetatijuana.com/2026/12/desarenadores-de-tijuana-cuentan-con-el-92-de-su-capacidad-para-proximas-lluvias/",
+   "dominio": "zetatijuana.com",
+   "fuente": "zeta",
+   "zona_medio": "Tijuana",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T23:00:48+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": {
+    "etiqueta": "neutral",
+    "confianza": 0.616,
+    "metodo": "modelo",
+    "modelo": "pysentimiento/robertuito-sentiment-analysis",
+    "version": "0.2.0"
+   },
+   "rubros": [
+    "clima"
+   ]
   },
   {
    "id": "9915b5aa368d3ecd",
@@ -2207,32 +5223,6 @@
    ]
   },
   {
-   "id": "5130f8e131ecc241",
-   "titulo": "Por el asesinato de colaboradores de Clara Brugada, detienen al “Z” como presunto autor material del doble homicidio",
-   "url": "https://www.elimparcial.com/mexico/2026/12/31/por-el-asesinato-de-colaboradores-de-clara-brugada-detienen-al-z-como-presunto-autor-material-del-doble-homicidio/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T22:36:23+00:00",
-   "capturado": "2026-12-31T23:32:52+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.621,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/Y4MHWU6LK5DJRDCATZPSIWOGRY.jpg?auth=c28f1b68753fc9fb46db267deee2c6d048f08e42aa7ebd4047747ddf7772db89&smart=true&width=1920&height=1200",
-   "rubros": [
-    "seguridad"
-   ]
-  },
-  {
    "id": "c79e1d67b1041b3c",
    "titulo": "Piden a empresas de Baja California reducir jornadas y evitar riesgos por lluvias",
    "url": "https://www.elimparcial.com/tij/tijuana/2026/12/31/piden-a-empresas-de-baja-california-reducir-jornadas-y-evitar-riesgos-por-lluvias/",
@@ -2531,56 +5521,6 @@
    "rubros": []
   },
   {
-   "id": "823352f1ad594585",
-   "titulo": "Multarán con hasta 25 UMAs (2 mil 932 pesos) a todas las camionetas que continúen aplicando esta práctica tan común en las carreteras federales",
-   "url": "https://www.elimparcial.com/mexico/2026/12/30/multaran-con-hasta-25-umas-2-mil-932-pesos-a-todas-las-camionetas-que-continuen-aplicando-esta-practica-tan-comun-en-las-carreteras-federales/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T21:51:39+00:00",
-   "capturado": "2026-10-21T17:12:17+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.6094,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/RHHSYPL24ZBANI4W37OUGTX6VY.jpg?auth=be5a6b878bf46a2597ee087798c278ecfb360863bf199102cbc437c8c3dc3b93&smart=true&width=1920&height=1200",
-   "rubros": []
-  },
-  {
-   "id": "cc038b423676f1ea",
-   "titulo": "Tras más de un siglo sin modificaciones, a partir del 1 de enero de 2027 deberá aplicarse el primer recorte de dos horas a la jornada laboral de 40 horas en México y restándole 2 horas al inicio de cada año manteniendo intactos el sueldo, las vacaciones y las prestaciones, aunque no impone dos días de descanso obligatorios",
-   "url": "https://www.elimparcial.com/dinero/2026/12/30/tras-mas-de-un-siglo-sin-modificaciones-a-partir-del-1-de-enero-de-2027-debera-aplicarse-el-primer-recorte-de-dos-horas-a-la-jornada-laboral-de-40-horas-en-mexico-y-restandole-2-horas-al-inicio-de-cada-ano-manteniendo-intactos-el-sueldo-las-vacaciones-y-las-prestaciones-aunque-no-impone-dos-dias-de-descanso-obligatorios/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T21:51:25+00:00",
-   "capturado": "2026-12-30T23:46:43+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.7548,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/HWXBRWAYCBGWNNZSTXIUK7FCC4.jpg?auth=229311f04cc5bc1ef61e56d3bb5c9e05590393e95ee3265df08859cae278d682&smart=true&width=1920&height=1200",
-   "rubros": [
-    "economia"
-   ]
-  },
-  {
    "id": "f47a01f35a2a49a1",
    "titulo": "7 películas para ver este 31 de diciembre y Año Nuevo: historias para despedir 2026 y recibir el 2027",
    "url": "https://www.elimparcial.com/espectaculos/2026/12/31/7-peliculas-para-ver-este-31-de-diciembre-y-ano-nuevo-historias-para-despedir-2026-y-recibir-el-2027/",
@@ -2604,32 +5544,6 @@
    "imagen": "https://www.elimparcial.com/resizer/v2/2436E3IQOJBAFDQJQORK4AO654.png?auth=28354e6d8fa9cfea027a5cc777e3b30aa21c217bb40ae0f72d6927121ef7cfcd&smart=true&width=1672&height=941",
    "rubros": [
     "espectaculos"
-   ]
-  },
-  {
-   "id": "f03de29c487c4756",
-   "titulo": "Mientras en México el salario mínimo sube a 348.12 pesos diarios a partir del 1 de enero de 2027 tras la confirmación de Claudia Sheinbaum, en Estados Unidos figuras demócratas ya proponen llevar el pago federal a 500.50 pesos por hora rumbo a 2028",
-   "url": "https://www.elimparcial.com/dinero/2026/12/31/mientras-en-mexico-el-salario-minimo-sube-a-34812-pesos-diarios-a-partir-del-1-de-enero-de-2027-tras-la-confirmacion-de-claudia-sheinbaum-en-estados-unidos-figuras-democratas-ya-proponen-llevar-el-pago-federal-a-50050-pesos-por-hora-rumbo-a-2028/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T21:51:15+00:00",
-   "capturado": "2026-12-31T23:32:52+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.6645,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/FZYGLAT3XFFX5JNOXJIQEMZ63Y.jpg?auth=48ac5eb9418a832095d31c7b1d7e77be0252ac653005fea91274c82ea5509788&smart=true&width=1920&height=1080",
-   "rubros": [
-    "economia"
    ]
   },
   {
@@ -2865,30 +5779,6 @@
    ]
   },
   {
-   "id": "c42431e47bee05fa",
-   "titulo": "Las personas que piden perdón por todo no siempre lo hacen por buena educación, sino por una respuesta de apaciguamiento aprendida para evitar conflictos y buscar aprobación, explica la psicología",
-   "url": "https://www.elimparcial.com/estilos/2026/12/31/las-personas-que-piden-perdon-por-todo-no-siempre-lo-hacen-por-buena-educacion-sino-por-una-respuesta-de-apaciguamiento-aprendida-para-evitar-conflictos-y-buscar-aprobacion-explica-la-psicologia/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T21:24:27+00:00",
-   "capturado": "2026-12-31T23:32:52+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "favorable",
-    "confianza": 0.4951,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/7FOK2PIMSRGORBKVS4G4PUIV7E.jpg?auth=d6179ada218f1744666dcb725115c0208b34df969350946d7a459970530179b3&smart=true&width=1920&height=1200",
-   "rubros": []
-  },
-  {
    "id": "9188f79c73ccc3dd",
    "titulo": "Free parking returns to Balboa Park in 2027 after public outcry",
    "url": "https://www.kpbs.org/news/arts-culture/2026/12/31/free-parking-returns-to-balboa-park-in-2027-after-public-outcry",
@@ -2936,6 +5826,27 @@
    "rubros": [
     "clima"
    ]
+  },
+  {
+   "id": "116f008a15db245f",
+   "titulo": "Illegal Dumpers Face Fines as Tijuana Monitors Desanders With New Cameras",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaWxWeklHbVJIZERteWhqX2h3TlQ4cUxscFJ4QUhFZzBLTnA0R2NSUko0eG9TQmpWeGVEQm5lVnNCZW9DOW1mSmdyNHRqNzNaenhyQ29FdGZfU085SVRhQjZpYzljb0Q4VXlIejdTLWQ5NE5SSWltX3Y0QkFpUjRGUGF2NS1sbWxBaE1LVExWclIwUzFib2s1NVhaYlFneHVmLUw5T0RabXNldWRzbjJZMXR4a1BfVXc3ckVRWC1QWE91ZENHOVUxTzB6T0FnU0stMUE?oc=5",
+   "dominio": "sandiegored.com",
+   "fuente": "gn-dc1580cd9943",
+   "zona_medio": "estatal",
+   "zonas": [
+    "Tijuana"
+   ],
+   "delegaciones": [],
+   "alcance": "zona",
+   "fecha": "2026-12-31",
+   "publicado": "2026-12-31T21:14:00+00:00",
+   "capturado": "2027-01-01T19:49:21+00:00",
+   "figuras": [],
+   "postura": null,
+   "origen": "busqueda_web",
+   "descubierta_por": "bq_frontera_en",
+   "rubros": []
   },
   {
    "id": "97c86ca3bcb0f8e3",
@@ -3696,30 +6607,6 @@
     "version": "0.2.0"
    },
    "imagen": "https://www.elimparcial.com/resizer/v2/UAF2XFLZXFAORNBTTPK4SYBEUU.jpg?auth=dda5ecd28f56836c9ec2c7bc5ac3a7cf39fa544ed7ac4e71b39d00fd7bc8b20f&smart=true&width=1280&height=900",
-   "rubros": []
-  },
-  {
-   "id": "b0dff83598f4e226",
-   "titulo": "Golpea el crimen al sector minero",
-   "url": "https://www.elimparcial.com/mexico/2026/12/31/golpea-el-crimen-al-sector-minero/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T19:36:10+00:00",
-   "capturado": "2026-12-31T23:32:52+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.9288,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/3AD2C5HUTNH7DNW6BLDPKMWNPE.jpg?auth=36da14f5f6a06ea97510016387b5c37e8460adaaedf529131873180f3b67bac1&smart=true&width=1920&height=1200",
    "rubros": []
   },
   {
@@ -4930,30 +7817,6 @@
    ]
   },
   {
-   "id": "704b416d5a165ca4",
-   "titulo": "Cerro de la Campana",
-   "url": "https://www.elimparcial.com/columnas/2026/12/31/cerro-de-la-campana/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T16:56:13+00:00",
-   "capturado": "2026-09-04T15:24:36+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "neutral",
-    "confianza": 0.5054,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/T3D4QQN4M5HP5L2GXSSLKIUFQQ.jpg?auth=374576b1d0ae44a2c36e4ce4ddcb3dff7fd99b4b3bd1f16e31867b3ec209d510&smart=true&width=1200&height=630",
-   "rubros": []
-  },
-  {
    "id": "22aae5a065aedb09",
    "titulo": "Winter storms expected to intensify throughout San Diego County",
    "url": "https://www.kpbs.org/news/environment/2026/12/31/winter-storms-expected-to-intensify-throughout-san-diego-county",
@@ -5503,30 +8366,6 @@
    "rubros": [
     "clima"
    ]
-  },
-  {
-   "id": "be9e907c828edb03",
-   "titulo": "La SEP cambió el calendario escolar frente al ciclo anterior para que los alumnos de educación básica de todo México regresen a clases no hasta la segunda semana de enero, sino el jueves 7 de enero de 2027, ya que eliminó el taller intensivo para docentes",
-   "url": "https://www.elimparcial.com/mexico/2026/12/23/la-sep-cambio-el-calendario-escolar-frente-al-ciclo-anterior-para-que-los-alumnos-de-educacion-basica-de-todo-mexico-regresen-a-clases-no-hasta-la-segunda-semana-de-enero-sino-el-jueves-7-de-enero-de-2027-ya-que-elimino-el-taller-intensivo-para-docentes/",
-   "dominio": "elimparcial.com",
-   "fuente": "imparcial",
-   "zona_medio": "estatal",
-   "zonas": [],
-   "delegaciones": [],
-   "alcance": "nacional",
-   "fecha": "2026-12-31",
-   "publicado": "2026-12-31T15:16:25+00:00",
-   "capturado": "2026-12-23T22:56:09+00:00",
-   "figuras": [],
-   "postura": {
-    "etiqueta": "adversa",
-    "confianza": 0.6014,
-    "metodo": "modelo",
-    "modelo": "pysentimiento/robertuito-sentiment-analysis",
-    "version": "0.2.0"
-   },
-   "imagen": "https://www.elimparcial.com/resizer/v2/6PZZMUUBHBDAJHAGP5TPOIVM5M.jpg?auth=95749f369169b6fd715f8934cc7ea92672760d61fc45811c39d0a327eb561854&smart=true&width=1920&height=1200",
-   "rubros": []
   },
   {
    "id": "6cb3af001dce6c91",
