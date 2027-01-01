@@ -1,38 +1,44 @@
 {
  "esquema": 1,
- "generado": "2027-01-01T06:51:29+00:00",
+ "generado": "2027-01-01T19:59:42+00:00",
  "plataforma": "facebook",
  "retencion_dias": 30,
  "cosecha_comentarios": true,
- "comentarios_vigentes": 189,
- "posts_vigentes": 32,
- "opinion": 170,
+ "comentarios_vigentes": 284,
+ "posts_vigentes": 46,
+ "opinion": 261,
  "repetidos": 0,
- "reacciones": 19,
+ "reacciones": 23,
  "por_zona": {
   "Mexicali": 2,
-  "Tijuana": 100,
-  "estatal": 61,
+  "Tijuana": 170,
+  "estatal": 86,
   "nacional": 26
  },
  "por_cuenta": {
-  "blanconegro_fb": 97,
-  "blancorojo_fb": 18,
-  "ndtijuana_fb": 68,
+  "aztecabc_fb": 7,
+  "blanconegro_fb": 124,
+  "blancorojo_fb": 58,
+  "ndtijuana_fb": 89,
   "psn_fb": 6
  },
  "por_idioma": {
-  "es": 189
+  "es": 284
  },
  "por_tema": [
   {
    "tema": "lluvias",
+   "comentarios": 9,
+   "posts": 7
+  },
+  {
+   "tema": "gobierno",
    "comentarios": 7,
    "posts": 5
   },
   {
-   "tema": "policia",
-   "comentarios": 3,
+   "tema": "colonia",
+   "comentarios": 2,
    "posts": 2
   },
   {
@@ -46,9 +52,9 @@
    "posts": 2
   },
   {
-   "tema": "albergues",
-   "comentarios": 1,
-   "posts": 1
+   "tema": "fuertes",
+   "comentarios": 2,
+   "posts": 2
   },
   {
    "tema": "alerta",
@@ -56,12 +62,12 @@
    "posts": 1
   },
   {
-   "tema": "fuertes",
+   "tema": "isla",
    "comentarios": 1,
    "posts": 1
   },
   {
-   "tema": "isla",
+   "tema": "riesgo",
    "comentarios": 1,
    "posts": 1
   },
@@ -72,9 +78,9 @@
   }
  ],
  "sentimiento": {
-  "positivo": 21,
-  "negativo": 92,
-  "neutral": 57,
+  "positivo": 37,
+  "negativo": 132,
+  "neutral": 92,
   "sin_clasificar": 0,
   "sin_modelo_idioma": 0,
   "modelo": "pysentimiento/robertuito-sentiment-analysis",
@@ -114,25 +120,118 @@
    "activa": true
   }
  ],
- "releidos": 0,
+ "releidos": 30,
  "destacados": [
   {
-   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0P1MxVqNEykMYR7fHgfd547HpFCVmFbSW2vDAL4CYKuvoMCCpMiiNpqPAhLQSNfbal",
-   "cuenta": "ndtijuana_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "#NDTInforma | Morena, PT y PVEM consolidan alianza electoral en Baja California rumbo a 2027",
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid0316UxjQznMkP5vCJsFFUwLNQxLLdLNgsbPuZFcQoz3DzLMXLcv32uA6af3Z6kqH7dl",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "🚗 Tijuana recibe el 2027 con calles vacías y sin filas en la garita",
    "tipo": "imagen",
-   "likes": 24,
+   "likes": 350,
    "comentarios": 10,
-   "compartidos": 1,
-   "alcance": "estatal",
-   "publicado": "2026-12-31T07:13:39+00:00",
-   "cosechados": 9,
+   "compartidos": 22,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:17:10+00:00",
+   "cosechados": 7,
+   "opinion": 7,
+   "sentimiento": {
+    "positivo": 4,
+    "negativo": 0,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0JGorzoF2joUiBb2UACPvYkEh1fDD559tQWXgKw91uXE7xyj4rGQLaCEkxX6VHB5Nl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "Última hora última hora la gran tormenta está por entrar a tijuanas tomen precauciones, por favor, sigan la página para estar informados se preveen inundacione…",
+   "tipo": "imagen",
+   "likes": 324,
+   "comentarios": 28,
+   "compartidos": 17,
+   "alcance": "zona",
+   "publicado": "2027-01-01T13:51:24+00:00",
+   "cosechados": 10,
    "opinion": 9,
    "sentimiento": {
     "positivo": 0,
-    "negativo": 8,
+    "negativo": 5,
+    "neutral": 4,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid022AdB1xLi2rnrmtTf18mbw14uzy6eYrBx38TEy482HXhxEGvfMjzdjL2Fx9rKJkBXl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "La gente que decide pasar la Nochevieja en su casa, en pijama, cenando tranquilamente y sin aguantar compromisos familiares, está en otro nivel de felicidad… ‼…",
+   "tipo": "otro",
+   "likes": 323,
+   "comentarios": 44,
+   "compartidos": 6,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T14:38:36+00:00",
+   "cosechados": 10,
+   "opinion": 9,
+   "sentimiento": {
+    "positivo": 4,
+    "negativo": 0,
+    "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/1895414121490192",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "🌈 ¡Tijuana recibe el 2027 con un hermoso espectáculo en el cielo! Un bello arcoíris sorprendió esta mañana y marcó el inicio del año con una postal especial de…",
+   "tipo": "video",
+   "likes": 313,
+   "comentarios": 13,
+   "compartidos": 19,
+   "reproducciones": 13613,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:02:47+00:00",
+   "cosechados": 7,
+   "opinion": 6,
+   "sentimiento": {
+    "positivo": 3,
+    "negativo": 0,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid02TuxqVEaxZRcdTpHCV4HmZX8Jfb2bounA2NssNX8mphCvuyrjmUgNVeyXRATTfSvdl",
+   "cuenta": "blanconegro_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "¡Feliz año nuevo 2027 para todos! 🎊",
+   "tipo": "otro",
+   "likes": 300,
+   "comentarios": 50,
+   "compartidos": 8,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T08:33:14+00:00",
+   "cosechados": 3,
+   "opinion": 3,
+   "sentimiento": {
+    "positivo": 2,
+    "negativo": 0,
     "neutral": 1,
     "sin_clasificar": 0,
     "sin_modelo_idioma": 0
@@ -140,40 +239,64 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid0aDv2sDfMAnErF1ecofv9qcZkdcVqx9eERBrKbcJz77Lsckke3EikkYWjnvbBPval",
-   "cuenta": "aztecabc_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "ARkStorm: el escenario de megainundación que podría afectar a todo California 🌧️🌊",
-   "tipo": "otro",
-   "likes": 2,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "nacional",
-   "publicado": "2026-12-31T11:30:00+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid0i2bw2RLdD2tndCM3cvQUDqVPtgGjVZQnKhqzXtTWnmcy2SheJFTUDM91zeMSkRYyl",
-   "cuenta": "aztecabc_fb",
-   "zona": "San Diego",
-   "fecha": "2026-12-31",
-   "titulo": "Dos supercolonias de hormigas protagonizan una guerra territorial cerca de San Diego 🐜⚔️",
-   "tipo": "otro",
-   "likes": 2,
-   "comentarios": 0,
-   "compartidos": 0,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02AFMW1ofQbRTFJpkci6xLZnzHhQ1VZuQ1AKCBAzgbsxgPGrYwyWcnxvAjVyR5vJJDl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "Última hora última hora la gran tormenta está por entrar a tijuanas tomen precauciones, por favor, sigan la página para estar informados se preveen inundacione…",
+   "tipo": "imagen",
+   "likes": 286,
+   "comentarios": 33,
+   "compartidos": 17,
    "alcance": "zona",
-   "publicado": "2026-12-31T11:00:02+00:00",
+   "publicado": "2027-01-01T15:38:17+00:00",
+   "cosechados": 10,
+   "opinion": 10,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 5,
+    "neutral": 4,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid0Zcm9ULaU2MB2MBhywqiLSTtJKtigYmnq9kXW2N4dytAQS5EJmC4P4Vf5nRPdSguXl",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "🚨 Inician el 2027 sin luz en Cañadas del Florido 2",
+   "tipo": "imagen",
+   "likes": 194,
+   "comentarios": 41,
+   "compartidos": 17,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:17:23+00:00",
+   "cosechados": 10,
+   "opinion": 10,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 8,
+    "neutral": 2,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/videos/1669857034806721",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2026-12-31",
+   "titulo": "Vecinos de la colonia ejido chilpancingo calle secundaria se quejan de ser ignorados y correr mucho peligro",
+   "tipo": "video",
+   "likes": 172,
+   "comentarios": 48,
+   "compartidos": 51,
+   "reproducciones": 38478,
+   "alcance": "zona",
+   "publicado": "2026-12-31T21:51:53+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -186,17 +309,137 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02mhZY2QAz6cfVCWsqSMtFA5GMySLizShz5aHxJ3rH87ZBCsrE6TFLHfWNjazCinHnl",
-   "cuenta": "aztecabc_fb",
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid0Ykk69Wugq12Xat8HymdNPAVfruZCHoYmYFhfCaGKYMitDNpym2wBFEzRRb4hULCRl",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "🌈 Arcoíris ilumina el cielo de Tijuana previo a las lluvias intensas",
+   "tipo": "imagen",
+   "likes": 168,
+   "comentarios": 18,
+   "compartidos": 28,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:10:50+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid02nG79Y2ivbQBhmLwnQQBeH7FkfMTHxYqQn7UB8ycmnX8kwfaEMqod5mkMB8P4Zr3xl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "¿Es responsabilidad del gobierno o de la sociedad el uso de cohetes durante las celebraciones?",
+   "tipo": "otro",
+   "likes": 161,
+   "comentarios": 111,
+   "compartidos": 7,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T09:05:05+00:00",
+   "cosechados": 10,
+   "opinion": 10,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 7,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": [
+    {
+     "tema": "gobierno",
+     "comentarios": 3
+    }
+   ]
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Ev5z2CumcoSp16jpgkKTs2SPPcNHjKd9r18GV1EhogiLL6yLksMc1QtB6kckB1gQl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "Última hora última hora la gran tormenta está por entrar a tijuanas tomen precauciones, por favor, sigan la página para estar informados se preveen inundacione…",
+   "tipo": "imagen",
+   "likes": 154,
+   "comentarios": 29,
+   "compartidos": 12,
+   "alcance": "zona",
+   "publicado": "2027-01-01T19:06:00+00:00",
+   "cosechados": 10,
+   "opinion": 9,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 5,
+    "neutral": 3,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid0336uCoTYXzwYk1Q7M14EciFtZLcgCaJ2LJaPmV8AzjQUb5N7cbKdK2jJBiCvmS9APl",
+   "cuenta": "blanconegro_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "🌅🌈 ¡Así se despide el 2026 desde Playas de Tijuana!",
+   "tipo": "imagen",
+   "likes": 136,
+   "comentarios": 4,
+   "compartidos": 9,
+   "alcance": "zona",
+   "publicado": "2027-01-01T03:14:46+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02xPFt6USTDF9sDi8EXqPAnRcMhjuRHYK8ArKyT4bo95zhD6oeb2Ute8xUBtV5jw6l&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "#ÚltimaHora ‼️🙏 Hoy 1 de enero se le avisa a toda la Humanidad que se arrepienta, CRISTO VIENE PRONTO... Amen 😭💔🙏",
+   "tipo": "otro",
+   "likes": 117,
+   "comentarios": 42,
+   "compartidos": 2,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T14:06:56+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NoticiasBlancoyNegro/posts/pfbid02ZXxMixq7uMSyLEjHBtLymkmL7MbRWa5S4CW78AnVwAvGnrwZtzecyynNoHWVhL9Vl",
+   "cuenta": "blanconegro_fb",
    "zona": "estatal",
    "fecha": "2026-12-31",
-   "titulo": "Sus recuerdos aparecen espontáneamente, incluso cuando no intenta recordar el pasado 🧠🔎",
+   "titulo": "La presidenta expresó su optimismo de cara a 2027 en un video en el que presentó a Rollo, un perro adoptado para el Palacio Nacional.",
    "tipo": "otro",
-   "likes": 1,
-   "comentarios": 0,
+   "likes": 83,
+   "comentarios": 32,
    "compartidos": 1,
    "alcance": "nacional",
-   "publicado": "2026-12-31T12:00:18+00:00",
+   "publicado": "2026-12-31T23:06:50+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -209,17 +452,40 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02WMPanTKzxacjWbBuzth6NZNVfdESheCTMfCqAfWjatELjHipj2pig1pYhZoDjp8Wl",
-   "cuenta": "aztecabc_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "Estudio detecta metales pesados y pesticidas en alimentos comerciales para gatos 🐱⚠️",
-   "tipo": "otro",
-   "likes": 0,
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid02BrwseFqANQXyBsTr3QyxuuZWynjPoRvP328e913DoGdcQKDruVDUUdbx69Kdwuprl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "#Pronósticometeorológico 🌧️ Tijuana inicia el 2027 con lluvias intensas y frío",
+   "tipo": "imagen",
+   "likes": 82,
    "comentarios": 0,
-   "compartidos": 0,
+   "compartidos": 9,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:07:42+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0H5gKgWVh5df1WuV87Tsz75MGnY97fN9a3tpveQLUkqJzoB2g7ur5YkFbFjipnDuFl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "Ya viene la lluvia fuerte , aproximadamente en 1 hora comenzará 🏃🌧️",
+   "tipo": "imagen",
+   "likes": 48,
+   "comentarios": 4,
+   "compartidos": 4,
    "alcance": "nacional",
-   "publicado": "2026-12-31T14:00:12+00:00",
+   "publicado": "2027-01-01T19:42:55+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -232,86 +498,320 @@
    "temas": []
   },
   {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02epBPg1U5DDfk1aKj9k8ybEz8885q1V9ufPQeska6bUfbQczmkAaQhxBjYYkPCXiul",
-   "cuenta": "aztecabc_fb",
+   "url": "https://www.facebook.com/reel/1536057265151350",
+   "cuenta": "ndtijuana_fb",
    "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "¿Tu intestino también influye en cómo te sientes cada día? 🦠🧠",
-   "tipo": "otro",
-   "likes": 0,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "nacional",
-   "publicado": "2026-12-31T13:30:03+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid02ibUSLxyXNmHHPfi5KFEyMr2HGsMYC32am3kRBm5HwtN97dbsUEmtkH5kLYAAC9oVl",
-   "cuenta": "aztecabc_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "¿Qué ciudades de Baja California podrían sentir un gran sismo en San Andrés? 👀🌎",
-   "tipo": "otro",
-   "likes": 0,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "estatal",
-   "publicado": "2026-12-31T14:40:01+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/aztecabc/posts/pfbid0361XAR9DTZmkEE1wJsGrRp7ghMhsPEWLsGcZqgaRXTaeFgP8vvFggnc1z9yxSB7Mhl",
-   "cuenta": "aztecabc_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "La Tierra habría cambiado de orientación al menos cuatro veces 🌎🧭",
-   "tipo": "otro",
-   "likes": 0,
-   "comentarios": 0,
-   "compartidos": 0,
-   "alcance": "nacional",
-   "publicado": "2026-12-31T13:00:05+00:00",
-   "cosechados": 0,
-   "opinion": 0,
-   "sentimiento": {
-    "positivo": 0,
-    "negativo": 0,
-    "neutral": 0,
-    "sin_clasificar": 0,
-    "sin_modelo_idioma": 0
-   },
-   "temas": []
-  },
-  {
-   "url": "https://www.facebook.com/reel/2416826585723431",
-   "cuenta": "aztecabc_fb",
-   "zona": "estatal",
-   "fecha": "2026-12-31",
-   "titulo": "⏰ ☀️ ¡Pon tu alarma y arranca el día con Hechos AM! Sahara Medellin y Lennin BeltranTv te esperan cada mañana. De lunes a viernes, a las 7:00 AM, por Azteca UN…",
+   "fecha": "2027-01-01",
+   "titulo": "#NDTInforma | El abrazo de Año Nuevo puede esperar, tu vida es primero",
    "tipo": "video",
+   "likes": 45,
+   "comentarios": 1,
+   "compartidos": 10,
+   "reproducciones": 7462,
+   "alcance": "estatal",
+   "publicado": "2027-01-01T01:04:34+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 1,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid02N5jrwaAwQ7iRwR7EhHymYBfDrNMTJpoUPRvKTL3es1fi7drCxAMuNof5H6PzANoMl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "#NDTInforma | Cabildo de Tijuana aprueba condonación de multas y recargos municipales para 2027",
+   "tipo": "imagen",
+   "likes": 44,
+   "comentarios": 15,
+   "compartidos": 3,
+   "alcance": "zona",
+   "publicado": "2027-01-01T01:22:07+00:00",
+   "cosechados": 10,
+   "opinion": 10,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 5,
+    "neutral": 5,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02rYfkoJVyZXSG5WJWoKyD7fWYYgQr2PhQFXCxQBKkP2TD3k1dMhUU6ubCmzHDh4Ftl&id=100086488503408",
+   "cuenta": "blancorojo_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "Tomes sus precauciones",
+   "tipo": "imagen",
+   "likes": 36,
+   "comentarios": 5,
+   "compartidos": 4,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T18:49:43+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid034XgWy5dhhsx6gdqrgJg9W72coWWrFUhrRUcw8dwvrkx1MygbdyngmFMW97U1TzRMl",
+   "cuenta": "aztecabc_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "¿SEGUIRÁ LA LLUVIA? Este es el clima PARA EL FIN DE SEMANA en Tijuana 👇🌧",
+   "tipo": "imagen",
+   "likes": 35,
+   "comentarios": 4,
+   "compartidos": 4,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:10:03+00:00",
+   "cosechados": 4,
+   "opinion": 4,
+   "sentimiento": {
+    "positivo": 1,
+    "negativo": 2,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0SjP2ZBWeya15YpNhdWddb1ecUGRMDzRLiMN4K9ewEMfhjgfj6o33L589q449qn3jl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "San Diego",
+   "fecha": "2026-12-31",
+   "titulo": "#NDTInforma Supervisan obras en Gabilondo ante pronóstico de lluvias",
+   "tipo": "imagen",
+   "likes": 30,
+   "comentarios": 28,
+   "compartidos": 3,
+   "alcance": "zona",
+   "publicado": "2026-12-31T22:57:53+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0HNiRxtbS4pvCeJwDXqw1XDzFvjq6NwQ1qqSubS9EYPsSdiXbmfedr3gMXGmQCHCtl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "#NDTInforma Rescatan a trabajador que cayó al interior de un silo en Tijuana",
+   "tipo": "imagen",
+   "likes": 27,
+   "comentarios": 0,
+   "compartidos": 1,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:18:26+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid02fraFEZ7eH6igNPqpPTHXno2cVRB68itEj1ciZHdqGZ88uGQAHVkibUPYoVtAZWbCl",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "¡COLAPSO DE AÑO NUEVO!",
+   "tipo": "imagen",
+   "likes": 25,
+   "comentarios": 1,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T17:30:03+00:00",
+   "cosechados": 1,
+   "opinion": 1,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 1,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/NdTijuana/posts/pfbid0kjkrKJ3QyPPn49VXqiTnFWcX2GNxFYQABbyMeGpongmmjZNoCiDTkwaoVwb2h7nSl",
+   "cuenta": "ndtijuana_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "#NDTInforma 🚨 Alertan por lluvias intensas en Baja California",
+   "tipo": "imagen",
+   "likes": 18,
+   "comentarios": 1,
+   "compartidos": 3,
+   "alcance": "estatal",
+   "publicado": "2027-01-01T18:11:48+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/1896529921355264",
+   "cuenta": "ndtijuana_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "#NDTInforma 🚨SSPCM pide a conductores facilitar el paso a unidades de emergencia durante las lluvias",
+   "tipo": "video",
+   "likes": 12,
+   "comentarios": 2,
+   "compartidos": 1,
+   "reproducciones": 1865,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:15:00+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid021oYg8qgCrks4ZsuWXqiSBQyQkkenLTo6LteZmbWj1RdaZheRkMGL9HzGdk9Rjxdql",
+   "cuenta": "aztecabc_fb",
+   "zona": "Tijuana",
+   "fecha": "2027-01-01",
+   "titulo": "Contratos millonarios y drenajes colapsados en Tijuana!",
+   "tipo": "imagen",
+   "likes": 9,
+   "comentarios": 2,
+   "compartidos": 2,
+   "alcance": "zona",
+   "publicado": "2027-01-01T18:00:04+00:00",
+   "cosechados": 2,
+   "opinion": 2,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 2,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/1179821344456837",
+   "cuenta": "psn_fb",
+   "zona": "internacional",
+   "fecha": "2027-01-01",
+   "titulo": "🌎 ¡El Año Nuevo 2027 también se celebró desde el espacio!",
+   "tipo": "video",
+   "likes": 7,
+   "comentarios": 0,
+   "compartidos": 0,
+   "reproducciones": 639,
+   "alcance": "extranjero",
+   "publicado": "2027-01-01T16:29:56+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/reel/1207098451973243",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "🐐🔥 ¡La Cabra de Fuego será la protagonista del Año Nuevo Chino 2027! El nuevo ciclo comenzará el 6 de febrero, cuando termine el año del Caballo. #AñoNuevoChin…",
+   "tipo": "video",
+   "likes": 4,
+   "comentarios": 0,
+   "compartidos": 1,
+   "reproducciones": 270,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T18:00:23+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/aztecabc/posts/pfbid029VfoTW8TQjNh93UrtPubYXdpGyVYP5RV935LWhtKTQfahGSKAmdsAoW5QV9zcL1Nl",
+   "cuenta": "aztecabc_fb",
+   "zona": "estatal",
+   "fecha": "2027-01-01",
+   "titulo": "El espectáculo despide a grandes figuras del cine, la música y la televisión durante 2026 🎬🕯️",
+   "tipo": "otro",
    "likes": 0,
    "comentarios": 0,
    "compartidos": 0,
    "alcance": "nacional",
-   "publicado": "2026-12-31T14:30:49+00:00",
+   "publicado": "2027-01-01T17:20:00+00:00",
+   "cosechados": 0,
+   "opinion": 0,
+   "sentimiento": {
+    "positivo": 0,
+    "negativo": 0,
+    "neutral": 0,
+    "sin_clasificar": 0,
+    "sin_modelo_idioma": 0
+   },
+   "temas": []
+  },
+  {
+   "url": "https://www.facebook.com/redespsn/posts/pfbid02EK2efvjxBHY7etyLTNUhmSoqH25dCHK3qUaAJEBaWUAzdsEXVtEdv4bVhNhtiVz1l",
+   "cuenta": "psn_fb",
+   "zona": "nacional",
+   "fecha": "2027-01-01",
+   "titulo": "#Nacional México comenzó este 1 de enero de 2027 la reducción gradual de la jornada laboral, que pasará de 48 a 40 horas semanales en un periodo de cuatro años.",
+   "tipo": "otro",
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "alcance": "nacional",
+   "publicado": "2027-01-01T15:49:36+00:00",
    "cosechados": 0,
    "opinion": 0,
    "sentimiento": {
@@ -327,43 +827,59 @@
  "salud": [
   {
    "cuenta": "aztecabc_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: Qb7l0cLnpsQGm76d9, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 7,
+   "comentarios": 7,
+   "crudos": 8,
+   "fuera": 1,
+   "compartidos": 0
   },
   {
    "cuenta": "blanconegro_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: evWnvDz9vARmHHpSn, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 8,
+   "comentarios": 27,
+   "crudos": 38,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "blancorojo_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: D7uhaqwc9Kwb5ThZS, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 7,
+   "comentarios": 40,
+   "crudos": 40,
+   "fuera": 0,
+   "compartidos": 1
   },
   {
    "cuenta": "ndtijuana_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: eitKNSo56jaOSJI8J, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 8,
+   "comentarios": 21,
+   "crudos": 22,
+   "fuera": 0,
+   "compartidos": 0
   },
   {
    "cuenta": "psn_fb",
-   "estado": "fallo",
-   "error": "RuntimeError: actors/apify~facebook-posts-scraper/run-sync-get-dataset-items HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: rGYHOnbkVhWb7GKTG, st",
-   "posts": 0,
-   "comentarios": 0
+   "estado": "ok",
+   "posts": 2,
+   "comentarios": 0,
+   "crudos": 2,
+   "fuera": 0,
+   "compartidos": 0
   }
  ],
  "gasto": {
   "resultados": 250,
-  "gastado": 0,
-  "por_concepto": {}
+  "gastado": 144,
+  "por_concepto": {
+   "aztecabc_fb": 16,
+   "blanconegro_fb": 46,
+   "blancorojo_fb": 48,
+   "ndtijuana_fb": 30,
+   "psn_fb": 4
+  }
  }
 }
